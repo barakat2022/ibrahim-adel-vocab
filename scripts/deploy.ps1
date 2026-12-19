@@ -3,11 +3,11 @@ $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
 
 & "$PSScriptRoot\sync-data.ps1"
-if ($LASTEXITCODE -ne 0) { exit 1 }
+if ($LASTEXITCODE) { exit 1 }
 
 Push-Location (Join-Path $root "dashboard")
 pnpm build
-if ($LASTEXITCODE -ne 0) { Pop-Location; exit 1 }
+if ($LASTEXITCODE) { Pop-Location; exit 1 }
 Pop-Location
 
 Remove-Item -Recurse -Force (Join-Path $root "docs") -ErrorAction SilentlyContinue

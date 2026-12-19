@@ -7,6 +7,15 @@
       name="description"
       content="Vocabulary notebook for the Ibrahim Adel English course playlist: words, examples and links back to each lesson."
     />
+    <script>
+      (function () {
+        var stored = localStorage.getItem("vocab-theme");
+        var dark = stored
+          ? stored === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.dataset.theme = "dark";
+      })();
+    </script>
     <title>Ibrahim Adel Vocab</title>
   </head>
   <body>

@@ -9,7 +9,9 @@
   .site-footer,
   .no-print,
   .back-link,
-  .video-actions {
+  .video-actions,
+  .video-embed,
+  .video-toc {
     display: none !important;
   }
 

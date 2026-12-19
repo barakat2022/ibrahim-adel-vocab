@@ -1,6 +1,10 @@
 import { Link, NavLink, Outlet } from "react-router-dom";
+import { useTheme } from "../../hooks/useTheme";
+import ThemeToggle from "../ThemeToggle";
 
 export default function AppShell() {
+  const { theme, toggle } = useTheme();
+
   return (
     <div className="shell">
       <header className="site-header no-print">
@@ -12,6 +16,7 @@ export default function AppShell() {
             Notebook
           </NavLink>
           <NavLink to="/videos">Videos</NavLink>
+          <ThemeToggle theme={theme} onToggle={toggle} />
         </nav>
       </header>
       <main className="page">

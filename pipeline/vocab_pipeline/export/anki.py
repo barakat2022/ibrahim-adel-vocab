@@ -33,6 +33,8 @@ def export_anki() -> Path:
                 back.append(f"<b>{meaning_ar}</b>")
             if meaning_en:
                 back.append(meaning_en)
+            if example.get("text_ar"):
+                back.append(f"<i>{_field(example['text_ar'])}</i>")
             if example.get("video_title"):
                 back.append(_field(example["video_title"]))
             if example.get("timestamp") is not None:

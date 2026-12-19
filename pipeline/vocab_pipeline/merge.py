@@ -7,6 +7,7 @@ from typing import Any
 from . import config
 from .playlist import PipelineError, load_playlist
 from .schema import validate_extraction
+from .translate import example_id, load_translations
 from .util import parse_timestamp, read_json, utc_now, write_json
 
 _NON_WORD_RE = re.compile(r"[^a-z0-9]+")
@@ -81,6 +82,7 @@ def _new_word(lemma: str) -> dict[str, Any]:
 def merge_words() -> dict[str, Any]:
     playlist = load_playlist()
     videos_by_id = {video["id"]: video for video in playlist["videos"]}
+    translations = load_translations()
     paths = sorted(config.EXTRACTIONS_DIR.glob("*.json"))
     if not paths:
         raise PipelineError(
@@ -149,12 +151,14 @@ def merge_words() -> dict[str, Any]:
                 if existing:
                     if existing["timestamp"] is None and timestamp is not None:
                         existing["timestamp"] = timestamp
+                    if not existing.get("text_ar"):
+                        existing["text_ar"] = translations.get(example_id(quote))
                     continue
 
                 word["examples"].append(
                     {
                         "text_en": quote,
-                        "text_ar": example.get("text_ar"),
+                        "text_ar": example.get("text_ar") or translations.get(example_id(quote)),
                         "timestamp": timestamp,
                         "video_id": video_id,
                         "video_title": video.get("title") or "",

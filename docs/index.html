@@ -7,9 +7,18 @@
       name="description"
       content="Vocabulary notebook for the Ibrahim Adel English course playlist: words, examples and links back to each lesson."
     />
+    <script>
+      (function () {
+        var stored = localStorage.getItem("vocab-theme");
+        var dark = stored
+          ? stored === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.dataset.theme = "dark";
+      })();
+    </script>
     <title>Ibrahim Adel Vocab</title>
-    <script type="module" crossorigin src="./assets/index-Bew9Qse3.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-A_v7B_rJ.css">
+    <script type="module" crossorigin src="./assets/index-BHsudJXK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-vW8koiue.css">
   </head>
   <body>
     <div id="root"></div>

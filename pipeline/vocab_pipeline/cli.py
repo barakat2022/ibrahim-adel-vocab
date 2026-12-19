@@ -44,6 +44,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     sub.add_parser("merge", help="merge extraction JSON files into data/words.json")
     sub.add_parser("review", help="write the review report for words.json")
+    sub.add_parser("translate", help="list the example sentences that still need Arabic translation")
 
     p = sub.add_parser("export", help="export the master data")
     p.add_argument("kind", choices=("anki", "pdf"))
@@ -95,6 +96,15 @@ def _dispatch(args: argparse.Namespace) -> int:
         )
         for problem in result["problems"]:
             print(f"  skipped {problem}")
+        return 0
+
+    from .translate import TODO_FILE, TRANSLATIONS_FILE, prepare_todo
+
+    if args.command == "translate":
+        todo = prepare_todo()
+        print(f"missing translations: {todo['count']}")
+        print(f"  todo list   -> {TODO_FILE}")
+        print(f"  translations -> {TRANSLATIONS_FILE}")
         return 0
 
     if args.command == "review":

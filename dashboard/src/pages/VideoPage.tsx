@@ -6,6 +6,10 @@ import Badge from "../components/Badge";
 import ExampleCard from "../components/ExampleCard";
 import EmptyState from "../components/EmptyState";
 
+function anchor(index: number): string {
+  return `word-${index}`;
+}
+
 export default function VideoPage() {
   const { videoId = "" } = useParams();
   const { data, error, loading } = useWordsData();
@@ -40,12 +44,7 @@ export default function VideoPage() {
           {totalExamples === 1 ? "example" : "examples"}
         </p>
         <div className="video-actions no-print">
-          <a
-            className="button"
-            href={`https://youtu.be/${videoId}`}
-            target="_blank"
-            rel="noreferrer"
-          >
+          <a className="button" href={`https://youtu.be/${videoId}`} target="_blank" rel="noreferrer">
             Open on YouTube
           </a>
           <button type="button" className="button button-ghost" onClick={() => window.print()}>
@@ -54,15 +53,37 @@ export default function VideoPage() {
         </div>
       </header>
 
+      <div className="video-embed no-print">
+        <iframe
+          src={`https://www.youtube.com/embed/${videoId}`}
+          title={summary.title}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowFullScreen
+        />
+      </div>
+
+      {words.length > 0 && (
+        <nav className="video-toc no-print" aria-label="Words in this lesson">
+          {words.map((word, index) => (
+            <a key={word.lemma} href={`#${anchor(index)}`} className="chip">
+              {word.lemma}
+            </a>
+          ))}
+        </nav>
+      )}
+
       <div className="video-words">
-        {words.map((word) => (
-          <section key={word.lemma} className="video-word">
-            <h2>
-              <Link to={`/words/${encodeURIComponent(word.lemma)}`}>{word.lemma}</Link>
-              {word.pos.map((pos) => (
-                <Badge key={pos}>{pos}</Badge>
-              ))}
-            </h2>
+        {words.map((word, index) => (
+          <section key={word.lemma} id={anchor(index)} className="video-word">
+            <div className="video-word-head">
+              <span className="video-word-index">{String(index + 1).padStart(2, "0")}</span>
+              <h2>
+                <Link to={`/words/${encodeURIComponent(word.lemma)}`}>{word.lemma}</Link>
+                {word.pos.map((pos) => (
+                  <Badge key={pos}>{pos}</Badge>
+                ))}
+              </h2>
+            </div>
             <p className="video-word-meaning">
               {word.meaning_ar && (
                 <span className="meaning-ar" dir="rtl" lang="ar">
@@ -73,8 +94,8 @@ export default function VideoPage() {
             </p>
             {word.examples
               .filter((example) => example.video_id === videoId)
-              .map((example, index) => (
-                <ExampleCard key={index} example={example} showVideo={false} />
+              .map((example, exampleIndex) => (
+                <ExampleCard key={exampleIndex} example={example} showVideo={false} />
               ))}
           </section>
         ))}

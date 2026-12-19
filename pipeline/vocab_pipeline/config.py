@@ -12,6 +12,7 @@ TRANSCRIPTS_DIR = DATA_DIR / "transcripts"
 EXTRACTIONS_DIR = DATA_DIR / "extractions"
 PROMPTS_DIR = DATA_DIR / "prompts"
 REVIEW_DIR = DATA_DIR / "review"
+TRANSLATIONS_DIR = DATA_DIR / "translations"
 PLAYLIST_FILE = DATA_DIR / "playlist.json"
 WORDS_FILE = DATA_DIR / "words.json"
 
@@ -41,6 +42,7 @@ DIRECTORIES = (
     EXTRACTIONS_DIR,
     PROMPTS_DIR,
     REVIEW_DIR,
+    TRANSLATIONS_DIR,
     PDF_DIR,
     ANKI_DIR,
 )

@@ -8,11 +8,14 @@ import PosFilter from "../components/PosFilter";
 import WordListItem from "../components/WordListItem";
 import EmptyState from "../components/EmptyState";
 
+type SortOption = "az" | "frequency" | "lesson";
+
 export default function NotebookPage() {
   const { data, error, loading } = useWordsData();
   const [query, setQuery] = useState("");
   const [videoId, setVideoId] = useState("");
   const [pos, setPos] = useState("");
+  const [sort, setSort] = useState<SortOption>("az");
 
   const words = useMemo(() => data?.words ?? [], [data]);
   const videos = useMemo(() => collectVideos(words), [words]);
@@ -21,6 +24,19 @@ export default function NotebookPage() {
     [words],
   );
   const results = useSearch(words, query, videoId, pos);
+  const sorted = useMemo(() => {
+    const list = [...results];
+    if (sort === "az") list.sort((a, b) => a.lemma.localeCompare(b.lemma));
+    if (sort === "frequency")
+      list.sort((a, b) => b.frequency - a.frequency || a.lemma.localeCompare(b.lemma));
+    if (sort === "lesson")
+      list.sort(
+        (a, b) =>
+          (a.examples[0]?.video_index ?? 999) - (b.examples[0]?.video_index ?? 999) ||
+          (a.examples[0]?.timestamp ?? 0) - (b.examples[0]?.timestamp ?? 0),
+      );
+    return list;
+  }, [results, sort]);
   const hasFilters = query !== "" || videoId !== "" || pos !== "";
 
   function clearFilters() {
@@ -59,7 +75,17 @@ export default function NotebookPage() {
       <section className="toolbar">
         <SearchBar value={query} onChange={setQuery} />
         <div className="filters">
-          <VideoFilter videos={videos} value={videoId} onChange={setVideoId} />
+          <div className="filter-group">
+            <VideoFilter videos={videos} value={videoId} onChange={setVideoId} />
+            <label className="select">
+              <span className="select-label">Sort</span>
+              <select value={sort} onChange={(event) => setSort(event.target.value as SortOption)}>
+                <option value="az">A → Z</option>
+                <option value="frequency">Most examples</option>
+                <option value="lesson">Lesson order</option>
+              </select>
+            </label>
+          </div>
           <PosFilter options={posOptions} value={pos} onChange={setPos} />
         </div>
       </section>
@@ -77,7 +103,7 @@ export default function NotebookPage() {
         <>
           <div className="results-row">
             <span>
-              {results.length} of {words.length} words
+              {sorted.length} of {words.length} words
             </span>
             {hasFilters && (
               <button type="button" className="link-button" onClick={clearFilters}>
@@ -85,9 +111,9 @@ export default function NotebookPage() {
               </button>
             )}
           </div>
-          {results.length > 0 ? (
+          {sorted.length > 0 ? (
             <ul className="word-list">
-              {results.map((word) => (
+              {sorted.map((word) => (
                 <WordListItem key={word.lemma} word={word} />
               ))}
             </ul>

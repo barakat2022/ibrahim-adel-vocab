@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --paper: #faf6ee;
   --paper-deep: #f2eadb;
   --card: #fffdf8;
@@ -16,4 +17,19 @@
   --font-word: "Palatino Linotype", "Iowan Old Style", Georgia, "Times New Roman", serif;
   --font-ar: "Segoe UI", "Dubai", Tahoma, sans-serif;
   --max-width: 1040px;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #15130f;
+  --paper-deep: #221f18;
+  --card: #1d1a15;
+  --ink: #f1eadc;
+  --ink-soft: #cdc2b0;
+  --muted: #978a76;
+  --line: #332e24;
+  --accent: #e0885a;
+  --accent-ink: #f6c4a6;
+  --accent-soft: #35251a;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.35);
 }
