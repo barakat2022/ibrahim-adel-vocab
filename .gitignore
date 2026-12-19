@@ -1,0 +1,24 @@
+# pipeline caches and raw media
+data/raw/
+data/audio/
+data/prompts/
+data/extractions/
+data/review/
+data/transcripts/
+exports/
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# dashboard
+dashboard/node_modules/
+dashboard/dist/
+dashboard/public/data/
+
+# misc
+.DS_Store
+Thumbs.db

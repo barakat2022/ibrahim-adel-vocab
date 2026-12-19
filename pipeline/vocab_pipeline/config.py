@@ -1,0 +1,51 @@
+from __future__ import annotations
+
+import os
+from pathlib import Path
+
+PIPELINE_DIR = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = PIPELINE_DIR.parent
+
+DATA_DIR = PROJECT_ROOT / "data"
+RAW_DIR = DATA_DIR / "raw"
+TRANSCRIPTS_DIR = DATA_DIR / "transcripts"
+EXTRACTIONS_DIR = DATA_DIR / "extractions"
+PROMPTS_DIR = DATA_DIR / "prompts"
+REVIEW_DIR = DATA_DIR / "review"
+PLAYLIST_FILE = DATA_DIR / "playlist.json"
+WORDS_FILE = DATA_DIR / "words.json"
+
+EXPORTS_DIR = PROJECT_ROOT / "exports"
+PDF_DIR = EXPORTS_DIR / "pdf"
+ANKI_DIR = EXPORTS_DIR / "anki"
+
+DASHBOARD_DIR = PROJECT_ROOT / "dashboard"
+DASHBOARD_DATA_DIR = DASHBOARD_DIR / "public" / "data"
+
+PROMPTS_SRC_DIR = PIPELINE_DIR / "prompts"
+
+PLAYLIST_URL = os.environ.get(
+    "VOCAB_PLAYLIST_URL",
+    "https://www.youtube.com/playlist?list=PLp22-4PivYmIFAnru_L7fnMhSV5YffLTZ",
+)
+
+# Subtitle language preference, best first.
+SUBTITLE_LANGS = ("en", "en-orig", "en-US", "en-GB")
+
+CHUNK_MAX_CHARS = 6000
+
+DIRECTORIES = (
+    DATA_DIR,
+    RAW_DIR,
+    TRANSCRIPTS_DIR,
+    EXTRACTIONS_DIR,
+    PROMPTS_DIR,
+    REVIEW_DIR,
+    PDF_DIR,
+    ANKI_DIR,
+)
+
+
+def ensure_dirs() -> None:
+    for directory in DIRECTORIES:
+        directory.mkdir(parents=True, exist_ok=True)

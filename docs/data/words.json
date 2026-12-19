@@ -1,0 +1,5481 @@
+{
+  "meta": {
+    "playlist_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف - المستوى الاول",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLp22-4PivYmIFAnru_L7fnMhSV5YffLTZ",
+    "generated_at": "2026-12-19T00:15:24Z",
+    "videos": 25,
+    "extraction_files": 32,
+    "words": 199,
+    "examples": 210
+  },
+  "words": [
+    {
+      "lemma": "abbreviation",
+      "forms": [
+        "abbreviation"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a short form of a word or phrase",
+      "meaning_ar": "اختصار",
+      "examples": [
+        {
+          "text_en": "these are abbreviations",
+          "text_ar": null,
+          "timestamp": 208,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "accountant",
+      "forms": [
+        "accountant"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person whose job is to keep and check financial records",
+      "meaning_ar": "محاسب",
+      "examples": [
+        {
+          "text_en": "my father is an accountant",
+          "text_ar": null,
+          "timestamp": 57,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "actor",
+      "forms": [
+        "actor"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who performs in films or plays",
+      "meaning_ar": "ممثل",
+      "examples": [
+        {
+          "text_en": "my uncle is an actor",
+          "text_ar": null,
+          "timestamp": 96,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "actress",
+      "forms": [
+        "actress"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a woman who performs in films or plays",
+      "meaning_ar": "ممثلة",
+      "examples": [
+        {
+          "text_en": "my aunt is an actress",
+          "text_ar": null,
+          "timestamp": 133,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "afternoon",
+      "forms": [
+        "afternoon"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the time between noon and evening",
+      "meaning_ar": "بعد الضهر",
+      "examples": [
+        {
+          "text_en": "she plays in the park at five in the afternoon",
+          "text_ar": null,
+          "timestamp": 729,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "agree on",
+      "forms": [
+        "agree on"
+      ],
+      "pos": [
+        "phrasal verb"
+      ],
+      "meaning_en": "to have the same opinion about something",
+      "meaning_ar": "يتفق على",
+      "examples": [
+        {
+          "text_en": "People can't agree on the number of continents in the world.",
+          "text_ar": null,
+          "timestamp": 518,
+          "video_id": "80tPPnffuMM",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
+          "video_index": 19
+        }
+      ],
+      "videos": [
+        "80tPPnffuMM"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "angry",
+      "forms": [
+        "angry"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "feeling strong displeasure",
+      "meaning_ar": "غضبان",
+      "examples": [
+        {
+          "text_en": "the small girl is angry",
+          "text_ar": null,
+          "timestamp": 91,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "ankle",
+      "forms": [
+        "ankle"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the joint between your leg and your foot",
+      "meaning_ar": "كاحل",
+      "examples": [
+        {
+          "text_en": "the basketball player twisted his ankle",
+          "text_ar": null,
+          "timestamp": 567,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "annoying",
+      "forms": [
+        "annoying"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "making you a little angry",
+      "meaning_ar": "مزعج",
+      "examples": [
+        {
+          "text_en": "flies are very annoying",
+          "text_ar": null,
+          "timestamp": 179,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "arm",
+      "forms": [
+        "arm"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the body part from your shoulder to your hand",
+      "meaning_ar": "دراع",
+      "examples": [
+        {
+          "text_en": "the boy broke his arm yesterday",
+          "text_ar": null,
+          "timestamp": 612,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "author",
+      "forms": [
+        "author"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who writes books",
+      "meaning_ar": "مؤلف",
+      "examples": [
+        {
+          "text_en": "Shakespeare is a famous author",
+          "text_ar": null,
+          "timestamp": 148,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "auxiliary verb",
+      "forms": [
+        "auxiliary verb"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a helping verb like am, is, are",
+      "meaning_ar": "فعل مساعد",
+      "examples": [
+        {
+          "text_en": "without an auxiliary verb",
+          "text_ar": null,
+          "timestamp": 132,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "back",
+      "forms": [
+        "back"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the rear part of your body, from neck to bottom",
+      "meaning_ar": "ضهر",
+      "examples": [
+        {
+          "text_en": "you should keep your back straight",
+          "text_ar": null,
+          "timestamp": 48,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "back pain",
+      "forms": [
+        "back pain"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "pain in your back",
+      "meaning_ar": "ألم في الضهر",
+      "examples": [
+        {
+          "text_en": "I have a back pain",
+          "text_ar": null,
+          "timestamp": 181,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "baker",
+      "forms": [
+        "baker"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who makes bread and cakes",
+      "meaning_ar": "خباز",
+      "examples": [
+        {
+          "text_en": "my grandfather is a baker",
+          "text_ar": null,
+          "timestamp": 167,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "baking hot",
+      "forms": [
+        "baking hot"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "extremely hot",
+      "meaning_ar": "حر شديد",
+      "examples": [
+        {
+          "text_en": "it is baking hot",
+          "text_ar": null,
+          "timestamp": 469,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "banker",
+      "forms": [
+        "banker"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who works in a bank",
+      "meaning_ar": "موظف بنك",
+      "examples": [
+        {
+          "text_en": "my mother is a banker",
+          "text_ar": null,
+          "timestamp": 198,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "barber",
+      "forms": [
+        "barber"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who cuts men's hair",
+      "meaning_ar": "حلاق",
+      "examples": [
+        {
+          "text_en": "my brother is a barber",
+          "text_ar": null,
+          "timestamp": 234,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "bear",
+      "forms": [
+        "bears"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "large heavy wild animals with thick fur",
+      "meaning_ar": "دب",
+      "examples": [
+        {
+          "text_en": "bears are lazy animals",
+          "text_ar": null,
+          "timestamp": 355,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "beautiful",
+      "forms": [
+        "beautiful"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "very pleasing to look at",
+      "meaning_ar": "جميل",
+      "examples": [
+        {
+          "text_en": "the tree is very beautiful",
+          "text_ar": null,
+          "timestamp": 102,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "bee",
+      "forms": [
+        "bees"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "small flying insects that make honey",
+      "meaning_ar": "نحلة",
+      "examples": [
+        {
+          "text_en": "bees make honey",
+          "text_ar": null,
+          "timestamp": 38,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "big",
+      "forms": [
+        "big"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "large in size",
+      "meaning_ar": "كبير",
+      "examples": [
+        {
+          "text_en": "the little boy writes the big elephant",
+          "text_ar": null,
+          "timestamp": 31,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "birthdate",
+      "forms": [
+        "birthdate"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the date you were born",
+      "meaning_ar": "تاريخ الميلاد",
+      "examples": [
+        {
+          "text_en": "how to say your birthdate in English",
+          "text_ar": null,
+          "timestamp": 698,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "brave",
+      "forms": [
+        "brave"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not afraid of danger or pain",
+      "meaning_ar": "شجاع",
+      "examples": [
+        {
+          "text_en": "the man is very brave",
+          "text_ar": null,
+          "timestamp": 115,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "break",
+      "forms": [
+        "broke"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to damage something so it separates into pieces",
+      "meaning_ar": "يكسر",
+      "examples": [
+        {
+          "text_en": "the boy broke his arm yesterday",
+          "text_ar": null,
+          "timestamp": 612,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "burglar",
+      "forms": [
+        "burglar"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who breaks into houses to steal",
+      "meaning_ar": "لص",
+      "examples": [
+        {
+          "text_en": "this man is a burglar",
+          "text_ar": null,
+          "timestamp": 281,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "butcher",
+      "forms": [
+        "butcher"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who sells meat",
+      "meaning_ar": "جزار",
+      "examples": [
+        {
+          "text_en": "my neighbor is a butcher",
+          "text_ar": null,
+          "timestamp": 265,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "calendar",
+      "forms": [
+        "calendar"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a system for organizing days, months and years",
+      "meaning_ar": "تقويم",
+      "examples": [
+        {
+          "text_en": "are the ones who created this calendar",
+          "text_ar": null,
+          "timestamp": 260,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "camel",
+      "forms": [
+        "camels"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "large animals with humps, living in the desert",
+      "meaning_ar": "جمل",
+      "examples": [
+        {
+          "text_en": "camels are patient",
+          "text_ar": null,
+          "timestamp": 53,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "capital letter",
+      "forms": [
+        "capital letters"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "large upper-case letters like A, B, C",
+      "meaning_ar": "حروف كبيرة",
+      "examples": [
+        {
+          "text_en": "the letters here are capital letters",
+          "text_ar": null,
+          "timestamp": 205,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "capitalize",
+      "forms": [
+        "capitalized"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "written with a capital letter",
+      "meaning_ar": "مكتوب بحرف كبير",
+      "examples": [
+        {
+          "text_en": "the first letter of the month is always capitalized",
+          "text_ar": null,
+          "timestamp": 607,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "careful",
+      "forms": [
+        "careful"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "paying attention to avoid harm or mistakes",
+      "meaning_ar": "حريص",
+      "examples": [
+        {
+          "text_en": "the fat man is not careful",
+          "text_ar": null,
+          "timestamp": 137,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "careless",
+      "forms": [
+        "careless"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not paying enough attention",
+      "meaning_ar": "مهمل",
+      "examples": [
+        {
+          "text_en": "i don't like this careless man",
+          "text_ar": null,
+          "timestamp": 158,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "carpenter",
+      "forms": [
+        "carpenter"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who makes and repairs wooden things",
+      "meaning_ar": "نجار",
+      "examples": [
+        {
+          "text_en": "my brother is a carpenter",
+          "text_ar": null,
+          "timestamp": 320,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "cheap",
+      "forms": [
+        "cheap"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "costing little money",
+      "meaning_ar": "رخيص",
+      "examples": [
+        {
+          "text_en": "some people have cheap cars and some people have expensive cars",
+          "text_ar": null,
+          "timestamp": 78,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "cheek",
+      "forms": [
+        "cheek"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the side of your face below your eye",
+      "meaning_ar": "خد",
+      "examples": [
+        {
+          "text_en": "don't touch my cheek I have a toothache",
+          "text_ar": null,
+          "timestamp": 696,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "chef",
+      "forms": [
+        "chef"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a professional cook",
+      "meaning_ar": "شيف",
+      "examples": [
+        {
+          "text_en": "my friend is a chef",
+          "text_ar": null,
+          "timestamp": 302,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "cherry",
+      "forms": [
+        "cherries"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "small round red fruits with stones",
+      "meaning_ar": "كرز",
+      "examples": [
+        {
+          "text_en": "my father-in-law picks cherries",
+          "text_ar": null,
+          "timestamp": 501,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "chicken",
+      "forms": [
+        "chicken"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a farm bird kept for eggs and meat",
+      "meaning_ar": "فرخة",
+      "examples": [
+        {
+          "text_en": "the chicken has many eggs",
+          "text_ar": null,
+          "timestamp": 66,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "child",
+      "forms": [
+        "children"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "young people; the plural of child",
+      "meaning_ar": "أطفال",
+      "examples": [
+        {
+          "text_en": "kids we child children",
+          "text_ar": null,
+          "timestamp": 185,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "chin",
+      "forms": [
+        "chin"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the part of your face below your mouth",
+      "meaning_ar": "ذقن",
+      "examples": [
+        {
+          "text_en": "Steve Jobs liked to hold his chin",
+          "text_ar": null,
+          "timestamp": 223,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "clever",
+      "forms": [
+        "clever"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "quick to understand and learn",
+      "meaning_ar": "ذكي",
+      "examples": [
+        {
+          "text_en": "my friend is very clever",
+          "text_ar": null,
+          "timestamp": 174,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "clock",
+      "forms": [
+        "clock"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a device that shows the time",
+      "meaning_ar": "ساعة (الجهاز)",
+      "examples": [
+        {
+          "text_en": "watch well if not clock",
+          "text_ar": null,
+          "timestamp": 150,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "cloud",
+      "forms": [
+        "cloud"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "white or grey shape in the sky",
+      "meaning_ar": "سحابة",
+      "examples": [
+        {
+          "text_en": "a small cloud",
+          "text_ar": null,
+          "timestamp": 254,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        },
+        {
+          "text_en": "there is not a cloud in the sky",
+          "text_ar": null,
+          "timestamp": 638,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "cloudy",
+      "forms": [
+        "cloudy"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "covered with clouds",
+      "meaning_ar": "غائم",
+      "examples": [
+        {
+          "text_en": "mostly cloudy partly cloudy",
+          "text_ar": null,
+          "timestamp": 283,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "cold",
+      "forms": [
+        "cold"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having a low temperature",
+      "meaning_ar": "بارد",
+      "examples": [
+        {
+          "text_en": "my drink is hot but you drink is cold",
+          "text_ar": null,
+          "timestamp": 140,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        },
+        {
+          "text_en": "it is cold today",
+          "text_ar": null,
+          "timestamp": 486,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U",
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "column",
+      "forms": [
+        "column"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a vertical section, e.g. one part of a written date",
+      "meaning_ar": "عمود",
+      "examples": [
+        {
+          "text_en": "The first column is the day",
+          "text_ar": null,
+          "timestamp": 510,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "confusion",
+      "forms": [
+        "confusion"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a state of not understanding clearly",
+      "meaning_ar": "ارتباك",
+      "examples": [
+        {
+          "text_en": "See the confusion people are in?",
+          "text_ar": null,
+          "timestamp": 572,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "continent",
+      "forms": [
+        "continent"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "one of the large land areas of the world",
+      "meaning_ar": "قارة",
+      "examples": [
+        {
+          "text_en": "People can't agree on the number of continents in the world.",
+          "text_ar": null,
+          "timestamp": 518,
+          "video_id": "80tPPnffuMM",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
+          "video_index": 19
+        }
+      ],
+      "videos": [
+        "80tPPnffuMM"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "conversation",
+      "forms": [
+        "conversation"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "talking with someone",
+      "meaning_ar": "محادثة",
+      "examples": [
+        {
+          "text_en": "but in conversation",
+          "text_ar": null,
+          "timestamp": 359,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "cousin",
+      "forms": [
+        "cousin"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the child of your uncle or aunt",
+      "meaning_ar": "ابن أو بنت العم/الخال",
+      "examples": [
+        {
+          "text_en": "my cousin likes pineapple",
+          "text_ar": null,
+          "timestamp": 54,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "coward",
+      "forms": [
+        "coward"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who lacks courage",
+      "meaning_ar": "جبان",
+      "examples": [
+        {
+          "text_en": "look at the coward boy",
+          "text_ar": null,
+          "timestamp": 125,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "criminal",
+      "forms": [
+        "criminal"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who has committed a crime",
+      "meaning_ar": "مجرم",
+      "examples": [
+        {
+          "text_en": "I don't like criminals",
+          "text_ar": null,
+          "timestamp": 336,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "crocodile",
+      "forms": [
+        "crocodiles"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "large dangerous reptiles that live in rivers",
+      "meaning_ar": "تمساح",
+      "examples": [
+        {
+          "text_en": "crocodiles are very dangerous animals",
+          "text_ar": null,
+          "timestamp": 95,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "cute",
+      "forms": [
+        "cute"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "pretty and charming",
+      "meaning_ar": "لطيف",
+      "examples": [
+        {
+          "text_en": "i have a cat it is very cute",
+          "text_ar": null,
+          "timestamp": 189,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "dangerous",
+      "forms": [
+        "dangerous"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "likely to cause harm",
+      "meaning_ar": "خطير",
+      "examples": [
+        {
+          "text_en": "the lion is not cute it is dangerous",
+          "text_ar": null,
+          "timestamp": 216,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "date",
+      "forms": [
+        "date"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the day, month and year of something",
+      "meaning_ar": "تاريخ",
+      "examples": [
+        {
+          "text_en": "we'll learn how to say the date",
+          "text_ar": null,
+          "timestamp": 2,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "daughter",
+      "forms": [
+        "daughter"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "someone's female child",
+      "meaning_ar": "ابنة",
+      "examples": [
+        {
+          "text_en": "my daughter eats plum",
+          "text_ar": null,
+          "timestamp": 137,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "day",
+      "forms": [
+        "day"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "one of the parts of a date (day of the month)",
+      "meaning_ar": "يوم",
+      "examples": [
+        {
+          "text_en": "you need to say the day, month, and year",
+          "text_ar": null,
+          "timestamp": 34,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "deep",
+      "forms": [
+        "deep"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "going far down",
+      "meaning_ar": "عميق",
+      "examples": [
+        {
+          "text_en": "deep shallow deep shallow deep",
+          "text_ar": null,
+          "timestamp": 157,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "deer",
+      "forms": [
+        "deer"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a graceful wild animal with long legs",
+      "meaning_ar": "غزال",
+      "examples": [
+        {
+          "text_en": "look at the beautiful deer",
+          "text_ar": null,
+          "timestamp": 103,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "degree",
+      "forms": [
+        "degrees"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a unit for measuring temperature",
+      "meaning_ar": "درجة",
+      "examples": [
+        {
+          "text_en": "it is 30 degrees",
+          "text_ar": null,
+          "timestamp": 433,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "difficult",
+      "forms": [
+        "difficult"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not easy; needing effort",
+      "meaning_ar": "صعب",
+      "examples": [
+        {
+          "text_en": "people say English is difficult but I think it is very easy",
+          "text_ar": null,
+          "timestamp": 308,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "divorced",
+      "forms": [
+        "divorced"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "no longer married",
+      "meaning_ar": "مطلق",
+      "examples": [
+        {
+          "text_en": "single married divorced",
+          "text_ar": null,
+          "timestamp": 925,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "do you have the time",
+      "forms": [
+        "do you have the time"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "politely asking someone for the time",
+      "meaning_ar": "معاك الساعة؟",
+      "examples": [
+        {
+          "text_en": "do you have the time",
+          "text_ar": null,
+          "timestamp": 281,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "dolphin",
+      "forms": [
+        "dolphins"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "smart sea animals that are friendly to people",
+      "meaning_ar": "دلفين",
+      "examples": [
+        {
+          "text_en": "dolphins are very friendly to people",
+          "text_ar": null,
+          "timestamp": 123,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "duck",
+      "forms": [
+        "ducks"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "birds that swim in water",
+      "meaning_ar": "بطة",
+      "examples": [
+        {
+          "text_en": "ducks like to swim",
+          "text_ar": null,
+          "timestamp": 132,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "earthquake",
+      "forms": [
+        "earthquake"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a sudden strong shaking of the ground",
+      "meaning_ar": "زلزال",
+      "examples": [
+        {
+          "text_en": "Buildings in Japan swing during earthquake.",
+          "text_ar": null,
+          "timestamp": 501,
+          "video_id": "80tPPnffuMM",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
+          "video_index": 19
+        }
+      ],
+      "videos": [
+        "80tPPnffuMM"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "easy",
+      "forms": [
+        "easy"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not difficult",
+      "meaning_ar": "سهل",
+      "examples": [
+        {
+          "text_en": "people say English is difficult but I think it is very easy",
+          "text_ar": null,
+          "timestamp": 308,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "egg",
+      "forms": [
+        "eggs"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "round things laid by birds",
+      "meaning_ar": "بيضة",
+      "examples": [
+        {
+          "text_en": "the chicken has many eggs",
+          "text_ar": null,
+          "timestamp": 66,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "elephant",
+      "forms": [
+        "elephants"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "very large grey animals with a long trunk",
+      "meaning_ar": "فيل",
+      "examples": [
+        {
+          "text_en": "did you know that elephants can swim",
+          "text_ar": null,
+          "timestamp": 147,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "evening",
+      "forms": [
+        "evening"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the time at the end of the day",
+      "meaning_ar": "مساء",
+      "examples": [
+        {
+          "text_en": "he eats dinner at 8:00 in the evening",
+          "text_ar": null,
+          "timestamp": 748,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "excited",
+      "forms": [
+        "excited"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "very enthusiastic and eager",
+      "meaning_ar": "متحمس",
+      "examples": [
+        {
+          "text_en": "the small girl is excited",
+          "text_ar": null,
+          "timestamp": 252,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "expensive",
+      "forms": [
+        "expensive"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "costing a lot of money",
+      "meaning_ar": "غالي",
+      "examples": [
+        {
+          "text_en": "some people have cheap cars and some people have expensive cars",
+          "text_ar": null,
+          "timestamp": 78,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "eyebrow",
+      "forms": [
+        "eyebrows"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the hair above your eyes",
+      "meaning_ar": "حاجب",
+      "examples": [
+        {
+          "text_en": "some people have thin eyebrows and some other people have thick eyebrows",
+          "text_ar": null,
+          "timestamp": 275,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "famous",
+      "forms": [
+        "famous"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "known by many people",
+      "meaning_ar": "مشهور",
+      "examples": [
+        {
+          "text_en": "the boy and the girl are famous",
+          "text_ar": null,
+          "timestamp": 269,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "fat",
+      "forms": [
+        "fat"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having a lot of extra weight",
+      "meaning_ar": "تخين",
+      "examples": [
+        {
+          "text_en": "the man is fat",
+          "text_ar": null,
+          "timestamp": 841,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "father-in-law",
+      "forms": [
+        "father-in-law"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the father of your husband or wife",
+      "meaning_ar": "حمو (أب الزوج أو الزوجة)",
+      "examples": [
+        {
+          "text_en": "my father-in-law picks cherries",
+          "text_ar": null,
+          "timestamp": 501,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "few",
+      "forms": [
+        "few"
+      ],
+      "pos": [
+        "determiner"
+      ],
+      "meaning_en": "a small number of",
+      "meaning_ar": "قليل",
+      "examples": [
+        {
+          "text_en": "many people play games but a few people read books",
+          "text_ar": null,
+          "timestamp": 463,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "fly",
+      "forms": [
+        "flies"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "small flying insects",
+      "meaning_ar": "ذبابة",
+      "examples": [
+        {
+          "text_en": "flies are very annoying",
+          "text_ar": null,
+          "timestamp": 179,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "fog",
+      "forms": [
+        "fog"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "thick mist near the ground",
+      "meaning_ar": "شبورة",
+      "examples": [
+        {
+          "text_en": "foggy fog foggy",
+          "text_ar": null,
+          "timestamp": 339,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "foggy",
+      "forms": [
+        "foggy"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "with thick mist near the ground",
+      "meaning_ar": "فيه شبورة",
+      "examples": [
+        {
+          "text_en": "foggy fog foggy",
+          "text_ar": null,
+          "timestamp": 339,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "foot",
+      "forms": [
+        "feet"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the body parts at the end of your legs",
+      "meaning_ar": "قدم",
+      "examples": [
+        {
+          "text_en": "what size are your feet",
+          "text_ar": null,
+          "timestamp": 371,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "forehead",
+      "forms": [
+        "forehead"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the part of your face above your eyes",
+      "meaning_ar": "جبهة",
+      "examples": [
+        {
+          "text_en": "the little girl slapped her forehead",
+          "text_ar": null,
+          "timestamp": 488,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "fox",
+      "forms": [
+        "foxes"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "wild animals known for being clever",
+      "meaning_ar": "تعلب",
+      "examples": [
+        {
+          "text_en": "foxes are very sly",
+          "text_ar": null,
+          "timestamp": 188,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "fraction",
+      "forms": [
+        "fractions"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "numbers like 1/2 or 3/4",
+      "meaning_ar": "كسور",
+      "examples": [
+        {
+          "text_en": "learn about fractions",
+          "text_ar": null,
+          "timestamp": 787,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "freezing",
+      "forms": [
+        "freezing"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "extremely cold",
+      "meaning_ar": "برد قارص",
+      "examples": [
+        {
+          "text_en": "it is freezing cold",
+          "text_ar": null,
+          "timestamp": 492,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "friendly",
+      "forms": [
+        "friendly"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "kind and pleasant to others",
+      "meaning_ar": "ودود",
+      "examples": [
+        {
+          "text_en": "my work friends are friendly",
+          "text_ar": null,
+          "timestamp": 286,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "frog",
+      "forms": [
+        "frog"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small green jumping animal that lives near water",
+      "meaning_ar": "ضفدع",
+      "examples": [
+        {
+          "text_en": "the frog wants to eat",
+          "text_ar": null,
+          "timestamp": 245,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "fruit",
+      "forms": [
+        "fruit"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the sweet part of a plant that you eat",
+      "meaning_ar": "فاكهة",
+      "examples": [
+        {
+          "text_en": "my parents make fruit juice",
+          "text_ar": null,
+          "timestamp": 534,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "goat",
+      "forms": [
+        "goat"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a farm animal with horns and a beard",
+      "meaning_ar": "عنزة / جدي",
+      "examples": [
+        {
+          "text_en": "my nephew plays with the goat",
+          "text_ar": null,
+          "timestamp": 254,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "grammar",
+      "forms": [
+        "grammar"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the rules for how a language works",
+      "meaning_ar": "قواعد",
+      "examples": [
+        {
+          "text_en": "Don't worry about the grammar right now",
+          "text_ar": null,
+          "timestamp": 710,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "granddaughter",
+      "forms": [
+        "granddaughter"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the daughter of your child",
+      "meaning_ar": "حفيدة",
+      "examples": [
+        {
+          "text_en": "my granddaughter plays with grapes",
+          "text_ar": null,
+          "timestamp": 357,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "grandparent",
+      "forms": [
+        "grandparents"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the parents of your father or mother",
+      "meaning_ar": "أجداد",
+      "examples": [
+        {
+          "text_en": "my grandparents give me fruit",
+          "text_ar": null,
+          "timestamp": 568,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "grandson",
+      "forms": [
+        "grandson"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the son of your child",
+      "meaning_ar": "حفيد",
+      "examples": [
+        {
+          "text_en": "my grandson is cute he likes to eat pear",
+          "text_ar": null,
+          "timestamp": 329,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "grape",
+      "forms": [
+        "grapes"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "small round green or purple fruits that grow in bunches",
+      "meaning_ar": "عنب",
+      "examples": [
+        {
+          "text_en": "my granddaughter plays with grapes",
+          "text_ar": null,
+          "timestamp": 357,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "gregorian",
+      "forms": [
+        "Gregorian"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "relating to the common Western calendar",
+      "meaning_ar": "ميلادي",
+      "examples": [
+        {
+          "text_en": "how to say \"Gregorian\"",
+          "text_ar": null,
+          "timestamp": 95,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "half past",
+      "forms": [
+        "half past"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "thirty minutes after the hour",
+      "meaning_ar": "والنص",
+      "examples": [
+        {
+          "text_en": "it is half-past ten",
+          "text_ar": null,
+          "timestamp": 541,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        },
+        {
+          "text_en": "it is half past seven",
+          "text_ar": null,
+          "timestamp": 656,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "happy",
+      "forms": [
+        "happy"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "feeling joy or pleasure",
+      "meaning_ar": "سعيد",
+      "examples": [
+        {
+          "text_en": "the cute baby is very happy",
+          "text_ar": null,
+          "timestamp": 234,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "hard-working",
+      "forms": [
+        "hardworking"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "working with a lot of effort",
+      "meaning_ar": "مجتهد",
+      "examples": [
+        {
+          "text_en": "ants are very hardworking",
+          "text_ar": null,
+          "timestamp": 372,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "headache",
+      "forms": [
+        "headache"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a pain in your head",
+      "meaning_ar": "صداع",
+      "examples": [
+        {
+          "text_en": "is my headache",
+          "text_ar": null,
+          "timestamp": 638,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        },
+        {
+          "text_en": "the man has a strong headache",
+          "text_ar": null,
+          "timestamp": 794,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "heavy",
+      "forms": [
+        "heavy"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "weighing a lot",
+      "meaning_ar": "تقيل",
+      "examples": [
+        {
+          "text_en": "the black ball is heavy but the red ball is light",
+          "text_ar": null,
+          "timestamp": 334,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "hippo",
+      "forms": [
+        "hippo"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a huge heavy animal that lives in rivers",
+      "meaning_ar": "فرس النهر",
+      "examples": [
+        {
+          "text_en": "the hippo can walk underwater",
+          "text_ar": null,
+          "timestamp": 271,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "hot",
+      "forms": [
+        "hot"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having a high temperature",
+      "meaning_ar": "ساخن",
+      "examples": [
+        {
+          "text_en": "my drink is hot but you drink is cold",
+          "text_ar": null,
+          "timestamp": 140,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        },
+        {
+          "text_en": "it is hot today",
+          "text_ar": null,
+          "timestamp": 455,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U",
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "hour",
+      "forms": [
+        "hour"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a period of 60 minutes",
+      "meaning_ar": "ساعة (60 دقيقة)",
+      "examples": [
+        {
+          "text_en": "hour minute second",
+          "text_ar": null,
+          "timestamp": 93,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "hurt",
+      "forms": [
+        "hurt"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to feel pain or cause pain",
+      "meaning_ar": "يألم / يؤذي",
+      "examples": [
+        {
+          "text_en": "my back hurts",
+          "text_ar": null,
+          "timestamp": 141,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        },
+        {
+          "text_en": "the fat man hurt his knee",
+          "text_ar": null,
+          "timestamp": 387,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "illogical",
+      "forms": [
+        "illogical"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not making sense",
+      "meaning_ar": "غير منطقي",
+      "examples": [
+        {
+          "text_en": "Of course, that's illogical",
+          "text_ar": null,
+          "timestamp": 275,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "kangaroo",
+      "forms": [
+        "kangaroos"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "animals from Australia that jump on two legs",
+      "meaning_ar": "كانجرو",
+      "examples": [
+        {
+          "text_en": "kangaroos can run fast",
+          "text_ar": null,
+          "timestamp": 296,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "knee",
+      "forms": [
+        "knee"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the middle joint of your leg",
+      "meaning_ar": "رُكبة",
+      "examples": [
+        {
+          "text_en": "the fat man hurt his knee",
+          "text_ar": null,
+          "timestamp": 387,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "lazy",
+      "forms": [
+        "lazy"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not wanting to work",
+      "meaning_ar": "كسول",
+      "examples": [
+        {
+          "text_en": "bears are lazy animals",
+          "text_ar": null,
+          "timestamp": 355,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "lemon",
+      "forms": [
+        "lemon"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a yellow sour fruit",
+      "meaning_ar": "ليمون",
+      "examples": [
+        {
+          "text_en": "my stepfather hates lemon",
+          "text_ar": null,
+          "timestamp": 410,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "light",
+      "forms": [
+        "light"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not heavy",
+      "meaning_ar": "خفيف",
+      "examples": [
+        {
+          "text_en": "the black ball is heavy but the red ball is light",
+          "text_ar": null,
+          "timestamp": 334,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "lightning",
+      "forms": [
+        "lightning"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a bright flash of light in a storm",
+      "meaning_ar": "برق",
+      "examples": [
+        {
+          "text_en": "two thousand people are killed by lightning every year",
+          "text_ar": null,
+          "timestamp": 631,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "lime",
+      "forms": [
+        "lime"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small green sour fruit",
+      "meaning_ar": "ليمون أخضر",
+      "examples": [
+        {
+          "text_en": "my stepmother cooks with lime",
+          "text_ar": null,
+          "timestamp": 434,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "little",
+      "forms": [
+        "little"
+      ],
+      "pos": [
+        "adjective",
+        "determiner"
+      ],
+      "meaning_en": "small in size",
+      "meaning_ar": "صغير",
+      "examples": [
+        {
+          "text_en": "the little boy writes the big elephant",
+          "text_ar": null,
+          "timestamp": 31,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        },
+        {
+          "text_en": "he drinks much coffee and a little water",
+          "text_ar": null,
+          "timestamp": 517,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 2,
+      "status": "needs_review",
+      "review_notes": [
+        "different meaning: \"a small amount of\""
+      ]
+    },
+    {
+      "lemma": "long",
+      "forms": [
+        "long"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "measuring a lot from end to end",
+      "meaning_ar": "طويل",
+      "examples": [
+        {
+          "text_en": "the snake is long",
+          "text_ar": null,
+          "timestamp": 395,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "lucky",
+      "forms": [
+        "lucky"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having good luck",
+      "meaning_ar": "محظوظ",
+      "examples": [
+        {
+          "text_en": "the football player is lucky",
+          "text_ar": null,
+          "timestamp": 299,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "many",
+      "forms": [
+        "many"
+      ],
+      "pos": [
+        "determiner"
+      ],
+      "meaning_en": "a large number of",
+      "meaning_ar": "كثير",
+      "examples": [
+        {
+          "text_en": "many people play games but a few people read books",
+          "text_ar": null,
+          "timestamp": 463,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "married",
+      "forms": [
+        "married"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having a husband or wife",
+      "meaning_ar": "متجوز",
+      "examples": [
+        {
+          "text_en": "single married divorced",
+          "text_ar": null,
+          "timestamp": 925,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "minute",
+      "forms": [
+        "minute"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a period of 60 seconds",
+      "meaning_ar": "دقيقة",
+      "examples": [
+        {
+          "text_en": "hour minute second",
+          "text_ar": null,
+          "timestamp": 93,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "moment",
+      "forms": [
+        "moment"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a very short period of time",
+      "meaning_ar": "لحظة",
+      "examples": [
+        {
+          "text_en": "man a moment",
+          "text_ar": null,
+          "timestamp": 89,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "month",
+      "forms": [
+        "month"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "one of the twelve parts of a year",
+      "meaning_ar": "شهر",
+      "examples": [
+        {
+          "text_en": "you need to say the day, month, and year",
+          "text_ar": null,
+          "timestamp": 34,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "morning",
+      "forms": [
+        "morning"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the early part of the day",
+      "meaning_ar": "صباح",
+      "examples": [
+        {
+          "text_en": "I wake up at 7 in the morning",
+          "text_ar": null,
+          "timestamp": 721,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "mostly sunny",
+      "forms": [
+        "mostly sunny"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "sunny most of the time",
+      "meaning_ar": "مشمس أغلب الوقت",
+      "examples": [
+        {
+          "text_en": "mostly sunny mostly sunny",
+          "text_ar": null,
+          "timestamp": 231,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "mother-in-law",
+      "forms": [
+        "mother-in-law"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the mother of your husband or wife",
+      "meaning_ar": "حماة (أم الزوج أو الزوجة)",
+      "examples": [
+        {
+          "text_en": "my mother-in-law likes tangerine",
+          "text_ar": null,
+          "timestamp": 481,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "much",
+      "forms": [
+        "much"
+      ],
+      "pos": [
+        "determiner"
+      ],
+      "meaning_en": "a large amount of",
+      "meaning_ar": "كثير",
+      "examples": [
+        {
+          "text_en": "he drinks much coffee and a little water",
+          "text_ar": null,
+          "timestamp": 517,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "narrow",
+      "forms": [
+        "narrow"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not wide",
+      "meaning_ar": "ضيق",
+      "examples": [
+        {
+          "text_en": "our street is very narrow",
+          "text_ar": null,
+          "timestamp": 794,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "neighbor",
+      "forms": [
+        "neighbor"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who lives near you",
+      "meaning_ar": "جار",
+      "examples": [
+        {
+          "text_en": "my neighbor is a butcher",
+          "text_ar": null,
+          "timestamp": 265,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "nephew",
+      "forms": [
+        "nephew"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the son of your brother or sister",
+      "meaning_ar": "ابن الأخ أو الأخت",
+      "examples": [
+        {
+          "text_en": "my nephew likes to eat peach",
+          "text_ar": null,
+          "timestamp": 274,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "niece",
+      "forms": [
+        "niece"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the daughter of your brother or sister",
+      "meaning_ar": "بنت الأخ أو الأخت",
+      "examples": [
+        {
+          "text_en": "my niece eats watermelon",
+          "text_ar": null,
+          "timestamp": 211,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "o'clock",
+      "forms": [
+        "o'clock"
+      ],
+      "pos": [
+        "adverb"
+      ],
+      "meaning_en": "used to say the exact hour",
+      "meaning_ar": "الساعة كذا",
+      "examples": [
+        {
+          "text_en": "it is 4 o'clock",
+          "text_ar": null,
+          "timestamp": 115,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "occupation",
+      "forms": [
+        "occupation"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "control of a country by a foreign army",
+      "meaning_ar": "احتلال",
+      "examples": [
+        {
+          "text_en": "under British occupation",
+          "text_ar": null,
+          "timestamp": 515,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "octopus",
+      "forms": [
+        "octopus"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a sea animal with eight arms",
+      "meaning_ar": "أخطبوط",
+      "examples": [
+        {
+          "text_en": "the octopus can swim and walk",
+          "text_ar": null,
+          "timestamp": 321,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "old",
+      "forms": [
+        "old"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having lived for a long time",
+      "meaning_ar": "كبير في السن",
+      "examples": [
+        {
+          "text_en": "the old man is happy",
+          "text_ar": null,
+          "timestamp": 342,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "owl",
+      "forms": [
+        "owls"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "birds with big eyes that are active at night",
+      "meaning_ar": "بومة",
+      "examples": [
+        {
+          "text_en": "baby owls are very cute",
+          "text_ar": null,
+          "timestamp": 338,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "parent",
+      "forms": [
+        "parents"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "your father and mother",
+      "meaning_ar": "والدان",
+      "examples": [
+        {
+          "text_en": "my parents make fruit juice",
+          "text_ar": null,
+          "timestamp": 534,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "partly sunny",
+      "forms": [
+        "partly sunny"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "sunny some of the time, with some clouds",
+      "meaning_ar": "مشمس جزئيًا",
+      "examples": [
+        {
+          "text_en": "partly sunny partly sunny",
+          "text_ar": null,
+          "timestamp": 209,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "passive voice",
+      "forms": [
+        "passive voice"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the grammar form where the action is done to the subject",
+      "meaning_ar": "المبني للمجهول",
+      "examples": [
+        {
+          "text_en": "We'll study the passive voice later",
+          "text_ar": null,
+          "timestamp": 712,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "patient",
+      "forms": [
+        "patient"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "able to wait calmly",
+      "meaning_ar": "صبور",
+      "examples": [
+        {
+          "text_en": "camels are patient",
+          "text_ar": null,
+          "timestamp": 53,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "peach",
+      "forms": [
+        "peach"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a soft round fruit with a large stone",
+      "meaning_ar": "خوخ",
+      "examples": [
+        {
+          "text_en": "my nephew likes to eat peach",
+          "text_ar": null,
+          "timestamp": 274,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "pear",
+      "forms": [
+        "pear"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a sweet fruit shaped like a bell",
+      "meaning_ar": "كمثرى",
+      "examples": [
+        {
+          "text_en": "my grandson is cute he likes to eat pear",
+          "text_ar": null,
+          "timestamp": 329,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "period",
+      "forms": [
+        "period"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the dot (.) at the end of a sentence",
+      "meaning_ar": "نقطة",
+      "examples": [
+        {
+          "text_en": "there's a period after each letter",
+          "text_ar": null,
+          "timestamp": 205,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "pineapple",
+      "forms": [
+        "pineapple"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a sweet tropical fruit with a rough skin",
+      "meaning_ar": "أناناس",
+      "examples": [
+        {
+          "text_en": "my cousin likes pineapple",
+          "text_ar": null,
+          "timestamp": 54,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "plum",
+      "forms": [
+        "plum"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small round fruit, usually purple or red",
+      "meaning_ar": "برقوق",
+      "examples": [
+        {
+          "text_en": "my daughter eats plum",
+          "text_ar": null,
+          "timestamp": 137,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "pocket watch",
+      "forms": [
+        "pocket watch"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small watch carried in your pocket",
+      "meaning_ar": "ساعة جيب",
+      "examples": [
+        {
+          "text_en": "pocket watch pocket watch",
+          "text_ar": null,
+          "timestamp": 144,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "police officer",
+      "forms": [
+        "police officer"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a member of the police",
+      "meaning_ar": "ضابط شرطة",
+      "examples": [
+        {
+          "text_en": "my aunt is a police officer",
+          "text_ar": null,
+          "timestamp": 352,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "poor",
+      "forms": [
+        "poor"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having very little money",
+      "meaning_ar": "فقير",
+      "examples": [
+        {
+          "text_en": "a pub poor only a few people in the world are super rich",
+          "text_ar": null,
+          "timestamp": 620,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "preposition",
+      "forms": [
+        "preposition"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small word like in, on, at that links words",
+      "meaning_ar": "حرف جر",
+      "examples": [
+        {
+          "text_en": "which prepositions go with the year and month",
+          "text_ar": null,
+          "timestamp": 7,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "quarter past",
+      "forms": [
+        "quarter past"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "fifteen minutes after the hour",
+      "meaning_ar": "والربع",
+      "examples": [
+        {
+          "text_en": "it's a quarter past nine",
+          "text_ar": null,
+          "timestamp": 487,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "quarter to",
+      "forms": [
+        "quarter to"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "fifteen minutes before the hour",
+      "meaning_ar": "إلا ربع",
+      "examples": [
+        {
+          "text_en": "it is a quarter to ten",
+          "text_ar": null,
+          "timestamp": 600,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        },
+        {
+          "text_en": "it's a quarter to twelve",
+          "text_ar": null,
+          "timestamp": 627,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "rain",
+      "forms": [
+        "rain"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "water falling from the sky",
+      "meaning_ar": "مطر",
+      "examples": [
+        {
+          "text_en": "it is pouring with rain",
+          "text_ar": null,
+          "timestamp": 532,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "raining cats and dogs",
+      "forms": [
+        "raining cats and dogs"
+      ],
+      "pos": [
+        "idiom"
+      ],
+      "meaning_en": "raining very heavily",
+      "meaning_ar": "مطر شديد",
+      "examples": [
+        {
+          "text_en": "it is raining cats and dogs",
+          "text_ar": null,
+          "timestamp": 546,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "rich",
+      "forms": [
+        "rich"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having a lot of money",
+      "meaning_ar": "غني",
+      "examples": [
+        {
+          "text_en": "only a few people in the world are super rich",
+          "text_ar": null,
+          "timestamp": 620,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "second",
+      "forms": [
+        "second"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a very short unit of time",
+      "meaning_ar": "ثانية",
+      "examples": [
+        {
+          "text_en": "hour minute second",
+          "text_ar": null,
+          "timestamp": 93,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "shallow",
+      "forms": [
+        "shallow"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not deep",
+      "meaning_ar": "ضحل",
+      "examples": [
+        {
+          "text_en": "the children swimming pool is shallow",
+          "text_ar": null,
+          "timestamp": 169,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "short",
+      "forms": [
+        "short"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not long; not tall",
+      "meaning_ar": "قصير",
+      "examples": [
+        {
+          "text_en": "the snake is short",
+          "text_ar": null,
+          "timestamp": 402,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "single",
+      "forms": [
+        "single"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not married",
+      "meaning_ar": "أعزب",
+      "examples": [
+        {
+          "text_en": "single married divorced",
+          "text_ar": null,
+          "timestamp": 925,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "size",
+      "forms": [
+        "size"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "how big or small something is",
+      "meaning_ar": "مقاس",
+      "examples": [
+        {
+          "text_en": "what size are your feet",
+          "text_ar": null,
+          "timestamp": 371,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "slap",
+      "forms": [
+        "slap"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to hit with the flat of your hand",
+      "meaning_ar": "يصفع",
+      "examples": [
+        {
+          "text_en": "the little girl slapped her forehead",
+          "text_ar": null,
+          "timestamp": 488,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "sly",
+      "forms": [
+        "sly"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "clever in a secret or tricky way",
+      "meaning_ar": "ماكر",
+      "examples": [
+        {
+          "text_en": "foxes are very sly",
+          "text_ar": null,
+          "timestamp": 188,
+          "video_id": "Th9S81mblxo",
+          "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
+          "video_index": 6
+        }
+      ],
+      "videos": [
+        "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "snow",
+      "forms": [
+        "snow"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "soft white ice falling from the sky",
+      "meaning_ar": "تلج",
+      "examples": [
+        {
+          "text_en": "you go about highway rainy snow",
+          "text_ar": null,
+          "timestamp": 385,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "snowy",
+      "forms": [
+        "snowy"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "with snow",
+      "meaning_ar": "فيه تلج",
+      "examples": [
+        {
+          "text_en": "they will go snowy",
+          "text_ar": null,
+          "timestamp": 391,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "son",
+      "forms": [
+        "son"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "someone's male child",
+      "meaning_ar": "ابن",
+      "examples": [
+        {
+          "text_en": "my son is excited he likes strawberry",
+          "text_ar": null,
+          "timestamp": 163,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "speaking",
+      "forms": [
+        "speaking"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "saying things with your voice",
+      "meaning_ar": "كلام / تحدث",
+      "examples": [
+        {
+          "text_en": "speaking has only one way",
+          "text_ar": null,
+          "timestamp": 373,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "stepfather",
+      "forms": [
+        "stepfather"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the husband of your mother, not your real father",
+      "meaning_ar": "زوج الأم",
+      "examples": [
+        {
+          "text_en": "my stepfather hates lemon",
+          "text_ar": null,
+          "timestamp": 410,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "stepmother",
+      "forms": [
+        "stepmother"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the wife of your father, not your real mother",
+      "meaning_ar": "زوجة الأب",
+      "examples": [
+        {
+          "text_en": "my stepmother cooks with lime",
+          "text_ar": null,
+          "timestamp": 434,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "stomachache",
+      "forms": [
+        "stomachache"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a pain in your stomach",
+      "meaning_ar": "وجع بطن",
+      "examples": [
+        {
+          "text_en": "stomachache is a very bad feeling",
+          "text_ar": null,
+          "timestamp": 727,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "storm",
+      "forms": [
+        "storm"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "strong wind and heavy rain",
+      "meaning_ar": "عاصفة",
+      "examples": [
+        {
+          "text_en": "even a storm",
+          "text_ar": null,
+          "timestamp": 347,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "strawberry",
+      "forms": [
+        "strawberry"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small red sweet fruit",
+      "meaning_ar": "فراولة",
+      "examples": [
+        {
+          "text_en": "my son is excited he likes strawberry",
+          "text_ar": null,
+          "timestamp": 163,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "strong",
+      "forms": [
+        "strong"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having a lot of power",
+      "meaning_ar": "قوي",
+      "examples": [
+        {
+          "text_en": "the boy in blue is strong but the boy in pink is weak",
+          "text_ar": null,
+          "timestamp": 744,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "sunny",
+      "forms": [
+        "sunny"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "with a lot of sun",
+      "meaning_ar": "مشمس",
+      "examples": [
+        {
+          "text_en": "it is sunny",
+          "text_ar": null,
+          "timestamp": 180,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "swing",
+      "forms": [
+        "swing"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to move back and forth",
+      "meaning_ar": "يتأرجح",
+      "examples": [
+        {
+          "text_en": "Buildings in Japan swing during earthquake.",
+          "text_ar": null,
+          "timestamp": 501,
+          "video_id": "80tPPnffuMM",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
+          "video_index": 19
+        }
+      ],
+      "videos": [
+        "80tPPnffuMM"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "tall",
+      "forms": [
+        "tall"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having a great height",
+      "meaning_ar": "طويل",
+      "examples": [
+        {
+          "text_en": "the tree is tall",
+          "text_ar": null,
+          "timestamp": 376,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "tangerine",
+      "forms": [
+        "tangerine"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small sweet orange fruit",
+      "meaning_ar": "يوسفي",
+      "examples": [
+        {
+          "text_en": "my mother-in-law likes tangerine",
+          "text_ar": null,
+          "timestamp": 481,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "temperature",
+      "forms": [
+        "temperature"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "how hot or cold something is",
+      "meaning_ar": "درجة الحرارة",
+      "examples": [
+        {
+          "text_en": "what is the temperature today",
+          "text_ar": null,
+          "timestamp": 411,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "template",
+      "forms": [
+        "template"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a ready pattern you can copy",
+      "meaning_ar": "قالب",
+      "examples": [
+        {
+          "text_en": "just take it as a template",
+          "text_ar": null,
+          "timestamp": 710,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "thick",
+      "forms": [
+        "thick"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not thin; having a large distance between sides",
+      "meaning_ar": "تخين / سميك",
+      "examples": [
+        {
+          "text_en": "the book is thick",
+          "text_ar": null,
+          "timestamp": 837,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        },
+        {
+          "text_en": "some people have thin eyebrows and some other people have thick eyebrows",
+          "text_ar": null,
+          "timestamp": 275,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U",
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "thin",
+      "forms": [
+        "thin"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not thick; not fat",
+      "meaning_ar": "رفيع",
+      "examples": [
+        {
+          "text_en": "the book is thin",
+          "text_ar": null,
+          "timestamp": 837,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        },
+        {
+          "text_en": "some people have thin eyebrows and some other people have thick eyebrows",
+          "text_ar": null,
+          "timestamp": 275,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U",
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "thunder",
+      "forms": [
+        "thunder"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the loud noise during a storm",
+      "meaning_ar": "رعد",
+      "examples": [
+        {
+          "text_en": "kids are usually scared by thunder",
+          "text_ar": null,
+          "timestamp": 615,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "time",
+      "forms": [
+        "time"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "what we measure with a clock",
+      "meaning_ar": "وقت",
+      "examples": [
+        {
+          "text_en": "what is the time",
+          "text_ar": null,
+          "timestamp": 48,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "toe",
+      "forms": [
+        "toes"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the small parts at the end of your foot",
+      "meaning_ar": "صباع الرجل",
+      "examples": [
+        {
+          "text_en": "can you walk on your toes",
+          "text_ar": null,
+          "timestamp": 592,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "toothache",
+      "forms": [
+        "toothache"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a pain in your tooth",
+      "meaning_ar": "وجع سنان",
+      "examples": [
+        {
+          "text_en": "don't touch my cheek I have a toothache",
+          "text_ar": null,
+          "timestamp": 696,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "twist",
+      "forms": [
+        "twist"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to turn something suddenly",
+      "meaning_ar": "يلوي",
+      "examples": [
+        {
+          "text_en": "the basketball player twisted his ankle",
+          "text_ar": null,
+          "timestamp": 567,
+          "video_id": "LBdAxKWOz1c",
+          "video_title": "كلمات عن أجزاء الجسم باللغة الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين مجانا  : ١٣",
+          "video_index": 13
+        }
+      ],
+      "videos": [
+        "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "ugly",
+      "forms": [
+        "ugly"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "unpleasant to look at",
+      "meaning_ar": "قبيح",
+      "examples": [
+        {
+          "text_en": "i don't like this ugly tree",
+          "text_ar": null,
+          "timestamp": 327,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "uncle",
+      "forms": [
+        "uncle"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the brother of your father or mother",
+      "meaning_ar": "عم أو خال",
+      "examples": [
+        {
+          "text_en": "my uncle is an actor",
+          "text_ar": null,
+          "timestamp": 96,
+          "video_id": "AZZCsweJaiw",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
+          "video_index": 2
+        }
+      ],
+      "videos": [
+        "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "unlucky",
+      "forms": [
+        "unlucky"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "having bad luck",
+      "meaning_ar": "غير محظوظ",
+      "examples": [
+        {
+          "text_en": "the goal keeper is very unlucky",
+          "text_ar": null,
+          "timestamp": 317,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "watch",
+      "forms": [
+        "watch"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small clock you wear on your wrist",
+      "meaning_ar": "ساعة يد",
+      "examples": [
+        {
+          "text_en": "pocket watch pocket watch",
+          "text_ar": null,
+          "timestamp": 144,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        },
+        {
+          "text_en": "watch well if not clock",
+          "text_ar": null,
+          "timestamp": 150,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "watermelon",
+      "forms": [
+        "watermelon"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a large green fruit, red inside, full of water",
+      "meaning_ar": "بطيخ",
+      "examples": [
+        {
+          "text_en": "my niece eats watermelon",
+          "text_ar": null,
+          "timestamp": 211,
+          "video_id": "S_deJPyvtfo",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
+          "video_index": 3
+        }
+      ],
+      "videos": [
+        "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "weak",
+      "forms": [
+        "weak"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not strong",
+      "meaning_ar": "ضعيف",
+      "examples": [
+        {
+          "text_en": "the boy in blue is strong but the boy in pink is weak",
+          "text_ar": null,
+          "timestamp": 744,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "weather",
+      "forms": [
+        "weather"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the state of the sky and air (sun, rain, wind...)",
+      "meaning_ar": "الجو / الطقس",
+      "examples": [
+        {
+          "text_en": "what is the weather like today",
+          "text_ar": null,
+          "timestamp": 167,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "what does he like",
+      "forms": [
+        "what does he like"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "asking about someone's preferences",
+      "meaning_ar": "بيحب إيه",
+      "examples": [
+        {
+          "text_en": "what does he like",
+          "text_ar": null,
+          "timestamp": 98,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "what is he like",
+      "forms": [
+        "what is he like"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "asking about someone's personality",
+      "meaning_ar": "إيه شخصيته / عاملة إيه",
+      "examples": [
+        {
+          "text_en": "what is he like",
+          "text_ar": null,
+          "timestamp": 82,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "what is the weather like",
+      "forms": [
+        "what is the weather like"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "asking about the weather",
+      "meaning_ar": "الجو عامل إيه",
+      "examples": [
+        {
+          "text_en": "what is the weather like today",
+          "text_ar": null,
+          "timestamp": 167,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "what time is it",
+      "forms": [
+        "what time is it"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "asking for the current time",
+      "meaning_ar": "الساعة كام؟",
+      "examples": [
+        {
+          "text_en": "what time is it",
+          "text_ar": null,
+          "timestamp": 265,
+          "video_id": "q_bAo_n0pDU",
+          "video_title": "English Vocabulary for Time: English Learning Course from Scratch: 10",
+          "video_index": 10
+        }
+      ],
+      "videos": [
+        "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "wide",
+      "forms": [
+        "wide"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "large from side to side",
+      "meaning_ar": "واسع",
+      "examples": [
+        {
+          "text_en": "the car is very wide",
+          "text_ar": null,
+          "timestamp": 807,
+          "video_id": "gZBAXCRrl_U",
+          "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
+          "video_index": 7
+        }
+      ],
+      "videos": [
+        "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "windy",
+      "forms": [
+        "windy"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "with a lot of wind",
+      "meaning_ar": "فيه ريح",
+      "examples": [
+        {
+          "text_en": "we feel really windy",
+          "text_ar": null,
+          "timestamp": 291,
+          "video_id": "NDuK8lpN-mI",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 16",
+          "video_index": 16
+        }
+      ],
+      "videos": [
+        "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "writing",
+      "forms": [
+        "writing"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "putting words on paper or screen",
+      "meaning_ar": "كتابة",
+      "examples": [
+        {
+          "text_en": "However, in writing, I can use either way",
+          "text_ar": null,
+          "timestamp": 371,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "year",
+      "forms": [
+        "year"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a period of twelve months",
+      "meaning_ar": "سنة",
+      "examples": [
+        {
+          "text_en": "you need to say the day, month, and year",
+          "text_ar": null,
+          "timestamp": 34,
+          "video_id": "HIz-rb0lMAY",
+          "video_title": "تعلم كلمات انجليزية عن التاريخ : كورس تعليم اللغة الانجليزية للمبتدئين من الصفر : ١١",
+          "video_index": 11
+        }
+      ],
+      "videos": [
+        "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "young",
+      "forms": [
+        "young"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not old; having lived a short time",
+      "meaning_ar": "صغير في السن",
+      "examples": [
+        {
+          "text_en": "i am young but my grandmother is old",
+          "text_ar": null,
+          "timestamp": 486,
+          "video_id": "77IK9T45kiU",
+          "video_title": "تعلم اللغة الإنجليزية من الصفر للمبتدئين بأفضل طريقة من أكبر قناة في العالم",
+          "video_index": 1
+        }
+      ],
+      "videos": [
+        "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    }
+  ]
+}
