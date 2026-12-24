@@ -1,10 +1,12 @@
 import { useMemo } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useWordsData } from "../data/useWordsData";
-import { collectVideos } from "../lib/videos";
+import { getVideos } from "../lib/videos";
+import { formatDuration } from "../lib/format";
 import Badge from "../components/Badge";
 import ExampleCard from "../components/ExampleCard";
 import EmptyState from "../components/EmptyState";
+import YouTubeEmbed from "../components/YouTubeEmbed";
 
 function anchor(index: number): string {
   return `word-${index}`;
@@ -19,7 +21,7 @@ export default function VideoPage() {
     [data, videoId],
   );
   const summary = useMemo(
-    () => collectVideos(data?.words ?? []).find((video) => video.id === videoId),
+    () => getVideos(data).find((video) => video.id === videoId),
     [data, videoId],
   );
   const totalExamples = words.reduce(
@@ -38,10 +40,11 @@ export default function VideoPage() {
       </Link>
       <header className="page-head video-head">
         <p className="eyebrow">{summary.index !== null ? `Video ${summary.index}` : "Video"}</p>
-        <h1>{summary.title}</h1>
+        <h1 dir="auto">{summary.title}</h1>
         <p className="lede">
           {words.length} {words.length === 1 ? "word" : "words"} · {totalExamples}{" "}
           {totalExamples === 1 ? "example" : "examples"}
+          {summary.duration !== null && ` · ${formatDuration(summary.duration)}`}
         </p>
         <div className="video-actions no-print">
           <a className="button" href={`https://youtu.be/${videoId}`} target="_blank" rel="noreferrer">
@@ -53,23 +56,23 @@ export default function VideoPage() {
         </div>
       </header>
 
-      <div className="video-embed no-print">
-        <iframe
-          src={`https://www.youtube.com/embed/${videoId}`}
-          title={summary.title}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowFullScreen
-        />
+      <div className="no-print">
+        <YouTubeEmbed videoId={videoId} title={summary.title} />
       </div>
 
       {words.length > 0 && (
-        <nav className="video-toc no-print" aria-label="Words in this lesson">
-          {words.map((word, index) => (
-            <a key={word.lemma} href={`#${anchor(index)}`} className="chip">
-              {word.lemma}
-            </a>
-          ))}
-        </nav>
+        <details className="video-toc no-print" open>
+          <summary>
+            Words in this lesson <span className="muted">({words.length})</span>
+          </summary>
+          <div className="video-toc-chips">
+            {words.map((word, index) => (
+              <a key={word.lemma} href={`#${anchor(index)}`} className="chip">
+                {word.lemma}
+              </a>
+            ))}
+          </div>
+        </details>
       )}
 
       <div className="video-words">
@@ -86,7 +89,7 @@ export default function VideoPage() {
             </div>
             <p className="video-word-meaning">
               {word.meaning_ar && (
-                <span className="meaning-ar" dir="rtl" lang="ar">
+                <span className="meaning-ar" dir="auto" lang="ar">
                   {word.meaning_ar}
                 </span>
               )}

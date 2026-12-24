@@ -17,18 +17,18 @@ export default function WordListItem({ word }: { word: Word }) {
           </span>
         </span>
         <span className="word-meanings">
-          {word.meaning_en && <span className="meaning-en">{word.meaning_en}</span>}
           {word.meaning_ar && (
-            <span className="meaning-ar" dir="rtl" lang="ar">
+            <span className="meaning-ar" dir="auto" lang="ar">
               {word.meaning_ar}
             </span>
           )}
+          {word.meaning_en && <span className="meaning-en">{word.meaning_en}</span>}
         </span>
         {first && (
           <span className="word-snippet">
             <span className="snippet-en">“{first.text_en}”</span>
             {first.text_ar && (
-              <span className="snippet-ar" dir="rtl" lang="ar">
+              <span className="snippet-ar" dir="auto" lang="ar">
                 {first.text_ar}
               </span>
             )}

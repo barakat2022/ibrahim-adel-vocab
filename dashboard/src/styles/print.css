@@ -28,6 +28,10 @@
     break-inside: avoid;
   }
 
+  .video-chip-thumb {
+    display: none !important;
+  }
+
   .example {
     break-inside: avoid;
     box-shadow: none;

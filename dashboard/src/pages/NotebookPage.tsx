@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { useWordsData } from "../data/useWordsData";
 import { useSearch } from "../hooks/useSearch";
-import { collectVideos } from "../lib/videos";
+import { getVideos } from "../lib/videos";
 import SearchBar from "../components/SearchBar";
 import VideoFilter from "../components/VideoFilter";
 import PosFilter from "../components/PosFilter";
@@ -18,7 +18,7 @@ export default function NotebookPage() {
   const [sort, setSort] = useState<SortOption>("az");
 
   const words = useMemo(() => data?.words ?? [], [data]);
-  const videos = useMemo(() => collectVideos(words), [words]);
+  const videos = useMemo(() => getVideos(data), [data]);
   const posOptions = useMemo(
     () => [...new Set(words.flatMap((word) => word.pos))].sort(),
     [words],

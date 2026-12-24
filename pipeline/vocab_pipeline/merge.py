@@ -181,6 +181,21 @@ def merge_words() -> dict[str, Any]:
         word["examples"].sort(key=lambda e: (e["video_index"] or 999, e["timestamp"] or 0))
 
     ordered = sorted(words.values(), key=lambda word: word["lemma"])
+    videos_out = []
+    for video in playlist["videos"]:
+        vid = video["id"]
+        videos_out.append(
+            {
+                "id": vid,
+                "index": video.get("index"),
+                "title": video.get("title") or vid,
+                "thumbnail": video.get("thumbnail")
+                or f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
+                "url": video.get("url") or f"https://www.youtube.com/watch?v={vid}",
+                "duration": video.get("duration"),
+                "words": sum(1 for word in ordered if vid in word["videos"]),
+            }
+        )
     doc_out = {
         "meta": {
             "playlist_title": playlist.get("playlist_title"),
@@ -191,6 +206,7 @@ def merge_words() -> dict[str, Any]:
             "words": len(ordered),
             "examples": sum(word["frequency"] for word in ordered),
         },
+        "videos": videos_out,
         "words": ordered,
     }
     write_json(config.WORDS_FILE, doc_out)

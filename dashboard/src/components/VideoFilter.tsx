@@ -1,11 +1,11 @@
-import type { VideoSummary } from "../types";
+import type { VideoInfo } from "../types";
 
 export default function VideoFilter({
   videos,
   value,
   onChange,
 }: {
-  videos: VideoSummary[];
+  videos: VideoInfo[];
   value: string;
   onChange: (value: string) => void;
 }) {

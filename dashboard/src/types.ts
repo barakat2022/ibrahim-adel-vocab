@@ -20,6 +20,16 @@ export interface Word {
   review_notes: string[];
 }
 
+export interface VideoInfo {
+  id: string;
+  index: number | null;
+  title: string;
+  thumbnail: string | null;
+  url: string | null;
+  duration: number | null;
+  words: number;
+}
+
 export interface WordsMeta {
   playlist_title: string | null;
   playlist_url: string | null;
@@ -32,11 +42,6 @@ export interface WordsMeta {
 
 export interface WordsData {
   meta: WordsMeta;
+  videos?: VideoInfo[];
   words: Word[];
-}
-
-export interface VideoSummary {
-  id: string;
-  title: string;
-  index: number | null;
 }

@@ -492,14 +492,19 @@ select {
   margin-bottom: 12px;
 }
 
-.word-meanings {
+.word-hero .word-meanings {
   display: grid;
   gap: 4px;
   margin-top: 14px;
 }
 
+.word-hero .word-meanings p {
+  margin: 0;
+}
+
 .word-hero .meaning-ar {
-  font-size: 1.3rem;
+  font-size: 1.5rem;
+  text-align: left;
 }
 
 .word-hero .meaning-en {
@@ -525,15 +530,56 @@ select {
   margin-bottom: 26px;
 }
 
-.example-group h3 {
+.example-group-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
   font-size: 0.95rem;
   font-weight: 600;
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   color: var(--ink-soft);
 }
 
-.example-group h3 .muted {
+.video-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.video-chip-thumb {
+  flex: none;
+  width: 64px;
+  height: 36px;
+  border-radius: 7px;
+  overflow: hidden;
+  background: #0d0d0d;
+  border: 1px solid var(--line);
+}
+
+.video-chip-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.video-chip-title {
+  line-height: 1.35;
+}
+
+.video-chip-meta {
+  color: var(--muted);
   font-weight: 400;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+.video-thumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .example {
@@ -660,8 +706,8 @@ select {
 
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 18px;
   margin-top: 24px;
 }
 
@@ -669,11 +715,9 @@ select {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 18px;
-  display: grid;
-  gap: 8px;
-  min-height: 130px;
-  align-content: start;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
   transition:
     border-color 120ms ease,
     box-shadow 120ms ease,
@@ -683,21 +727,53 @@ select {
 .video-card:hover {
   border-color: var(--accent);
   box-shadow: var(--shadow);
-  transform: translateY(-1px);
+  transform: translateY(-2px);
   color: inherit;
 }
 
-.video-card-top {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 10px;
+.video-card-thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #0d0d0d;
+  overflow: hidden;
 }
 
-.video-index {
+.video-card-thumb .video-thumb {
+  transition: transform 220ms ease;
+}
+
+.video-card:hover .video-card-thumb .video-thumb {
+  transform: scale(1.04);
+}
+
+.video-badge {
+  position: absolute;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(15, 13, 10, 0.8);
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+.video-badge-index {
+  top: 10px;
+  left: 10px;
   font-family: var(--font-word);
-  font-size: 0.95rem;
-  color: var(--accent);
+}
+
+.video-badge-duration {
+  bottom: 10px;
+  right: 10px;
+}
+
+.video-card-body {
+  display: grid;
+  gap: 6px;
+  padding: 14px 16px 16px;
+  align-content: start;
 }
 
 .video-meta {
@@ -707,7 +783,7 @@ select {
 
 .video-title {
   font-size: 0.98rem;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 .video-preview {
@@ -782,6 +858,8 @@ select {
   border: 1px solid var(--line);
   background: #000;
   box-shadow: var(--shadow);
+  display: block;
+  padding: 0;
 }
 
 .video-embed iframe {
@@ -792,13 +870,64 @@ select {
   border: 0;
 }
 
-.video-toc {
+.video-embed-poster {
+  cursor: pointer;
+  color: inherit;
+}
+
+.video-embed-poster .video-embed-thumb {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 220ms ease;
+}
+
+.video-embed-poster:hover .video-embed-thumb {
+  transform: scale(1.02);
+}
+
+.video-embed-play {
+  position: absolute;
+  inset: 0;
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-embed-play svg {
+  width: 70px;
+  height: 48px;
+  filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.45));
+  transition: transform 140ms ease;
+}
+
+.video-embed-poster:hover .video-embed-play svg {
+  transform: scale(1.08);
+}
+
+.video-toc {
   margin: 0 0 8px;
   padding-bottom: 18px;
   border-bottom: 1px solid var(--line);
+}
+
+.video-toc summary {
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin-bottom: 12px;
+}
+
+.video-toc-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-height: 190px;
+  overflow-y: auto;
+  padding-right: 4px;
 }
 
 .video-words {

@@ -5,6 +5,7 @@ import type { Example } from "../types";
 import Badge from "../components/Badge";
 import ExampleCard from "../components/ExampleCard";
 import EmptyState from "../components/EmptyState";
+import VideoThumb from "../components/VideoThumb";
 
 export default function WordPage() {
   const { lemma } = useParams();
@@ -52,7 +53,7 @@ export default function WordPage() {
         </div>
         <div className="word-meanings">
           {word.meaning_ar && (
-            <p className="meaning-ar" dir="rtl" lang="ar">
+            <p className="meaning-ar" dir="auto" lang="ar">
               {word.meaning_ar}
             </p>
           )}
@@ -65,11 +66,21 @@ export default function WordPage() {
           <h2>Examples</h2>
           {groups.map(([videoId, examples]) => (
             <section key={videoId} className="example-group">
-              <h3>
-                <Link to={`/videos/${videoId}`}>{examples[0].video_title || videoId}</Link>
-                {examples[0].video_index !== null && (
-                  <span className="muted"> · video {examples[0].video_index}</span>
-                )}
+              <h3 className="example-group-head">
+                <Link to={`/videos/${videoId}`} className="video-chip">
+                  <span className="video-chip-thumb">
+                    <VideoThumb videoId={videoId} />
+                  </span>
+                  <span className="video-chip-text">
+                    <span className="video-chip-title" dir="auto">
+                      {examples[0].video_title || videoId}
+                    </span>
+                    <span className="video-chip-meta">
+                      {examples[0].video_index !== null && `Video ${examples[0].video_index} · `}
+                      {examples.length} {examples.length === 1 ? "example" : "examples"}
+                    </span>
+                  </span>
+                </Link>
               </h3>
               {examples.map((example, index) => (
                 <ExampleCard key={`${videoId}-${index}`} example={example} showVideo={false} />
@@ -78,7 +89,7 @@ export default function WordPage() {
           ))}
         </section>
 
-        <aside className="word-aside">
+        <aside className="word-aside no-print">
           <div className="aside-card">
             <h2>Details</h2>
             <dl>
@@ -98,7 +109,7 @@ export default function WordPage() {
               </dd>
             </dl>
             {word.review_notes.length > 0 && (
-              <p className="aside-note">Needs review: {word.review_notes.join("; ")}</p>
+              <p className="aside-note">Notes: {word.review_notes.join("; ")}</p>
             )}
           </div>
         </aside>
