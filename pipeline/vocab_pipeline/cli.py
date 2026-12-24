@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from collections import Counter
 from pathlib import Path
@@ -42,6 +43,19 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--limit", type=int, default=None)
     p.add_argument("--video", default=None)
     p.add_argument("--force", action="store_true")
+
+    p = sub.add_parser("audio", help="download audio (m4a/webm) for selected videos")
+    p.add_argument("--limit", type=int, default=None)
+    p.add_argument("--video", default=None)
+    p.add_argument("--force", action="store_true")
+
+    p = sub.add_parser("wave-transcribe", help="transcribe via the Wave Transcribe API (word timestamps)")
+    p.add_argument("--limit", type=int, default=None)
+    p.add_argument("--video", default=None)
+    p.add_argument("--language", default="auto")
+    p.add_argument("--force", action="store_true")
+
+    sub.add_parser("wave-account", help="show the Wave Transcribe API account balance")
 
     p = sub.add_parser("align", help="align a third-party VTT text with the Whisper timings")
     p.add_argument("--video", required=True)
@@ -102,6 +116,29 @@ def _dispatch(args: argparse.Namespace) -> int:
         print(f"aligned {summary['video_id']}: cues={summary['cues']} words={summary['words']}")
         return 0
 
+    if args.command == "audio":
+        from .wave_api import download_audios
+
+        _print_status(download_audios(select_videos(limit=args.limit, video_id=args.video), force=args.force))
+        return 0
+
+    if args.command == "wave-transcribe":
+        from .wave_api import wave_api_transcribe_videos
+
+        status = wave_api_transcribe_videos(
+            select_videos(limit=args.limit, video_id=args.video),
+            language=args.language,
+            force=args.force,
+        )
+        _print_status(status)
+        return 0
+
+    if args.command == "wave-account":
+        from .wave_api import get_account
+
+        print(json.dumps(get_account(), ensure_ascii=False, indent=2))
+        return 0
+
     if args.command == "extract":
         summary = prepare_prompts(limit=args.limit, video_id=args.video, force=args.force)
         print(
@@ -147,12 +184,14 @@ def _dispatch(args: argparse.Namespace) -> int:
         playlist = read_json(config.PLAYLIST_FILE) or {"videos": []}
         raw = len(list(config.RAW_DIR.glob("*.vtt")))
         transcripts = len(list(config.TRANSCRIPTS_DIR.glob("*.json")))
+        api = len(list(config.WAVE_API_DIR.glob("*.json")))
         prompts = len(list(config.PROMPTS_DIR.glob("*/*.md")))
         extractions = len(list(config.EXTRACTIONS_DIR.glob("*.json")))
         words = (read_json(config.WORDS_FILE) or {}).get("meta", {})
         print(f"playlist videos : {len(playlist['videos'])}")
         print(f"vtt files       : {raw}")
         print(f"transcripts     : {transcripts}")
+        print(f"wave-api raw    : {api}")
         print(f"prompt chunks   : {prompts}")
         print(f"extractions     : {extractions}")
         print(f"master words    : {words.get('words', 0)} (examples: {words.get('examples', 0)})")

@@ -2,11 +2,11 @@
   "meta": {
     "playlist_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف - المستوى الاول",
     "playlist_url": "https://www.youtube.com/playlist?list=PLp22-4PivYmIFAnru_L7fnMhSV5YffLTZ",
-    "generated_at": "2026-12-24T14:10:28Z",
+    "generated_at": "2026-12-24T15:57:34Z",
     "videos": 25,
-    "extraction_files": 33,
-    "words": 241,
-    "examples": 257
+    "extraction_files": 39,
+    "words": 415,
+    "examples": 458
   },
   "words": [
     {
@@ -172,6 +172,33 @@
       "review_notes": []
     },
     {
+      "lemma": "add",
+      "forms": [
+        "add"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to put something with something else",
+      "meaning_ar": "يضيف",
+      "examples": [
+        {
+          "text_en": "first boil the water and then add the spaghetti.",
+          "text_ar": "أولًا اسلق الماء ثم أضف الإسباجتي.",
+          "timestamp": 268,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "advertise",
       "forms": [
         "advertise"
@@ -185,7 +212,7 @@
         {
           "text_en": "Many companies advertise on Facebook",
           "text_ar": "كثير من الشركات تعلن على فيسبوك",
-          "timestamp": 53,
+          "timestamp": 50,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -220,6 +247,33 @@
       ],
       "videos": [
         "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "aeroplane",
+      "forms": [
+        "aeroplane"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a plane (British word)",
+      "meaning_ar": "طائرة (بريطاني)",
+      "examples": [
+        {
+          "text_en": "بتتنطق aeroplane aeroplane",
+          "text_ar": "تُنطق aeroplane.",
+          "timestamp": 111,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
       ],
       "frequency": 1,
       "status": "ok",
@@ -266,7 +320,7 @@
         {
           "text_en": "People can't agree on the number of continents in the world.",
           "text_ar": "لا يتفق الناس على عدد القارات في العالم",
-          "timestamp": 504,
+          "timestamp": 513,
           "video_id": "80tPPnffuMM",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
           "video_index": 19
@@ -274,6 +328,114 @@
       ],
       "videos": [
         "80tPPnffuMM"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "aircraft",
+      "forms": [
+        "aircraft"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "any machine that flies",
+      "meaning_ar": "طائرة / مركبة جوية",
+      "examples": [
+        {
+          "text_en": "اللي هي دي aircraft",
+          "text_ar": "أي أن كل ما يطير هو aircraft (مركبة جوية).",
+          "timestamp": 212,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "airplane",
+      "forms": [
+        "airplane"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a plane (American word)",
+      "meaning_ar": "طائرة (أمريكي)",
+      "examples": [
+        {
+          "text_en": "بتتنطق airplane airplane",
+          "text_ar": "تُنطق airplane.",
+          "timestamp": 111,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "airport",
+      "forms": [
+        "airport"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the place where planes take off and land",
+      "meaning_ar": "مطار",
+      "examples": [
+        {
+          "text_en": "Driver to the airport we're late.",
+          "text_ar": "سائق، إلى المطار، لقد تأخرنا.",
+          "timestamp": 667,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "american football",
+      "forms": [
+        "American football"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the sport called football in the USA",
+      "meaning_ar": "كرة القدم الأمريكية",
+      "examples": [
+        {
+          "text_en": "American football American football",
+          "text_ar": "كرة القدم الأمريكية.",
+          "timestamp": 67,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
       ],
       "frequency": 1,
       "status": "ok",
@@ -361,6 +523,33 @@
       "review_notes": []
     },
     {
+      "lemma": "apple pie",
+      "forms": [
+        "apple pie"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a sweet pie made with apples",
+      "meaning_ar": "فطيرة التفاح",
+      "examples": [
+        {
+          "text_en": "my grandma baked me a delicious apple pie",
+          "text_ar": "خبزت لي جدتي فطيرة تفاح لذيذة.",
+          "timestamp": 80,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "arm",
       "forms": [
         "arm"
@@ -409,6 +598,33 @@
       ],
       "videos": [
         "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "army",
+      "forms": [
+        "army"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the military force of a country",
+      "meaning_ar": "جيش",
+      "examples": [
+        {
+          "text_en": "Army soldiers wear boots.",
+          "text_ar": "جنود الجيش يرتدون أحذية طويلة.",
+          "timestamp": 611,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
       ],
       "frequency": 1,
       "status": "ok",
@@ -469,6 +685,33 @@
       "review_notes": []
     },
     {
+      "lemma": "baby",
+      "forms": [
+        "baby"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a very young child",
+      "meaning_ar": "طفل صغير",
+      "examples": [
+        {
+          "text_en": "the little baby doesn't like broccoli.",
+          "text_ar": "الطفل الصغير لا يحب البروكلي.",
+          "timestamp": 137,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "back",
       "forms": [
         "back"
@@ -517,6 +760,33 @@
       ],
       "videos": [
         "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "bake",
+      "forms": [
+        "baked"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to cook food in an oven",
+      "meaning_ar": "خبز / خبزت",
+      "examples": [
+        {
+          "text_en": "my grandma baked me a delicious apple pie",
+          "text_ar": "خبزت لي جدتي فطيرة تفاح لذيذة.",
+          "timestamp": 80,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
       ],
       "frequency": 1,
       "status": "ok",
@@ -577,6 +847,60 @@
       "review_notes": []
     },
     {
+      "lemma": "balloon",
+      "forms": [
+        "balloon"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a bag filled with air or gas",
+      "meaning_ar": "بالون",
+      "examples": [
+        {
+          "text_en": "Balloon.",
+          "text_ar": "بالون.",
+          "timestamp": 42,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "banana",
+      "forms": [
+        "banana"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a long yellow fruit",
+      "meaning_ar": "موز",
+      "examples": [
+        {
+          "text_en": "The second from the left is a banana.",
+          "text_ar": "الثانية من اليسار موزة.",
+          "timestamp": 750,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "banker",
       "forms": [
         "banker"
@@ -625,6 +949,33 @@
       ],
       "videos": [
         "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "bean",
+      "forms": [
+        "beans"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "small seeds of a plant eaten as food",
+      "meaning_ar": "فاصوليا / فول",
+      "examples": [
+        {
+          "text_en": "many people eat stewed beans for breakfast",
+          "text_ar": "كثير من الناس يأكلون الفول المطبوخ في الإفطار.",
+          "timestamp": 65,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
       ],
       "frequency": 1,
       "status": "ok",
@@ -739,6 +1090,60 @@
       "review_notes": []
     },
     {
+      "lemma": "belly",
+      "forms": [
+        "belly"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "stomach or front of the body below the chest",
+      "meaning_ar": "بطن / كرش",
+      "examples": [
+        {
+          "text_en": "وبالمناسبة بطن يعني belly.",
+          "text_ar": "وبالمناسبة، «بطن» بالإنجليزية belly.",
+          "timestamp": 246,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "bicycle",
+      "forms": [
+        "bicycle"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a two-wheeled vehicle you ride (the formal word)",
+      "meaning_ar": "دراجة",
+      "examples": [
+        {
+          "text_en": "bicycle هي الكلمة الأصلية والأكثر استخداما",
+          "text_ar": "bicycle هي الكلمة الأصلية والأكثر استخدامًا.",
+          "timestamp": 155,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "big",
       "forms": [
         "big"
@@ -760,6 +1165,33 @@
       ],
       "videos": [
         "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "bike",
+      "forms": [
+        "bike"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "short, casual word for bicycle",
+      "meaning_ar": "عجلة / بايك",
+      "examples": [
+        {
+          "text_en": "طيب نقول bicycle ولا bike؟",
+          "text_ar": "إذن هل نقول bicycle أم bike؟",
+          "timestamp": 155,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
       ],
       "frequency": 1,
       "status": "ok",
@@ -847,6 +1279,95 @@
       "review_notes": []
     },
     {
+      "lemma": "boat",
+      "forms": [
+        "boat"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small vessel that travels on water",
+      "meaning_ar": "قارب / مركب",
+      "examples": [
+        {
+          "text_en": "ship وده boat والقطار train",
+          "text_ar": "ship سفينة، وboat قارب، وtrain قطار.",
+          "timestamp": 62,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        },
+        {
+          "text_en": "I can sail a boat.",
+          "text_ar": "أستطيع الإبحار بقارب.",
+          "timestamp": 569,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "boil",
+      "forms": [
+        "boil"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to heat water until it bubbles; to cook in boiling water",
+      "meaning_ar": "يغلي / يسلق",
+      "examples": [
+        {
+          "text_en": "first boil the water and then add the spaghetti.",
+          "text_ar": "أولًا اسلق الماء ثم أضف الإسباجتي.",
+          "timestamp": 268,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "boiled",
+      "forms": [
+        "boiled"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "cooked in boiling water",
+      "meaning_ar": "مسلوق",
+      "examples": [
+        {
+          "text_en": "I like to eat soft boiled eggs",
+          "text_ar": "أحب أكل البيض المسلوق نصف سلق.",
+          "timestamp": 418,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "book",
       "forms": [
         "book"
@@ -928,6 +1449,60 @@
       "review_notes": []
     },
     {
+      "lemma": "boot",
+      "forms": [
+        "boots"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "strong shoes that cover the ankle; usually plural",
+      "meaning_ar": "بوت",
+      "examples": [
+        {
+          "text_en": "Army soldiers wear boots.",
+          "text_ar": "جنود الجيش يرتدون أحذية طويلة.",
+          "timestamp": 611,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "bow tie",
+      "forms": [
+        "bow tie"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a tie shaped like a bow",
+      "meaning_ar": "بابيون",
+      "examples": [
+        {
+          "text_en": "the waiter wears a vest and a bow tie",
+          "text_ar": "الجرسون يرتدي صديريًا وبابيونًا.",
+          "timestamp": 207,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "boycott",
       "forms": [
         "boycott"
@@ -939,17 +1514,17 @@
       "meaning_ar": "يقاطع",
       "examples": [
         {
-          "text_en": "Boycott",
-          "text_ar": "المقاطعة",
-          "timestamp": 169,
+          "text_en": "Many Arab countries want to boycott the Israeli goods.",
+          "text_ar": "تريد كثير من الدول العربية مقاطعة البضائع الإسرائيلية.",
+          "timestamp": 157,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
         },
         {
-          "text_en": "Captain Charles Boycott",
-          "text_ar": "الكابتن تشارلز بويكوت",
-          "timestamp": 184,
+          "text_en": "على فكرة كلمة boycott دي أصلها اسم بني آدم.",
+          "text_ar": "المقاطعة",
+          "timestamp": 157,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -1017,6 +1592,87 @@
       "review_notes": []
     },
     {
+      "lemma": "breakfast",
+      "forms": [
+        "breakfast"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the first meal of the day",
+      "meaning_ar": "فطار",
+      "examples": [
+        {
+          "text_en": "many people eat stewed beans for breakfast",
+          "text_ar": "كثير من الناس يأكلون الفول المطبوخ في الإفطار.",
+          "timestamp": 65,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "briefcase",
+      "forms": [
+        "briefcase"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a flat case for carrying papers and documents",
+      "meaning_ar": "حقيبة يد / شنطة أوراق",
+      "examples": [
+        {
+          "text_en": "It is clear that John is satisfied with what he sees inside the briefcase.",
+          "text_ar": "من الواضح أن جون راضٍ عمّا يراه داخل الحقيبة.",
+          "timestamp": 235,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "broccoli",
+      "forms": [
+        "broccoli"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a green vegetable that looks like a small tree",
+      "meaning_ar": "بروكلي",
+      "examples": [
+        {
+          "text_en": "the little baby doesn't like broccoli.",
+          "text_ar": "الطفل الصغير لا يحب البروكلي.",
+          "timestamp": 137,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "burglar",
       "forms": [
         "burglar"
@@ -1065,6 +1721,60 @@
       ],
       "videos": [
         "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "by",
+      "forms": [
+        "by"
+      ],
+      "pos": [
+        "preposition"
+      ],
+      "meaning_en": "used with means of transport: by car, by bus...",
+      "meaning_ar": "بواسطة",
+      "examples": [
+        {
+          "text_en": "فبنقول by car by bus by taxi by subway",
+          "text_ar": "فنقول: by car وby bus وby taxi وby subway.",
+          "timestamp": 327,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "cabbage",
+      "forms": [
+        "cabbage"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a large round green vegetable",
+      "meaning_ar": "كرنب",
+      "examples": [
+        {
+          "text_en": "My friend's dog likes cabbage.",
+          "text_ar": "كلب صديقي يحب الكرنب.",
+          "timestamp": 170,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
       ],
       "frequency": 1,
       "status": "ok",
@@ -1125,6 +1835,76 @@
       "review_notes": []
     },
     {
+      "lemma": "can",
+      "forms": [
+        "can"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a metal container for food or drink; also the verb 'to be able to'",
+      "meaning_ar": "عبوة صفيح / علبة — وفعل بمعنى يستطيع",
+      "examples": [
+        {
+          "text_en": "a can of soda",
+          "text_ar": "علبة صودا.",
+          "timestamp": 345,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        },
+        {
+          "text_en": "I can open a can without a can opener.",
+          "text_ar": "أستطيع فتح العلبة دون فتّاحة علب.",
+          "timestamp": 367,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "can opener",
+      "forms": [
+        "can opener"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a tool for opening metal cans",
+      "meaning_ar": "فتّاحة علب",
+      "examples": [
+        {
+          "text_en": "A can opener.",
+          "text_ar": "فتّاحة علب.",
+          "timestamp": 358,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        },
+        {
+          "text_en": "I can open a can without a can opener.",
+          "text_ar": "أستطيع فتح العلبة دون فتّاحة علب.",
+          "timestamp": 367,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "capital letter",
       "forms": [
         "capital letters"
@@ -1175,6 +1955,68 @@
         "HIz-rb0lMAY"
       ],
       "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "captain",
+      "forms": [
+        "captain"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the leader of a ship or team",
+      "meaning_ar": "قبطان / قائد الفريق",
+      "examples": [
+        {
+          "text_en": "The ship captain sails the ship.",
+          "text_ar": "قبطان السفينة يُبحر بالسفينة.",
+          "timestamp": 573,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "car",
+      "forms": [
+        "car"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a road vehicle with four wheels",
+      "meaning_ar": "سيارة",
+      "examples": [
+        {
+          "text_en": "الإجابة لأ دي اسمها car ودي اسمها van ودي اسمها truck",
+          "text_ar": "الإجابة لا: هذه اسمها car وهذه van وهذه truck.",
+          "timestamp": 180,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        },
+        {
+          "text_en": "I drive a car my friend drives a taxi",
+          "text_ar": "أقود سيارة وصديقي يقود سيارة أجرة.",
+          "timestamp": 462,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 2,
       "status": "ok",
       "review_notes": []
     },
@@ -1254,6 +2096,33 @@
       ],
       "videos": [
         "AZZCsweJaiw"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "carrot",
+      "forms": [
+        "carrot"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a long orange vegetable",
+      "meaning_ar": "جزر",
+      "examples": [
+        {
+          "text_en": "The rabbit eats a carrot.",
+          "text_ar": "الأرنب يأكل جزرة.",
+          "timestamp": 193,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
       ],
       "frequency": 1,
       "status": "ok",
@@ -1370,12 +2239,13 @@
     {
       "lemma": "cherry",
       "forms": [
+        "cherry",
         "cherries"
       ],
       "pos": [
         "noun"
       ],
-      "meaning_en": "small round red fruits with stones",
+      "meaning_en": "a small round red fruit",
       "meaning_ar": "كرز",
       "examples": [
         {
@@ -1385,14 +2255,25 @@
           "video_id": "S_deJPyvtfo",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
           "video_index": 3
+        },
+        {
+          "text_en": "And the fourth from the left is a cherry.",
+          "text_ar": "والرابعة من اليسار كرزة.",
+          "timestamp": 762,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
         }
       ],
       "videos": [
-        "S_deJPyvtfo"
+        "S_deJPyvtfo",
+        "pI3CrFMsduY"
       ],
-      "frequency": 1,
-      "status": "ok",
-      "review_notes": []
+      "frequency": 2,
+      "status": "needs_review",
+      "review_notes": [
+        "different meaning: \"small round red fruits with stones\""
+      ]
     },
     {
       "lemma": "chicken",
@@ -1449,6 +2330,60 @@
       "review_notes": []
     },
     {
+      "lemma": "chili",
+      "forms": [
+        "chilies"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "hot peppers; the plural of chili",
+      "meaning_ar": "شطة",
+      "examples": [
+        {
+          "text_en": "بنختصر ونقول عليهم chilies",
+          "text_ar": "نختصر فنقول عليها chilies.",
+          "timestamp": 297,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "chili pepper",
+      "forms": [
+        "chili pepper"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a hot pepper",
+      "meaning_ar": "شطة / فلفل حار",
+      "examples": [
+        {
+          "text_en": "اسمه chili pepper chili pepper chili pepper",
+          "text_ar": "اسمها chili pepper أي الفلفل الحار.",
+          "timestamp": 283,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "chin",
       "forms": [
         "chin"
@@ -1472,6 +2407,76 @@
         "LBdAxKWOz1c"
       ],
       "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "chop",
+      "forms": [
+        "chop"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to cut into pieces with a knife",
+      "meaning_ar": "يقطع بالسكين",
+      "examples": [
+        {
+          "text_en": "Can you chop eggplants?",
+          "text_ar": "هل تستطيع تقطيع الباذنجان؟",
+          "timestamp": 246,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        },
+        {
+          "text_en": "The man can chop onion very fast.",
+          "text_ar": "الرجل يستطيع تقطيع البصل بسرعة كبيرة.",
+          "timestamp": 335,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "clear",
+      "forms": [
+        "clear"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "easy to understand; obvious",
+      "meaning_ar": "واضح",
+      "examples": [
+        {
+          "text_en": "It is clear that John is satisfied with what he sees inside the briefcase.",
+          "text_ar": "من الواضح أن جون راضٍ عمّا يراه داخل الحقيبة.",
+          "timestamp": 235,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        },
+        {
+          "text_en": "كلمة clear يعني واضح.",
+          "text_ar": "كلمة clear تعني واضح.",
+          "timestamp": 235,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 2,
       "status": "ok",
       "review_notes": []
     },
@@ -1514,17 +2519,17 @@
       "meaning_ar": "عميل",
       "examples": [
         {
-          "text_en": "client customer consumer",
-          "text_ar": "عميل، زبون، مستهلك",
-          "timestamp": 430,
+          "text_en": "client، client، customer، customer، consumer، consumer",
+          "text_ar": "عميل، زبون، مستهلك.",
+          "timestamp": 429,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
         },
         {
-          "text_en": "we have good relationships with our clients",
+          "text_en": "We have good relationships with our clients.",
           "text_ar": "لدينا علاقات جيدة مع عملائنا",
-          "timestamp": 470,
+          "timestamp": 469,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -1627,6 +2632,85 @@
       "review_notes": []
     },
     {
+      "lemma": "coach",
+      "forms": [
+        "coach"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who trains a team",
+      "meaning_ar": "مدرب",
+      "examples": [
+        {
+          "text_en": "My father-in-law is a coach.",
+          "text_ar": "والد زوجتي مدرب.",
+          "timestamp": 526,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        },
+        {
+          "text_en": "soccer coach soccer coach",
+          "text_ar": "مدرب كرة القدم.",
+          "timestamp": 439,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        },
+        {
+          "text_en": "Is the coach happy or angry?",
+          "text_ar": "هل المدرب سعيد أم غاضب؟",
+          "timestamp": 462,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc",
+        "QQ66VKPsAag"
+      ],
+      "frequency": 3,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "coat",
+      "forms": [
+        "coat"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a long outer piece of clothing",
+      "meaning_ar": "معطف / بالطو",
+      "examples": [
+        {
+          "text_en": "The dentist wears a white coat.",
+          "text_ar": "طبيب الأسنان يرتدي معطفًا أبيض.",
+          "timestamp": 83,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        },
+        {
+          "text_en": "Some lawyers wear suits and some lawyers wear coats.",
+          "text_ar": "بعض المحامين يرتدون بدلات وبعضهم يرتدون معاطف.",
+          "timestamp": 555,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "cold",
       "forms": [
         "cold"
@@ -1690,6 +2774,87 @@
       "review_notes": []
     },
     {
+      "lemma": "confidence",
+      "forms": [
+        "confidence"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "belief in yourself",
+      "meaning_ar": "الثقة بالنفس",
+      "examples": [
+        {
+          "text_en": "Sometimes confidence is good but sometimes it is bad",
+          "text_ar": "أحيانًا تكون الثقة بالنفس جيدة وأحيانًا تكون سيئة.",
+          "timestamp": 421,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "confident",
+      "forms": [
+        "confident"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "sure about yourself and your abilities",
+      "meaning_ar": "واثق",
+      "examples": [
+        {
+          "text_en": "I think this man is very confident.",
+          "text_ar": "أعتقد أن هذا الرجل واثق جدًا بنفسه.",
+          "timestamp": 410,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "confused",
+      "forms": [
+        "confused"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "unable to understand or think clearly",
+      "meaning_ar": "محتار / مشوش",
+      "examples": [
+        {
+          "text_en": "I am confused is the coach happy or angry",
+          "text_ar": "أنا محتار: هل المدرب سعيد أم غاضب؟",
+          "timestamp": 462,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "confusion",
       "forms": [
         "confusion"
@@ -1728,9 +2893,9 @@
       "meaning_ar": "مستهلك",
       "examples": [
         {
-          "text_en": "client customer consumer",
-          "text_ar": "عميل، زبون، مستهلك",
-          "timestamp": 430,
+          "text_en": "client، client، customer، customer، consumer، consumer",
+          "text_ar": "عميل، زبون، مستهلك.",
+          "timestamp": 429,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -1757,7 +2922,7 @@
         {
           "text_en": "People can't agree on the number of continents in the world.",
           "text_ar": "لا يتفق الناس على عدد القارات في العالم",
-          "timestamp": 504,
+          "timestamp": 513,
           "video_id": "80tPPnffuMM",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
           "video_index": 19
@@ -1792,6 +2957,33 @@
       ],
       "videos": [
         "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "corn",
+      "forms": [
+        "corn"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a yellow grain vegetable",
+      "meaning_ar": "ذرة",
+      "examples": [
+        {
+          "text_en": "Do you think cats like corn?",
+          "text_ar": "هل تعتقد أن القطط تحب الذرة؟",
+          "timestamp": 219,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
       ],
       "frequency": 1,
       "status": "ok",
@@ -1933,6 +3125,60 @@
       "review_notes": []
     },
     {
+      "lemma": "croissant",
+      "forms": [
+        "croissant"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a French crescent-shaped bread (English pronunciation: croissant)",
+      "meaning_ar": "كرواسون",
+      "examples": [
+        {
+          "text_en": "كرواسون كلمة فرنسية بالإنجليزي مابنقولش كرواسون، بنقول croissant.",
+          "text_ar": "كلمة الكرواسون فرنسية، وبالإنجليزية لا نقول «كرواسون» بل نقول croissant.",
+          "timestamp": 229,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "cucumber",
+      "forms": [
+        "cucumber"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a long green vegetable eaten in salads",
+      "meaning_ar": "خيار",
+      "examples": [
+        {
+          "text_en": "pickled onion pickled cucumber",
+          "text_ar": "بصل مخلل، خيار مخلل.",
+          "timestamp": 474,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "currency",
       "forms": [
         "currency"
@@ -1946,7 +3192,7 @@
         {
           "text_en": "Do you think the US dollar is a strong currency?",
           "text_ar": "هل تعتقد أن الدولار الأمريكي عملة قوية؟",
-          "timestamp": 277,
+          "timestamp": 272,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -1971,9 +3217,9 @@
       "meaning_ar": "زبون",
       "examples": [
         {
-          "text_en": "client customer consumer",
-          "text_ar": "عميل، زبون، مستهلك",
-          "timestamp": 430,
+          "text_en": "client، client، customer، customer، consumer، consumer",
+          "text_ar": "عميل، زبون، مستهلك.",
+          "timestamp": 429,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -2122,6 +3368,60 @@
       "review_notes": []
     },
     {
+      "lemma": "days of the week",
+      "forms": [
+        "days of the week"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "Monday to Sunday",
+      "meaning_ar": "أيام الأسبوع",
+      "examples": [
+        {
+          "text_en": "days of the week.",
+          "text_ar": "أيام الأسبوع.",
+          "timestamp": 425,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "december",
+      "forms": [
+        "December"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the last month of the year",
+      "meaning_ar": "ديسمبر",
+      "examples": [
+        {
+          "text_en": "December is the last month of the year.",
+          "text_ar": "ديسمبر هو آخر شهر في السنة.",
+          "timestamp": 617,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "deep",
       "forms": [
         "deep"
@@ -2203,6 +3503,60 @@
       "review_notes": []
     },
     {
+      "lemma": "delicious",
+      "forms": [
+        "delicious"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "tasting very good",
+      "meaning_ar": "لذيذ",
+      "examples": [
+        {
+          "text_en": "my grandma baked me a delicious apple pie",
+          "text_ar": "خبزت لي جدتي فطيرة تفاح لذيذة.",
+          "timestamp": 80,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "dentist",
+      "forms": [
+        "dentist"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a doctor who treats teeth",
+      "meaning_ar": "طبيب أسنان",
+      "examples": [
+        {
+          "text_en": "The dentist wears a white coat.",
+          "text_ar": "طبيب الأسنان يرتدي معطفًا أبيض.",
+          "timestamp": 83,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "difficult",
       "forms": [
         "difficult"
@@ -2230,6 +3584,33 @@
       "review_notes": []
     },
     {
+      "lemma": "disappointed",
+      "forms": [
+        "disappointed"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "sad because something was not as good as you hoped",
+      "meaning_ar": "خائب الأمل / محبط",
+      "examples": [
+        {
+          "text_en": "The fan is disappointed by the team's performance",
+          "text_ar": "المشجع خائب الأمل من أداء الفريق.",
+          "timestamp": 651,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "dissatisfied",
       "forms": [
         "dissatisfied"
@@ -2243,7 +3624,7 @@
         {
           "text_en": "he looks dissatisfied",
           "text_ar": "يبدو غير راضٍ",
-          "timestamp": 679,
+          "timestamp": 673,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -2251,7 +3632,7 @@
         {
           "text_en": "he looks dissatisfied with how they play",
           "text_ar": "يبدو غير راضٍ عن طريقة لعبهم",
-          "timestamp": 710,
+          "timestamp": 707,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -2346,6 +3727,60 @@
       "review_notes": []
     },
     {
+      "lemma": "drive",
+      "forms": [
+        "drive"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to control a vehicle",
+      "meaning_ar": "يقود",
+      "examples": [
+        {
+          "text_en": "I drive a car my friend drives a taxi",
+          "text_ar": "أقود سيارة وصديقي يقود سيارة أجرة.",
+          "timestamp": 462,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "drone",
+      "forms": [
+        "drone"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small aircraft without a pilot",
+      "meaning_ar": "درون / طائرة مسيّرة",
+      "examples": [
+        {
+          "text_en": "Drone Drone اللي هو بيبقى شكله كده",
+          "text_ar": "drone، ويكون شكله هكذا.",
+          "timestamp": 281,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "duck",
       "forms": [
         "ducks"
@@ -2386,7 +3821,7 @@
         {
           "text_en": "Buildings in Japan swing during earthquake.",
           "text_ar": "تتأرجح المباني في اليابان أثناء الزلزال",
-          "timestamp": 471,
+          "timestamp": 489,
           "video_id": "80tPPnffuMM",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
           "video_index": 19
@@ -2394,6 +3829,33 @@
       ],
       "videos": [
         "80tPPnffuMM"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "easily",
+      "forms": [
+        "easily"
+      ],
+      "pos": [
+        "adverb"
+      ],
+      "meaning_en": "in an easy way; without difficulty",
+      "meaning_ar": "بسهولة",
+      "examples": [
+        {
+          "text_en": "He can easily pass from any player.",
+          "text_ar": "يستطيع أن يمرر بسهولة من أمام أي لاعب.",
+          "timestamp": 176,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
       ],
       "frequency": 1,
       "status": "ok",
@@ -2454,6 +3916,60 @@
       "review_notes": []
     },
     {
+      "lemma": "eggplant",
+      "forms": [
+        "eggplant"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a purple vegetable",
+      "meaning_ar": "باذنجان",
+      "examples": [
+        {
+          "text_en": "Can you chop eggplants?",
+          "text_ar": "هل تستطيع تقطيع الباذنجان؟",
+          "timestamp": 246,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "eighth",
+      "forms": [
+        "eighth"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "number eight in order (8th)",
+      "meaning_ar": "الثامن",
+      "examples": [
+        {
+          "text_en": "فهنقول eighth",
+          "text_ar": "فنقول eighth.",
+          "timestamp": 219,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "elephant",
       "forms": [
         "elephants"
@@ -2475,6 +3991,33 @@
       ],
       "videos": [
         "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "engineer",
+      "forms": [
+        "engineer"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who designs or builds machines and structures",
+      "meaning_ar": "مهندس",
+      "examples": [
+        {
+          "text_en": "My cousin is an engineer.",
+          "text_ar": "ابن عمي مهندس.",
+          "timestamp": 110,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
       ],
       "frequency": 1,
       "status": "ok",
@@ -2575,7 +4118,7 @@
         {
           "text_en": "Egypt has more imports than exports",
           "text_ar": "واردات مصر أكثر من صادراتها",
-          "timestamp": 306,
+          "timestamp": 299,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -2643,6 +4186,44 @@
       "review_notes": []
     },
     {
+      "lemma": "fan",
+      "forms": [
+        "fan"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who supports a team or a famous person; also a cooling machine",
+      "meaning_ar": "مشجع / مروحة",
+      "examples": [
+        {
+          "text_en": "the soccer fan is unhappy because his team lost",
+          "text_ar": "مشجع كرة القدم غير سعيد لأن فريقه خسر.",
+          "timestamp": 556,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        },
+        {
+          "text_en": "The fan is disappointed by the team's performance",
+          "text_ar": "المشجع خائب الأمل من أداء الفريق.",
+          "timestamp": 651,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag",
+        "v4QDGr_18v4"
+      ],
+      "frequency": 2,
+      "status": "needs_review",
+      "review_notes": [
+        "different meaning: \"a person who supports a team or player\""
+      ]
+    },
+    {
       "lemma": "fat",
       "forms": [
         "fat"
@@ -2697,6 +4278,95 @@
       "review_notes": []
     },
     {
+      "lemma": "fault",
+      "forms": [
+        "fault"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "responsibility for a mistake or something bad",
+      "meaning_ar": "خطأ / ذنب",
+      "examples": [
+        {
+          "text_en": "This pot belly is my wife's fault.",
+          "text_ar": "هذا الكرش بسبب زوجتي.",
+          "timestamp": 321,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "favorite",
+      "forms": [
+        "favorite"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "liked more than all others",
+      "meaning_ar": "المفضل",
+      "examples": [
+        {
+          "text_en": "Grilled chicken is my favorite food.",
+          "text_ar": "الدجاج المشوي هو طعامي المفضل.",
+          "timestamp": 514,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        },
+        {
+          "text_en": "fish is my favorite food.",
+          "text_ar": "السمك هو طعامي المفضل.",
+          "timestamp": 565,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "february",
+      "forms": [
+        "February"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the second month of the year",
+      "meaning_ar": "فبراير",
+      "examples": [
+        {
+          "text_en": "February is the second month of the year.",
+          "text_ar": "فبراير هو الشهر الثاني في السنة.",
+          "timestamp": 554,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "few",
       "forms": [
         "few"
@@ -2724,12 +4394,215 @@
       "review_notes": []
     },
     {
-      "lemma": "fly",
+      "lemma": "fifth",
       "forms": [
-        "flies"
+        "fifth"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "number five in order (5th)",
+      "meaning_ar": "الخامس",
+      "examples": [
+        {
+          "text_en": "ف five هتبقى fifth، هتبقى كده.",
+          "text_ar": "فخمسة تصبح fifth، هكذا.",
+          "timestamp": 205,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "firefighter",
+      "forms": [
+        "firefighter"
       ],
       "pos": [
         "noun"
+      ],
+      "meaning_en": "a person whose job is to put out fires",
+      "meaning_ar": "رجل إطفاء",
+      "examples": [
+        {
+          "text_en": "the firefighter wears a jacket and a pair of pants it is the uniform",
+          "text_ar": "رجل الإطفاء يرتدي جاكت وبنطلونًا، هذا هو الزي الرسمي.",
+          "timestamp": 463,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "fireman",
+      "forms": [
+        "fireman"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "older word for firefighter",
+      "meaning_ar": "رجل إطفاء (كلمة أقدم)",
+      "examples": [
+        {
+          "text_en": "fireman",
+          "text_ar": "رجل إطفاء (fireman).",
+          "timestamp": 374,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "firewoman",
+      "forms": [
+        "firewoman"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a female firefighter",
+      "meaning_ar": "امرأة إطفاء",
+      "examples": [
+        {
+          "text_en": "بيطلق على نفسه firewoman",
+          "text_ar": "تُطلق على نفسها firewoman.",
+          "timestamp": 398,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "first",
+      "forms": [
+        "first"
+      ],
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning_en": "number one in order (1st)",
+      "meaning_ar": "الأول",
+      "examples": [
+        {
+          "text_en": "Monday is the first day of the week.",
+          "text_ar": "الاثنين هو أول يوم في الأسبوع.",
+          "timestamp": 448,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        },
+        {
+          "text_en": "first boil the water and then add the spaghetti.",
+          "text_ar": "أولًا اسلق الماء ثم أضف الإسباجتي.",
+          "timestamp": 268,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY",
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 2,
+      "status": "needs_review",
+      "review_notes": [
+        "different meaning: \"before anything else\""
+      ]
+    },
+    {
+      "lemma": "fish",
+      "forms": [
+        "fish"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "an animal that lives in water and is eaten as food",
+      "meaning_ar": "سمك",
+      "examples": [
+        {
+          "text_en": "fish is my favorite food.",
+          "text_ar": "السمك هو طعامي المفضل.",
+          "timestamp": 565,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "flexible",
+      "forms": [
+        "flexible"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "able to bend easily",
+      "meaning_ar": "مرن",
+      "examples": [
+        {
+          "text_en": "oh my god this goalkeeper is very flexible",
+          "text_ar": "يا إلهي، حارس المرمى هذا مرن جدًا.",
+          "timestamp": 221,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "fly",
+      "forms": [
+        "flies",
+        "fly"
+      ],
+      "pos": [
+        "noun",
+        "verb"
       ],
       "meaning_en": "small flying insects",
       "meaning_ar": "ذبابة",
@@ -2741,14 +4614,33 @@
           "video_id": "Th9S81mblxo",
           "video_title": "تعلم اللغة الإنجليزية للمبتدئين : الدرس السادس : مفردات عن الحيوانات",
           "video_index": 6
+        },
+        {
+          "text_en": "birds can fly",
+          "text_ar": "الطيور تستطيع الطيران.",
+          "timestamp": 512,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        },
+        {
+          "text_en": "pilots fly airplanes",
+          "text_ar": "الطيارون يقودون الطائرات.",
+          "timestamp": 526,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
         }
       ],
       "videos": [
-        "Th9S81mblxo"
+        "Th9S81mblxo",
+        "vLUn6_FMw3w"
       ],
-      "frequency": 1,
-      "status": "ok",
-      "review_notes": []
+      "frequency": 3,
+      "status": "needs_review",
+      "review_notes": [
+        "different meaning: \"to move through the air; also a small insect\""
+      ]
     },
     {
       "lemma": "fog",
@@ -2832,6 +4724,33 @@
       "review_notes": []
     },
     {
+      "lemma": "football",
+      "forms": [
+        "football"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the word for soccer in England; in America it means a different sport",
+      "meaning_ar": "كرة القدم (بالمعنى البريطاني)",
+      "examples": [
+        {
+          "text_en": "I like football",
+          "text_ar": "أحب كرة القدم (football).",
+          "timestamp": 39,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "forehead",
       "forms": [
         "forehead"
@@ -2853,6 +4772,33 @@
       ],
       "videos": [
         "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "fourth",
+      "forms": [
+        "fourth"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "number four in order (4th)",
+      "meaning_ar": "الرابع",
+      "examples": [
+        {
+          "text_en": "Thursday is the fourth day of the week.",
+          "text_ar": "الخميس هو اليوم الرابع في الأسبوع.",
+          "timestamp": 476,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
       ],
       "frequency": 1,
       "status": "ok",
@@ -2994,6 +4940,33 @@
       "review_notes": []
     },
     {
+      "lemma": "from left to right",
+      "forms": [
+        "from left to right"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "starting on the left and moving to the right",
+      "meaning_ar": "من الشمال لليمين",
+      "examples": [
+        {
+          "text_en": "There are many fruits in the plate name them from left to right",
+          "text_ar": "توجد فواكه كثيرة في الطبق، سمِّها من اليسار إلى اليمين.",
+          "timestamp": 712,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "fruit",
       "forms": [
         "fruit"
@@ -3021,6 +4994,87 @@
       "review_notes": []
     },
     {
+      "lemma": "fry",
+      "forms": [
+        "fry"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to cook food in hot oil",
+      "meaning_ar": "يقلي",
+      "examples": [
+        {
+          "text_en": "This is the best way to fry potatoes",
+          "text_ar": "هذه أفضل طريقة لقلي البطاطس.",
+          "timestamp": 392,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "game",
+      "forms": [
+        "game"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a match or a sport played",
+      "meaning_ar": "مباراة / لعبة",
+      "examples": [
+        {
+          "text_en": "I like to watch soccer games in the stadium",
+          "text_ar": "أحب مشاهدة مباريات كرة القدم في الاستاد.",
+          "timestamp": 511,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "goalkeeper",
+      "forms": [
+        "goalkeeper"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the player who defends the goal",
+      "meaning_ar": "حارس المرمى",
+      "examples": [
+        {
+          "text_en": "oh my god this goalkeeper is very flexible",
+          "text_ar": "يا إلهي، حارس المرمى هذا مرن جدًا.",
+          "timestamp": 221,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "goat",
       "forms": [
         "goat"
@@ -3042,6 +5096,33 @@
       ],
       "videos": [
         "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "goods",
+      "forms": [
+        "goods"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "things made to be sold",
+      "meaning_ar": "بضائع",
+      "examples": [
+        {
+          "text_en": "Many Arab countries want to boycott the Israeli goods.",
+          "text_ar": "تريد كثير من الدول العربية مقاطعة البضائع الإسرائيلية.",
+          "timestamp": 157,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
       ],
       "frequency": 1,
       "status": "ok",
@@ -3210,6 +5291,33 @@
       "review_notes": []
     },
     {
+      "lemma": "grill",
+      "forms": [
+        "grill"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to cook food over direct heat",
+      "meaning_ar": "يشوي",
+      "examples": [
+        {
+          "text_en": "Grilled chicken is my favorite food.",
+          "text_ar": "الدجاج المشوي هو طعامي المفضل.",
+          "timestamp": 514,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "half past",
       "forms": [
         "half past"
@@ -3266,6 +5374,33 @@
       ],
       "videos": [
         "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "hard boiled",
+      "forms": [
+        "hard boiled"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "boiled well, until completely cooked",
+      "meaning_ar": "مسلوق جيدًا",
+      "examples": [
+        {
+          "text_en": "hard boiled يعني اتسلقت بجدية فيبقى عندك soft boiled وعندك hard boiled",
+          "text_ar": "hard boiled أي سُلقت جيدًا، فيصبح لديك soft boiled وhard boiled.",
+          "timestamp": 451,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
       ],
       "frequency": 1,
       "status": "ok",
@@ -3355,6 +5490,33 @@
       ],
       "videos": [
         "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "helicopter",
+      "forms": [
+        "helicopter"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "an aircraft with spinning blades on top",
+      "meaning_ar": "هليكوبتر / طائرة مروحية",
+      "examples": [
+        {
+          "text_en": "Helicopter.",
+          "text_ar": "طائرة مروحية (هليكوبتر).",
+          "timestamp": 53,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
       ],
       "frequency": 1,
       "status": "ok",
@@ -3451,6 +5613,33 @@
       "review_notes": []
     },
     {
+      "lemma": "how funny",
+      "forms": [
+        "how funny"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "an exclamation: how strange or amusing",
+      "meaning_ar": "كم هذا مضحك",
+      "examples": [
+        {
+          "text_en": "the player kicked the air how funny",
+          "text_ar": "اللاعب ركل الهواء، كم هذا مضحك!",
+          "timestamp": 277,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "hurt",
       "forms": [
         "hurt"
@@ -3526,7 +5715,7 @@
         {
           "text_en": "Egypt has more imports than exports",
           "text_ar": "واردات مصر أكثر من صادراتها",
-          "timestamp": 306,
+          "timestamp": 299,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -3561,6 +5750,33 @@
       ],
       "videos": [
         "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "in a pickle",
+      "forms": [
+        "in a pickle"
+      ],
+      "pos": [
+        "idiom"
+      ],
+      "meaning_en": "in a difficult situation; in trouble",
+      "meaning_ar": "في ورطة",
+      "examples": [
+        {
+          "text_en": "the cow is in a pickle",
+          "text_ar": "البقرة في ورطة.",
+          "timestamp": 513,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
       ],
       "frequency": 1,
       "status": "ok",
@@ -3621,6 +5837,60 @@
       "review_notes": []
     },
     {
+      "lemma": "jacket",
+      "forms": [
+        "jacket"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a short coat",
+      "meaning_ar": "جاكت",
+      "examples": [
+        {
+          "text_en": "the firefighter wears a jacket and a pair of pants it is the uniform",
+          "text_ar": "رجل الإطفاء يرتدي جاكت وبنطلونًا، هذا هو الزي الرسمي.",
+          "timestamp": 463,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "january",
+      "forms": [
+        "January"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the first month of the year",
+      "meaning_ar": "يناير",
+      "examples": [
+        {
+          "text_en": "January is the first month of the year",
+          "text_ar": "يناير هو الشهر الأول في السنة.",
+          "timestamp": 499,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "kangaroo",
       "forms": [
         "kangaroos"
@@ -3648,6 +5918,87 @@
       "review_notes": []
     },
     {
+      "lemma": "kick",
+      "forms": [
+        "kick"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to hit something with your foot",
+      "meaning_ar": "يرفس / يركل",
+      "examples": [
+        {
+          "text_en": "the player kicked the air how funny",
+          "text_ar": "اللاعب ركل الهواء، كم هذا مضحك!",
+          "timestamp": 277,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "kite",
+      "forms": [
+        "kite"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a toy that flies in the wind on a string",
+      "meaning_ar": "طائرة ورقية",
+      "examples": [
+        {
+          "text_en": "fly a kite",
+          "text_ar": "يطيّر طائرة ورقية.",
+          "timestamp": 512,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "kiwi",
+      "forms": [
+        "kiwi"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small brown fruit with green flesh",
+      "meaning_ar": "كيوي",
+      "examples": [
+        {
+          "text_en": "The third from the left is a kiwi.",
+          "text_ar": "الثالثة من اليسار كيوي.",
+          "timestamp": 758,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "knee",
       "forms": [
         "knee"
@@ -3669,6 +6020,60 @@
       ],
       "videos": [
         "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "last",
+      "forms": [
+        "last"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "final; the one at the end",
+      "meaning_ar": "الأخير",
+      "examples": [
+        {
+          "text_en": "which is the last month of the year?",
+          "text_ar": "أي شهر هو الأخير في السنة؟",
+          "timestamp": 610,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "lawyer",
+      "forms": [
+        "lawyer"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person whose job is to advise on the law",
+      "meaning_ar": "محامي",
+      "examples": [
+        {
+          "text_en": "Some lawyers wear suits and some lawyers wear coats.",
+          "text_ar": "بعض المحامين يرتدون بدلات وبعضهم يرتدون معاطف.",
+          "timestamp": 555,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
       ],
       "frequency": 1,
       "status": "ok",
@@ -3769,7 +6174,7 @@
         {
           "text_en": "don't take many sick leaves you will get less salary",
           "text_ar": "لا تأخذ إجازات مرضية كثيرة وإلا سيقل راتبك",
-          "timestamp": 374,
+          "timestamp": 370,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -3777,6 +6182,33 @@
       ],
       "videos": [
         "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "lettuce",
+      "forms": [
+        "lettuce"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a green leafy vegetable used in salad",
+      "meaning_ar": "خس",
+      "examples": [
+        {
+          "text_en": "The man loves to eat lettuce.",
+          "text_ar": "الرجل يحب أكل الخس.",
+          "timestamp": 322,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
       ],
       "frequency": 1,
       "status": "ok",
@@ -3804,6 +6236,33 @@
       ],
       "videos": [
         "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "light up",
+      "forms": [
+        "light up"
+      ],
+      "pos": [
+        "phrasal verb"
+      ],
+      "meaning_en": "to start a fire; to switch on a flame",
+      "meaning_ar": "يولّع",
+      "examples": [
+        {
+          "text_en": "light up the stove light up the oven",
+          "text_ar": "أوقِد البوتاجاز، أوقِد الفرن.",
+          "timestamp": 613,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
       ],
       "frequency": 1,
       "status": "ok",
@@ -3942,7 +6401,7 @@
         {
           "text_en": "look like",
           "text_ar": "يبدو مثل",
-          "timestamp": 665,
+          "timestamp": 662,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -3950,6 +6409,33 @@
       ],
       "videos": [
         "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "lose",
+      "forms": [
+        "lose"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "not to win; past: lost",
+      "meaning_ar": "يخسر",
+      "examples": [
+        {
+          "text_en": "the soccer fan is unhappy because his team lost",
+          "text_ar": "مشجع كرة القدم غير سعيد لأن فريقه خسر.",
+          "timestamp": 556,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
       ],
       "frequency": 1,
       "status": "ok",
@@ -4010,6 +6496,33 @@
       "review_notes": []
     },
     {
+      "lemma": "march",
+      "forms": [
+        "March"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the third month of the year",
+      "meaning_ar": "مارس",
+      "examples": [
+        {
+          "text_en": "March is the third month of the year.",
+          "text_ar": "مارس هو الشهر الثالث في السنة.",
+          "timestamp": 567,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "married",
       "forms": [
         "married"
@@ -4037,6 +6550,33 @@
       "review_notes": []
     },
     {
+      "lemma": "match",
+      "forms": [
+        "match"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a sports game (the word used in England)",
+      "meaning_ar": "مباراة (بالمعنى البريطاني)",
+      "examples": [
+        {
+          "text_en": "football match football match",
+          "text_ar": "مباراة كرة القدم (football match).",
+          "timestamp": 511,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "might",
       "forms": [
         "might"
@@ -4058,6 +6598,33 @@
       ],
       "videos": [
         "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "military aircraft",
+      "forms": [
+        "military aircraft"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "aircraft used by the army",
+      "meaning_ar": "طائرة عسكرية",
+      "examples": [
+        {
+          "text_en": "Military Aircraft Military يعني عسكرية",
+          "text_ar": "Military Aircraft أي طائرة عسكرية.",
+          "timestamp": 265,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
       ],
       "frequency": 1,
       "status": "ok",
@@ -4118,6 +6685,33 @@
       "review_notes": []
     },
     {
+      "lemma": "monday",
+      "forms": [
+        "Monday"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the first day of the week",
+      "meaning_ar": "الاثنين",
+      "examples": [
+        {
+          "text_en": "Monday is the first day of the week.",
+          "text_ar": "الاثنين هو أول يوم في الأسبوع.",
+          "timestamp": 448,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "monopoly",
       "forms": [
         "monopoly"
@@ -4131,7 +6725,7 @@
         {
           "text_en": "No one has the monopoly on truth",
           "text_ar": "لا أحد يحتكر الحقيقة",
-          "timestamp": 590,
+          "timestamp": 588,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -4247,6 +6841,33 @@
       ],
       "videos": [
         "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "motorcycle",
+      "forms": [
+        "motorcycle"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a two-wheeled vehicle with an engine",
+      "meaning_ar": "موتوسيكل",
+      "examples": [
+        {
+          "text_en": "على motorcycle ولا motorbike؟",
+          "text_ar": "هل نقول motorcycle أم motorbike؟",
+          "timestamp": 168,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
       ],
       "frequency": 1,
       "status": "ok",
@@ -4388,6 +7009,33 @@
       "review_notes": []
     },
     {
+      "lemma": "ninth",
+      "forms": [
+        "ninth"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "number nine in order (9th)",
+      "meaning_ar": "التاسع",
+      "examples": [
+        {
+          "text_en": "nine هنقول ninth",
+          "text_ar": "تسعة نقولها ninth.",
+          "timestamp": 145,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "notebook",
       "forms": [
         "notebook"
@@ -4496,6 +7144,33 @@
       "review_notes": []
     },
     {
+      "lemma": "oh my god",
+      "forms": [
+        "oh my god"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "an expression of surprise",
+      "meaning_ar": "يا إلهي (للتعبير عن التعجب)",
+      "examples": [
+        {
+          "text_en": "oh my god this goalkeeper is very flexible",
+          "text_ar": "يا إلهي، حارس المرمى هذا مرن جدًا.",
+          "timestamp": 221,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "old",
       "forms": [
         "old"
@@ -4550,6 +7225,87 @@
       "review_notes": []
     },
     {
+      "lemma": "on foot",
+      "forms": [
+        "on foot"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "walking (not by vehicle)",
+      "meaning_ar": "سيرًا على الأقدام",
+      "examples": [
+        {
+          "text_en": "مش هتقول by foot هتقول on foot",
+          "text_ar": "لا تقل by foot بل قل on foot.",
+          "timestamp": 339,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "onion",
+      "forms": [
+        "onion"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a round vegetable with layers, used in cooking",
+      "meaning_ar": "بصل",
+      "examples": [
+        {
+          "text_en": "The man can chop onion very fast.",
+          "text_ar": "الرجل يستطيع تقطيع البصل بسرعة كبيرة.",
+          "timestamp": 335,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "oven",
+      "forms": [
+        "oven"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the closed part of a cooker for baking",
+      "meaning_ar": "فرن",
+      "examples": [
+        {
+          "text_en": "the cat knows the baby shouldn't touch the oven",
+          "text_ar": "القطة تعلم أن الطفل لا يجب أن يلمس الفرن.",
+          "timestamp": 468,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "owl",
       "forms": [
         "owls"
@@ -4573,6 +7329,68 @@
         "Th9S81mblxo"
       ],
       "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "pair of",
+      "forms": [
+        "pair of"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "two matching things used together (e.g. a pair of pants)",
+      "meaning_ar": "زوج من (مثلًا بنطلون واحد)",
+      "examples": [
+        {
+          "text_en": "A pair of pants.",
+          "text_ar": "بنطلون واحد (زوج من البناطيل).",
+          "timestamp": 293,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "pants",
+      "forms": [
+        "pants"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "trousers; with 'a pair of' it means one trouser",
+      "meaning_ar": "بنطلون",
+      "examples": [
+        {
+          "text_en": "A pair of pants.",
+          "text_ar": "بنطلون واحد (زوج من البناطيل).",
+          "timestamp": 293,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        },
+        {
+          "text_en": "the firefighter wears a jacket and a pair of pants it is the uniform",
+          "text_ar": "رجل الإطفاء يرتدي جاكت وبنطلونًا، هذا هو الزي الرسمي.",
+          "timestamp": 463,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 2,
       "status": "ok",
       "review_notes": []
     },
@@ -4631,6 +7449,41 @@
       "review_notes": []
     },
     {
+      "lemma": "pass",
+      "forms": [
+        "pass"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to kick or throw the ball to another player",
+      "meaning_ar": "يمرر (الكرة)",
+      "examples": [
+        {
+          "text_en": "The players pass the ball very fast.",
+          "text_ar": "اللاعبون يمررون الكرة بسرعة كبيرة.",
+          "timestamp": 160,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        },
+        {
+          "text_en": "He can easily pass from any player.",
+          "text_ar": "يستطيع أن يمرر بسهولة من أمام أي لاعب.",
+          "timestamp": 176,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "passive voice",
       "forms": [
         "passive voice"
@@ -4685,6 +7538,33 @@
       "review_notes": []
     },
     {
+      "lemma": "pea",
+      "forms": [
+        "peas"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "small round green vegetables",
+      "meaning_ar": "بسلة",
+      "examples": [
+        {
+          "text_en": "My friend makes salad with peas and eggs.",
+          "text_ar": "صديقي يصنع سلطة بالبسلة والبيض.",
+          "timestamp": 345,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "peach",
       "forms": [
         "peach"
@@ -4692,7 +7572,7 @@
       "pos": [
         "noun"
       ],
-      "meaning_en": "a soft round fruit with a large stone",
+      "meaning_en": "a soft round fruit with a stone",
       "meaning_ar": "خوخ",
       "examples": [
         {
@@ -4702,14 +7582,25 @@
           "video_id": "S_deJPyvtfo",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كلمات عن العائلة : الحلقة 3",
           "video_index": 3
+        },
+        {
+          "text_en": "The first from the left is a peach.",
+          "text_ar": "الأولى من اليسار خوخة.",
+          "timestamp": 735,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
         }
       ],
       "videos": [
-        "S_deJPyvtfo"
+        "S_deJPyvtfo",
+        "pI3CrFMsduY"
       ],
-      "frequency": 1,
-      "status": "ok",
-      "review_notes": []
+      "frequency": 2,
+      "status": "needs_review",
+      "review_notes": [
+        "different meaning: \"a soft round fruit with a large stone\""
+      ]
     },
     {
       "lemma": "pear",
@@ -4766,6 +7657,68 @@
       "review_notes": []
     },
     {
+      "lemma": "pepper",
+      "forms": [
+        "pepper"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a vegetable (bell pepper) or the spice; not to be confused with paper",
+      "meaning_ar": "فلفل",
+      "examples": [
+        {
+          "text_en": "تقدر تقوله باللون كمان فتقول Green Pepper Red Pepper Yellow Pepper",
+          "text_ar": "يمكنك قولها باللون أيضًا: Green Pepper وRed Pepper وYellow Pepper.",
+          "timestamp": 274,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "performance",
+      "forms": [
+        "performance"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "how well someone does something",
+      "meaning_ar": "الأداء",
+      "examples": [
+        {
+          "text_en": "team's performance",
+          "text_ar": "أداء الفريق.",
+          "timestamp": 649,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        },
+        {
+          "text_en": "The fan is disappointed by the team's performance",
+          "text_ar": "المشجع خائب الأمل من أداء الفريق.",
+          "timestamp": 651,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "period",
       "forms": [
         "period"
@@ -4793,6 +7746,87 @@
       "review_notes": []
     },
     {
+      "lemma": "pickle",
+      "forms": [
+        "pickle"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to preserve food in vinegar or salt water",
+      "meaning_ar": "يخلل",
+      "examples": [
+        {
+          "text_en": "ده الفعل pickle يعني يخلل pickle",
+          "text_ar": "هذا هو الفعل pickle بمعنى يخلّل.",
+          "timestamp": 425,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "pickled",
+      "forms": [
+        "pickled"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "preserved in vinegar or salt water",
+      "meaning_ar": "مخلل",
+      "examples": [
+        {
+          "text_en": "pickled onion pickled cucumber",
+          "text_ar": "بصل مخلل، خيار مخلل.",
+          "timestamp": 474,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "pilot",
+      "forms": [
+        "pilot"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who flies a plane",
+      "meaning_ar": "طيار",
+      "examples": [
+        {
+          "text_en": "pilots fly airplanes",
+          "text_ar": "الطيارون يقودون الطائرات.",
+          "timestamp": 526,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "pineapple",
       "forms": [
         "pineapple"
@@ -4814,6 +7848,60 @@
       ],
       "videos": [
         "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "plane",
+      "forms": [
+        "plane"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "short form of airplane",
+      "meaning_ar": "طائرة (اختصار)",
+      "examples": [
+        {
+          "text_en": "في الكتابة الرسمية ما بنكتبهاش plane",
+          "text_ar": "في الكتابة الرسمية لا نكتبها plane.",
+          "timestamp": 92,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "plate",
+      "forms": [
+        "plate"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a flat dish for food",
+      "meaning_ar": "طبق",
+      "examples": [
+        {
+          "text_en": "There are many fruits in the plate name them from left to right",
+          "text_ar": "توجد فواكه كثيرة في الطبق، سمِّها من اليسار إلى اليمين.",
+          "timestamp": 712,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
       ],
       "frequency": 1,
       "status": "ok",
@@ -4891,14 +7979,25 @@
           "video_id": "AZZCsweJaiw",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تعلم الوظائف باللغة الإنجليزية : الحلقة 2",
           "video_index": 2
+        },
+        {
+          "text_en": "بدل police man أو police woman تلاقينا بنقول police officer",
+          "text_ar": "بدلًا من policeman أو policewoman نقول police officer.",
+          "timestamp": 439,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
         }
       ],
       "videos": [
-        "AZZCsweJaiw"
+        "AZZCsweJaiw",
+        "gBhK2m_CdQc"
       ],
-      "frequency": 1,
-      "status": "ok",
-      "review_notes": []
+      "frequency": 2,
+      "status": "needs_review",
+      "review_notes": [
+        "different meaning: \"a member of the police (male or female)\""
+      ]
     },
     {
       "lemma": "poor",
@@ -4922,6 +8021,60 @@
       ],
       "videos": [
         "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "pot",
+      "forms": [
+        "pot"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a deep round container for cooking",
+      "meaning_ar": "حلة",
+      "examples": [
+        {
+          "text_en": "عرفنا إن دي اسمها Pot ودي اسمها Belly",
+          "text_ar": "عرفنا أن هذه اسمها Pot وهذه اسمها Belly.",
+          "timestamp": 245,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "pot belly",
+      "forms": [
+        "pot belly"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a large round stomach",
+      "meaning_ar": "كرش / بطن متضخمة",
+      "examples": [
+        {
+          "text_en": "This pot belly is my wife's fault.",
+          "text_ar": "هذا الكرش بسبب زوجتي.",
+          "timestamp": 321,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
       ],
       "frequency": 1,
       "status": "ok",
@@ -4976,6 +8129,60 @@
       ],
       "videos": [
         "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "proper noun",
+      "forms": [
+        "proper noun"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a name of a person, place or day written with a capital letter",
+      "meaning_ar": "اسم علم",
+      "examples": [
+        {
+          "text_en": "دول حاجة بنسميها في الإنجليزي proper noun.",
+          "text_ar": "هذه تسمى في الإنجليزية proper noun (اسم علم).",
+          "timestamp": 632,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "put out",
+      "forms": [
+        "put out"
+      ],
+      "pos": [
+        "phrasal verb"
+      ],
+      "meaning_en": "to stop a fire or a flame",
+      "meaning_ar": "يطفئ",
+      "examples": [
+        {
+          "text_en": "put out the stove",
+          "text_ar": "أطفئ البوتاجاز.",
+          "timestamp": 627,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
       ],
       "frequency": 1,
       "status": "ok",
@@ -5040,6 +8247,33 @@
         "q_bAo_n0pDU"
       ],
       "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "radish",
+      "forms": [
+        "radish"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a small red or white root vegetable",
+      "meaning_ar": "فجل",
+      "examples": [
+        {
+          "text_en": "pickled pepper pickled radish",
+          "text_ar": "فلفل مخلل، فجل مخلل.",
+          "timestamp": 492,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
       "status": "ok",
       "review_notes": []
     },
@@ -5138,7 +8372,34 @@
         {
           "text_en": "we have good relationships with our clients",
           "text_ar": "لدينا علاقات جيدة مع عملائنا",
-          "timestamp": 470,
+          "timestamp": 469,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "retail",
+      "forms": [
+        "retail"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "selling goods in small amounts to consumers",
+      "meaning_ar": "تجزئة (بيع بالتجزئة)",
+      "examples": [
+        {
+          "text_en": "Retail prices are always higher than wholesale prices.",
+          "text_ar": "أسعار التجزئة دائمًا أعلى من أسعار الجملة.",
+          "timestamp": 547,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -5179,6 +8440,60 @@
       "review_notes": []
     },
     {
+      "lemma": "ride",
+      "forms": [
+        "ride"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to travel on a bike, bus, train...",
+      "meaning_ar": "يستقل / يركب",
+      "examples": [
+        {
+          "text_en": "ride a bike أو ride a train، ride a bus",
+          "text_ar": "ride a bike أو ride a train أو ride a bus.",
+          "timestamp": 553,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "rocket",
+      "forms": [
+        "rocket"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a vehicle that flies into space",
+      "meaning_ar": "صاروخ",
+      "examples": [
+        {
+          "text_en": "Rocket.",
+          "text_ar": "صاروخ.",
+          "timestamp": 50,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "roof",
       "forms": [
         "roof"
@@ -5206,6 +8521,87 @@
       "review_notes": []
     },
     {
+      "lemma": "sad",
+      "forms": [
+        "sad"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "feeling sorrow",
+      "meaning_ar": "حزين",
+      "examples": [
+        {
+          "text_en": "هل في فرق بين sad و unhappy؟",
+          "text_ar": "هل يوجد فرق بين sad وunhappy؟",
+          "timestamp": 575,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "sail",
+      "forms": [
+        "sail"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to travel on water in a boat",
+      "meaning_ar": "يبحر / يرفع شراعًا",
+      "examples": [
+        {
+          "text_en": "I can sail a boat.",
+          "text_ar": "أستطيع الإبحار بقارب.",
+          "timestamp": 569,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "salad",
+      "forms": [
+        "salad"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a cold dish of vegetables",
+      "meaning_ar": "سلطة",
+      "examples": [
+        {
+          "text_en": "My friend makes salad with peas and eggs.",
+          "text_ar": "صديقي يصنع سلطة بالبسلة والبيض.",
+          "timestamp": 345,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "salary",
       "forms": [
         "salary"
@@ -5219,7 +8615,7 @@
         {
           "text_en": "don't take many sick leaves you will get less salary",
           "text_ar": "لا تأخذ إجازات مرضية كثيرة وإلا سيقل راتبك",
-          "timestamp": 374,
+          "timestamp": 370,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -5233,16 +8629,79 @@
       "review_notes": []
     },
     {
+      "lemma": "salt",
+      "forms": [
+        "salt"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the white substance used to flavour food",
+      "meaning_ar": "ملح",
+      "examples": [
+        {
+          "text_en": "ملح بالإنجليزي يعني salt.",
+          "text_ar": "الملح بالإنجليزية يعني salt.",
+          "timestamp": 349,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "seat",
+      "forms": [
+        "seat"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a place to sit (not chair when talking about a bus)",
+      "meaning_ar": "مقعد",
+      "examples": [
+        {
+          "text_en": "Seat يعني كرسي مبنقولش على كراسي الأتوبيس chair بنقول seat",
+          "text_ar": "Seat تعني كرسي؛ لا نقول chair على كراسي الأتوبيس بل نقول seat.",
+          "timestamp": 658,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "second",
       "forms": [
         "second"
       ],
       "pos": [
+        "adjective",
         "noun"
       ],
-      "meaning_en": "a very short unit of time",
-      "meaning_ar": "ثانية",
+      "meaning_en": "number two in order (2nd)",
+      "meaning_ar": "الثاني",
       "examples": [
+        {
+          "text_en": "Tuesday is the second day of the week.",
+          "text_ar": "الثلاثاء هو اليوم الثاني في الأسبوع.",
+          "timestamp": 461,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        },
         {
           "text_en": "hour minute second",
           "text_ar": "ساعة، دقيقة، ثانية",
@@ -5253,7 +8712,37 @@
         }
       ],
       "videos": [
+        "pI3CrFMsduY",
         "q_bAo_n0pDU"
+      ],
+      "frequency": 2,
+      "status": "needs_review",
+      "review_notes": [
+        "different meaning: \"a very short unit of time\""
+      ]
+    },
+    {
+      "lemma": "sew",
+      "forms": [
+        "sew"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to join cloth with a needle and thread",
+      "meaning_ar": "يخيط",
+      "examples": [
+        {
+          "text_en": "My grandpa is not a tailor, but he can sew.",
+          "text_ar": "جدي ليس خياطًا، لكنه يستطيع الخياطة.",
+          "timestamp": 275,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
       ],
       "frequency": 1,
       "status": "ok",
@@ -5281,6 +8770,68 @@
       ],
       "videos": [
         "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "ship",
+      "forms": [
+        "ship"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a large boat",
+      "meaning_ar": "سفينة",
+      "examples": [
+        {
+          "text_en": "ship وده boat والقطار train",
+          "text_ar": "ship سفينة، وboat قارب، وtrain قطار.",
+          "timestamp": 62,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        },
+        {
+          "text_en": "The ship captain sails the ship.",
+          "text_ar": "قبطان السفينة يُبحر بالسفينة.",
+          "timestamp": 573,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "shirt",
+      "forms": [
+        "shirt"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a piece of clothing for the upper body",
+      "meaning_ar": "قميص",
+      "examples": [
+        {
+          "text_en": "He likes to wear shirts.",
+          "text_ar": "هو يحب ارتداء القمصان.",
+          "timestamp": 114,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
       ],
       "frequency": 1,
       "status": "ok",
@@ -5335,7 +8886,7 @@
         {
           "text_en": "don't take many sick leaves you will get less salary",
           "text_ar": "لا تأخذ إجازات مرضية كثيرة وإلا سيقل راتبك",
-          "timestamp": 374,
+          "timestamp": 370,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -5397,6 +8948,33 @@
       ],
       "videos": [
         "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "skirt",
+      "forms": [
+        "skirt"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a piece of clothing worn by women below the waist",
+      "meaning_ar": "جيبة",
+      "examples": [
+        {
+          "text_en": "The waitress wears a skirt.",
+          "text_ar": "الجريسونة ترتدي جيبة.",
+          "timestamp": 223,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
       ],
       "frequency": 1,
       "status": "ok",
@@ -5511,6 +9089,68 @@
       "review_notes": []
     },
     {
+      "lemma": "soccer",
+      "forms": [
+        "soccer"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "football; the word used for it in American English",
+      "meaning_ar": "كرة القدم (بالمعنى الأمريكي)",
+      "examples": [
+        {
+          "text_en": "I like soccer",
+          "text_ar": "أحب كرة القدم (soccer).",
+          "timestamp": 49,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        },
+        {
+          "text_en": "Ronaldo is a very famous soccer player from Brazil.",
+          "text_ar": "رونالدو لاعب كرة قدم شهير جدًا من البرازيل.",
+          "timestamp": 93,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "soccer player",
+      "forms": [
+        "soccer player"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who plays football",
+      "meaning_ar": "لاعب كرة قدم",
+      "examples": [
+        {
+          "text_en": "Ronaldo is a very famous soccer player from Brazil.",
+          "text_ar": "رونالدو لاعب كرة قدم شهير جدًا من البرازيل.",
+          "timestamp": 93,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "sofa",
       "forms": [
         "sofa"
@@ -5532,6 +9172,60 @@
       ],
       "videos": [
         "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "soft boiled",
+      "forms": [
+        "soft boiled"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "boiled lightly, so the egg stays soft",
+      "meaning_ar": "مسلوق نص سلق",
+      "examples": [
+        {
+          "text_en": "I like to eat soft boiled eggs",
+          "text_ar": "أحب أكل البيض المسلوق نصف سلق.",
+          "timestamp": 418,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "soldier",
+      "forms": [
+        "soldier"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a member of an army",
+      "meaning_ar": "جندي",
+      "examples": [
+        {
+          "text_en": "Army soldiers wear boots.",
+          "text_ar": "جنود الجيش يرتدون أحذية طويلة.",
+          "timestamp": 611,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
       ],
       "frequency": 1,
       "status": "ok",
@@ -5565,6 +9259,87 @@
       "review_notes": []
     },
     {
+      "lemma": "soy bean",
+      "forms": [
+        "soy bean"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the bean that soy milk is made from",
+      "meaning_ar": "فول الصويا",
+      "examples": [
+        {
+          "text_en": "I don't like soy bean milk",
+          "text_ar": "لا أحب حليب فول الصويا.",
+          "timestamp": 103,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "soy milk",
+      "forms": [
+        "soy milk"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a milk-like drink made from soy beans",
+      "meaning_ar": "لبن الصويا",
+      "examples": [
+        {
+          "text_en": "تقدر تقول soy milk",
+          "text_ar": "يمكنك أن تقول soy milk.",
+          "timestamp": 115,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "spaghetti",
+      "forms": [
+        "spaghetti"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "long thin Italian pasta",
+      "meaning_ar": "مكرونة إسباجتي",
+      "examples": [
+        {
+          "text_en": "first boil the water and then add the spaghetti.",
+          "text_ar": "أولًا اسلق الماء ثم أضف الإسباجتي.",
+          "timestamp": 268,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "speaking",
       "forms": [
         "speaking"
@@ -5586,6 +9361,60 @@
       ],
       "videos": [
         "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "spinach",
+      "forms": [
+        "spinach"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a dark green leafy vegetable",
+      "meaning_ar": "سبانخ",
+      "examples": [
+        {
+          "text_en": "Popeye loves spinach.",
+          "text_ar": "بوباي يحب السبانخ.",
+          "timestamp": 380,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "stadium",
+      "forms": [
+        "stadium"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a large building for sports with seats for fans",
+      "meaning_ar": "استاد",
+      "examples": [
+        {
+          "text_en": "I like to watch soccer games in the stadium",
+          "text_ar": "أحب مشاهدة مباريات كرة القدم في الاستاد.",
+          "timestamp": 511,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
       ],
       "frequency": 1,
       "status": "ok",
@@ -5646,6 +9475,60 @@
       "review_notes": []
     },
     {
+      "lemma": "stewed",
+      "forms": [
+        "stewed"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "cooked or stewed slowly",
+      "meaning_ar": "مطهو / مطبوخ",
+      "examples": [
+        {
+          "text_en": "many people eat stewed beans for breakfast",
+          "text_ar": "كثير من الناس يأكلون الفول المطبوخ في الإفطار.",
+          "timestamp": 65,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "stewed beans",
+      "forms": [
+        "stewed beans"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "beans cooked in sauce; the cooked fava beans dish",
+      "meaning_ar": "فول مطبوخ",
+      "examples": [
+        {
+          "text_en": "many people eat stewed beans for breakfast",
+          "text_ar": "كثير من الناس يأكلون الفول المطبوخ في الإفطار.",
+          "timestamp": 65,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "stomachache",
       "forms": [
         "stomachache"
@@ -5700,6 +9583,33 @@
       "review_notes": []
     },
     {
+      "lemma": "stove",
+      "forms": [
+        "stove"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the kitchen appliance used for cooking",
+      "meaning_ar": "بوتاجاز",
+      "examples": [
+        {
+          "text_en": "turn on the stove",
+          "text_ar": "شغّل البوتاجاز.",
+          "timestamp": 598,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "strawberry",
       "forms": [
         "strawberry"
@@ -5744,10 +9654,73 @@
           "video_id": "gZBAXCRrl_U",
           "video_title": "تعلم الصفات المضادة في اللغة الإنجليزية : كورس تعلم اللغة الانجليزية للمبتدئين من الصفر : ٧",
           "video_index": 7
+        },
+        {
+          "text_en": "It makes him very strong.",
+          "text_ar": "هذا يجعله قويًا جدًا.",
+          "timestamp": 384,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
         }
       ],
       "videos": [
-        "gZBAXCRrl_U"
+        "gZBAXCRrl_U",
+        "63Riw1SEDPk"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "subway",
+      "forms": [
+        "subway"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the underground train (American word)",
+      "meaning_ar": "مترو الأنفاق (أمريكي)",
+      "examples": [
+        {
+          "text_en": "مترو الأنفاق اسمه the subway the subway",
+          "text_ar": "مترو الأنفاق اسمه the subway.",
+          "timestamp": 75,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "suit",
+      "forms": [
+        "suit"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a matching jacket and trousers for formal wear",
+      "meaning_ar": "بدلة",
+      "examples": [
+        {
+          "text_en": "the waiter wears a suit and a tie",
+          "text_ar": "الجرسون يرتدي بدلة وكرافة.",
+          "timestamp": 198,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
       ],
       "frequency": 1,
       "status": "ok",
@@ -5781,6 +9754,87 @@
       "review_notes": []
     },
     {
+      "lemma": "superhero",
+      "forms": [
+        "superhero"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a hero with special powers",
+      "meaning_ar": "بطل خارق",
+      "examples": [
+        {
+          "text_en": "are you sure you're superhero?",
+          "text_ar": "هل أنت متأكد أنك بطل خارق؟",
+          "timestamp": 681,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "sweater",
+      "forms": [
+        "sweater"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a knitted warm top",
+      "meaning_ar": "بلوفر / سويتير",
+      "examples": [
+        {
+          "text_en": "My parents like to wear sweaters.",
+          "text_ar": "والداي يحبان ارتداء البلوفرات.",
+          "timestamp": 541,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "sweatshirt",
+      "forms": [
+        "sweatshirt"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a thick soft casual top, with or without a hood",
+      "meaning_ar": "سويت شيرت",
+      "examples": [
+        {
+          "text_en": "He wears a blue sweatshirt.",
+          "text_ar": "هو يرتدي سويت شيرت أزرق.",
+          "timestamp": 530,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "swing",
       "forms": [
         "swing"
@@ -5794,7 +9848,7 @@
         {
           "text_en": "Buildings in Japan swing during earthquake.",
           "text_ar": "تتأرجح المباني في اليابان أثناء الزلزال",
-          "timestamp": 471,
+          "timestamp": 489,
           "video_id": "80tPPnffuMM",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
           "video_index": 19
@@ -5802,6 +9856,60 @@
       ],
       "videos": [
         "80tPPnffuMM"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "tailor",
+      "forms": [
+        "tailor"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who makes and repairs clothes",
+      "meaning_ar": "خياط",
+      "examples": [
+        {
+          "text_en": "My grandpa is not a tailor, but he can sew.",
+          "text_ar": "جدي ليس خياطًا، لكنه يستطيع الخياطة.",
+          "timestamp": 275,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "take",
+      "forms": [
+        "take"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "used with transport: take the train, take the bus",
+      "meaning_ar": "يأخذ (وسيلة مواصلات)",
+      "examples": [
+        {
+          "text_en": "take the train للمكان الفلاني أو take the bus للمكان الفلاني",
+          "text_ar": "take the train إلى المكان الفلاني أو take the bus إلى المكان الفلاني.",
+          "timestamp": 600,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
       ],
       "frequency": 1,
       "status": "ok",
@@ -5916,6 +10024,33 @@
       "review_notes": []
     },
     {
+      "lemma": "tenth",
+      "forms": [
+        "tenth"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "number ten in order (10th)",
+      "meaning_ar": "العاشر",
+      "examples": [
+        {
+          "text_en": "العاشر tenth.",
+          "text_ar": "العاشر tenth.",
+          "timestamp": 185,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "the way",
       "forms": [
         "the way"
@@ -5937,7 +10072,7 @@
         {
           "text_en": "he looks dissatisfied with the way they are playing",
           "text_ar": "يبدو غير راضٍ عن الطريقة التي يلعبون بها الآن",
-          "timestamp": 738,
+          "timestamp": 729,
           "video_id": "v4QDGr_18v4",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
           "video_index": 21
@@ -5947,6 +10082,95 @@
         "v4QDGr_18v4"
       ],
       "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "then",
+      "forms": [
+        "then"
+      ],
+      "pos": [
+        "adverb"
+      ],
+      "meaning_en": "after that",
+      "meaning_ar": "ثم / بعد ذلك",
+      "examples": [
+        {
+          "text_en": "first boil the water and then add the spaghetti.",
+          "text_ar": "أولًا اسلق الماء ثم أضف الإسباجتي.",
+          "timestamp": 268,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        },
+        {
+          "text_en": "then معناها بالفصحى ومن ثم أو بعد ذلك.",
+          "text_ar": "then معناها بالفصحى: ثم أو بعد ذلك.",
+          "timestamp": 268,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "there are",
+      "forms": [
+        "there are"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "used with plural nouns: some things exist",
+      "meaning_ar": "يوجد (للجمع)",
+      "examples": [
+        {
+          "text_en": "there are dogs in the house",
+          "text_ar": "توجد كلاب في المنزل.",
+          "timestamp": 400,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "there is",
+      "forms": [
+        "there is"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "used with singular nouns: something exists",
+      "meaning_ar": "يوجد (للمفرد)",
+      "examples": [
+        {
+          "text_en": "there is a cat on the sofa",
+          "text_ar": "توجد قطة على الأريكة.",
+          "timestamp": 389,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
       "status": "ok",
       "review_notes": []
     },
@@ -6023,6 +10247,60 @@
       "review_notes": []
     },
     {
+      "lemma": "third",
+      "forms": [
+        "third"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "number three in order (3rd)",
+      "meaning_ar": "الثالث",
+      "examples": [
+        {
+          "text_en": "Wednesday is the third day of the week.",
+          "text_ar": "الأربعاء هو اليوم الثالث في الأسبوع.",
+          "timestamp": 468,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "throw",
+      "forms": [
+        "throw"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to send something through the air with your hand",
+      "meaning_ar": "يرمي / يقذف",
+      "examples": [
+        {
+          "text_en": "that is not a good way to throw the ball",
+          "text_ar": "هذه ليست طريقة جيدة لرمي الكرة.",
+          "timestamp": 265,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "thunder",
       "forms": [
         "thunder"
@@ -6044,6 +10322,60 @@
       ],
       "videos": [
         "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "thursday",
+      "forms": [
+        "Thursday"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the fourth day of the week",
+      "meaning_ar": "الخميس",
+      "examples": [
+        {
+          "text_en": "Thursday is the fourth day of the week.",
+          "text_ar": "الخميس هو اليوم الرابع في الأسبوع.",
+          "timestamp": 476,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "tie",
+      "forms": [
+        "tie"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a long narrow piece of cloth worn around the neck",
+      "meaning_ar": "كرافة",
+      "examples": [
+        {
+          "text_en": "the waiter wears a suit and a tie",
+          "text_ar": "الجرسون يرتدي بدلة وكرافة.",
+          "timestamp": 198,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
       ],
       "frequency": 1,
       "status": "ok",
@@ -6131,6 +10463,176 @@
       "review_notes": []
     },
     {
+      "lemma": "train",
+      "forms": [
+        "train"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a line of railway cars",
+      "meaning_ar": "قطر",
+      "examples": [
+        {
+          "text_en": "ship وده boat والقطار train",
+          "text_ar": "ship سفينة، وboat قارب، وtrain قطار.",
+          "timestamp": 62,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        },
+        {
+          "text_en": "take the train",
+          "text_ar": "اركب القطار.",
+          "timestamp": 600,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "truck",
+      "forms": [
+        "truck"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a large vehicle for carrying heavy things",
+      "meaning_ar": "شاحنة",
+      "examples": [
+        {
+          "text_en": "الإجابة لأ دي اسمها car ودي اسمها van ودي اسمها truck",
+          "text_ar": "الإجابة لا: هذه اسمها car وهذه van وهذه truck.",
+          "timestamp": 180,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "tuesday",
+      "forms": [
+        "Tuesday"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the second day of the week",
+      "meaning_ar": "الثلاثاء",
+      "examples": [
+        {
+          "text_en": "Tuesday is the second day of the week.",
+          "text_ar": "الثلاثاء هو اليوم الثاني في الأسبوع.",
+          "timestamp": 461,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "turn off",
+      "forms": [
+        "turn off"
+      ],
+      "pos": [
+        "phrasal verb"
+      ],
+      "meaning_en": "to stop a device",
+      "meaning_ar": "يطفي",
+      "examples": [
+        {
+          "text_en": "turn off the stove",
+          "text_ar": "أطفئ البوتاجاز.",
+          "timestamp": 598,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "turn on",
+      "forms": [
+        "turn on"
+      ],
+      "pos": [
+        "phrasal verb"
+      ],
+      "meaning_en": "to start a device",
+      "meaning_ar": "يشغّل",
+      "examples": [
+        {
+          "text_en": "turn on the stove",
+          "text_ar": "شغّل البوتاجاز.",
+          "timestamp": 598,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "turnip",
+      "forms": [
+        "turnip"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a round root vegetable",
+      "meaning_ar": "لفت",
+      "examples": [
+        {
+          "text_en": "pickled turnip",
+          "text_ar": "لفت مخلل.",
+          "timestamp": 492,
+          "video_id": "63Riw1SEDPk",
+          "video_title": "تعلم كلمات إنجليزية عن الخضروات : كورس شامل لتعلم الانجليزي من الصفر : ٨",
+          "video_index": 8
+        }
+      ],
+      "videos": [
+        "63Riw1SEDPk"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "twist",
       "forms": [
         "twist"
@@ -6152,6 +10654,33 @@
       ],
       "videos": [
         "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "ufo",
+      "forms": [
+        "UFO"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "unidentified flying object; a flying saucer",
+      "meaning_ar": "جسم طائر مجهول (طبق طائر)",
+      "examples": [
+        {
+          "text_en": "Unidentified Flying Object",
+          "text_ar": "جسم طائر مجهول الهوية.",
+          "timestamp": 295,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
       ],
       "frequency": 1,
       "status": "ok",
@@ -6239,6 +10768,87 @@
       "review_notes": []
     },
     {
+      "lemma": "underground",
+      "forms": [
+        "underground"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the underground train (British word)",
+      "meaning_ar": "مترو الأنفاق (بريطاني)",
+      "examples": [
+        {
+          "text_en": "اسمه the underground the underground",
+          "text_ar": "اسمه the underground.",
+          "timestamp": 75,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "unhappy",
+      "forms": [
+        "unhappy"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not happy",
+      "meaning_ar": "غير سعيد",
+      "examples": [
+        {
+          "text_en": "the soccer fan is unhappy because his team lost",
+          "text_ar": "مشجع كرة القدم غير سعيد لأن فريقه خسر.",
+          "timestamp": 556,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "uniform",
+      "forms": [
+        "uniform"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "special clothes worn for a job",
+      "meaning_ar": "زي رسمي",
+      "examples": [
+        {
+          "text_en": "the firefighter wears a jacket and a pair of pants it is the uniform",
+          "text_ar": "رجل الإطفاء يرتدي جاكت وبنطلونًا، هذا هو الزي الرسمي.",
+          "timestamp": 463,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "unlucky",
       "forms": [
         "unlucky"
@@ -6260,6 +10870,141 @@
       ],
       "videos": [
         "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "van",
+      "forms": [
+        "van"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a covered vehicle for carrying things or people",
+      "meaning_ar": "فان / عربية نقل صغيرة",
+      "examples": [
+        {
+          "text_en": "الإجابة لأ دي اسمها car ودي اسمها van ودي اسمها truck",
+          "text_ar": "الإجابة لا: هذه اسمها car وهذه van وهذه truck.",
+          "timestamp": 180,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "vehicle",
+      "forms": [
+        "vehicle"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "any means of transport",
+      "meaning_ar": "مركبة / وسيلة نقل",
+      "examples": [
+        {
+          "text_en": "دي نطقها كده vehicle، vehicle، vehicle.",
+          "text_ar": "تُنطق vehicle.",
+          "timestamp": 192,
+          "video_id": "vLUn6_FMw3w",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 15",
+          "video_index": 15
+        }
+      ],
+      "videos": [
+        "vLUn6_FMw3w"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "vest",
+      "forms": [
+        "vest"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a sleeveless piece of clothing worn over a shirt",
+      "meaning_ar": "صديري / فست",
+      "examples": [
+        {
+          "text_en": "the waiter wears a vest and a bow tie",
+          "text_ar": "الجرسون يرتدي صديريًا وبابيونًا.",
+          "timestamp": 207,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "waiter",
+      "forms": [
+        "waiter"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a man who serves food in a restaurant",
+      "meaning_ar": "جرسون",
+      "examples": [
+        {
+          "text_en": "the waiter wears a suit and a tie",
+          "text_ar": "الجرسون يرتدي بدلة وكرافة.",
+          "timestamp": 198,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "waitress",
+      "forms": [
+        "waitress"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a woman who serves food in a restaurant",
+      "meaning_ar": "جريسونة",
+      "examples": [
+        {
+          "text_en": "The waitress wears a skirt.",
+          "text_ar": "الجريسونة ترتدي جيبة.",
+          "timestamp": 223,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
       ],
       "frequency": 1,
       "status": "ok",
@@ -6355,6 +11100,33 @@
       "review_notes": []
     },
     {
+      "lemma": "wear",
+      "forms": [
+        "wear"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to have clothes on your body",
+      "meaning_ar": "يلبس / يرتدي",
+      "examples": [
+        {
+          "text_en": "The dentist wears a white coat.",
+          "text_ar": "طبيب الأسنان يرتدي معطفًا أبيض.",
+          "timestamp": 83,
+          "video_id": "gBhK2m_CdQc",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين : تكملة كلمات الوظائف : الحلقة 5",
+          "video_index": 5
+        }
+      ],
+      "videos": [
+        "gBhK2m_CdQc"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "weather",
       "forms": [
         "weather"
@@ -6376,6 +11148,60 @@
       ],
       "videos": [
         "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "wednesday",
+      "forms": [
+        "Wednesday"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the third day of the week",
+      "meaning_ar": "الأربعاء",
+      "examples": [
+        {
+          "text_en": "Wednesday is the third day of the week.",
+          "text_ar": "الأربعاء هو اليوم الثالث في الأسبوع.",
+          "timestamp": 468,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "week",
+      "forms": [
+        "week"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a period of seven days",
+      "meaning_ar": "أسبوع",
+      "examples": [
+        {
+          "text_en": "There are seven days in the week.",
+          "text_ar": "يوجد سبعة أيام في الأسبوع.",
+          "timestamp": 410,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
       ],
       "frequency": 1,
       "status": "ok",
@@ -6490,6 +11316,33 @@
       "review_notes": []
     },
     {
+      "lemma": "which",
+      "forms": [
+        "which"
+      ],
+      "pos": [
+        "pronoun"
+      ],
+      "meaning_en": "used to ask about one thing among several",
+      "meaning_ar": "أي (للاختيار)",
+      "examples": [
+        {
+          "text_en": "which is the first month of the year",
+          "text_ar": "أي شهر هو الأول في السنة؟",
+          "timestamp": 522,
+          "video_id": "pI3CrFMsduY",
+          "video_title": "تعلم الأرقام الإنجليزية : كورس تعليم اللغة الإنجليزية للمبتدئين من الصفر : ٩",
+          "video_index": 9
+        }
+      ],
+      "videos": [
+        "pI3CrFMsduY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "whiteboard",
       "forms": [
         "whiteboard"
@@ -6513,6 +11366,41 @@
         "m8VUaW1b_z8"
       ],
       "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "wholesale",
+      "forms": [
+        "wholesale"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "buying and selling in large amounts; the opposite of retail",
+      "meaning_ar": "جملة (بيع بالجملة)",
+      "examples": [
+        {
+          "text_en": "Smart consumers always try to buy wholesale first.",
+          "text_ar": "المستهلك الذكي يحاول دائمًا الشراء بالجملة أولًا.",
+          "timestamp": 521,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        },
+        {
+          "text_en": "Retail prices are always higher than wholesale prices.",
+          "text_ar": "أسعار التجزئة دائمًا أعلى من أسعار الجملة.",
+          "timestamp": 547,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 2,
       "status": "ok",
       "review_notes": []
     },
@@ -6544,6 +11432,33 @@
       "review_notes": []
     },
     {
+      "lemma": "win",
+      "forms": [
+        "win"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to be the winner; past: won",
+      "meaning_ar": "يفوز",
+      "examples": [
+        {
+          "text_en": "win win الماضي منها won won يعني فاز",
+          "text_ar": "win فعل والماضي منه won يعني فاز.",
+          "timestamp": 540,
+          "video_id": "QQ66VKPsAag",
+          "video_title": "تعلم كلمات انجليزية عن الرياضة : كورس تعلم اللغة الإنجليزية للمبتدئين كامل مجانا : ١٢",
+          "video_index": 12
+        }
+      ],
+      "videos": [
+        "QQ66VKPsAag"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "windy",
       "forms": [
         "windy"
@@ -6565,6 +11480,33 @@
       ],
       "videos": [
         "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "without",
+      "forms": [
+        "without"
+      ],
+      "pos": [
+        "preposition"
+      ],
+      "meaning_en": "not having something",
+      "meaning_ar": "بدون",
+      "examples": [
+        {
+          "text_en": "I can open a can without a can opener.",
+          "text_ar": "أستطيع فتح العلبة دون فتّاحة علب.",
+          "timestamp": 367,
+          "video_id": "pqGg9MiP2ic",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 14",
+          "video_index": 14
+        }
+      ],
+      "videos": [
+        "pqGg9MiP2ic"
       ],
       "frequency": 1,
       "status": "ok",

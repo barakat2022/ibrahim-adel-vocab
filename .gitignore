@@ -5,6 +5,9 @@ data/prompts/
 data/extractions/
 data/review/
 data/transcripts/
+data/translations/todo.json
+data/wave_api/
+data/backup_whisper/
 exports/
 
 # python
@@ -18,6 +21,10 @@ dist/
 dashboard/node_modules/
 dashboard/dist/
 dashboard/public/data/
+
+# secrets
+.env
+pipeline/.env
 
 # misc
 .DS_Store
