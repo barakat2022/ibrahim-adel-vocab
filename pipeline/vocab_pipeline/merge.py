@@ -49,7 +49,10 @@ def _match_timestamp(quote: str, cues: list[dict[str, Any]], hint: int | None = 
     if not quote_words or not cues:
         return None
     stream = _stream(cues)
-    minimum = max(3, int(len(quote_words) * 0.6))
+    if len(quote_words) < 3:
+        minimum = len(quote_words)
+    else:
+        minimum = max(3, int(len(quote_words) * 0.6))
 
     if hint is not None:
         nearby = [(word, start) for word, start in stream if abs(start - hint) <= 90]

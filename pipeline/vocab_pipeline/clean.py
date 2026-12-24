@@ -16,6 +16,7 @@ TAG_RE = re.compile(r"<[^>]+>")
 NOISE_RE = re.compile(
     r"^\[(?:music|applause|laughter|inaudible|silence|sound effects?)[^\]]*\]$", re.IGNORECASE
 )
+SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?؟…])\s+")
 
 
 @dataclass
@@ -89,16 +90,59 @@ def dedupe_cues(cues: list[Cue]) -> list[Cue]:
     return out
 
 
+def split_sentences(text: str) -> list[str]:
+    parts = [part.strip() for part in SENTENCE_SPLIT_RE.split(text)]
+    merged: list[str] = []
+    for part in parts:
+        if not part:
+            continue
+        if merged and len(part) <= 2:
+            merged[-1] = f"{merged[-1]} {part}"
+        else:
+            merged.append(part)
+    return merged
+
+
+def wave_cues(path: Path) -> list[Cue]:
+    """Split wave.co's coarse paragraph cues into sentence cues.
+
+    Timestamps are distributed inside each paragraph by sentence length
+    (a uniform-speech estimate), because wave's free tool only gives
+    paragraph-level times.
+    """
+    out: list[Cue] = []
+    for cue in parse_vtt(path):
+        sentences = split_sentences(cue.text)
+        if not sentences:
+            continue
+        weights = [max(len(sentence), 1) for sentence in sentences]
+        total = sum(weights)
+        span = max(cue.end - cue.start, 0.0)
+        cursor = cue.start
+        for sentence, weight in zip(sentences, weights):
+            duration = span * weight / total
+            out.append(Cue(cursor, cursor + duration, sentence))
+            cursor += duration
+    return out
+
+
 def clean_video(video: dict[str, Any], force: bool = False) -> str:
     video_id = video["id"]
     out_json = config.TRANSCRIPTS_DIR / f"{video_id}.json"
     if out_json.exists() and not force:
         return "cached"
+
+    wave_vtt = config.RAW_DIR / f"{video_id}.wave.vtt"
     vtts = sorted(config.RAW_DIR.glob(f"{video_id}.*.vtt"))
     if not vtts:
         return "missing"
 
-    cues = dedupe_cues(parse_vtt(vtts[0]))
+    if wave_vtt.exists():
+        source = wave_vtt
+        cues = wave_cues(wave_vtt)
+    else:
+        source = vtts[0]
+        cues = dedupe_cues(parse_vtt(source))
     cues = [cue for cue in cues if not NOISE_RE.match(cue.text)]
     if not cues:
         return "empty"
@@ -109,7 +153,8 @@ def clean_video(video: dict[str, Any], force: bool = False) -> str:
             "video_id": video_id,
             "title": video.get("title"),
             "index": video.get("index"),
-            "source": vtts[0].name,
+            "source": source.name,
+            "timing": "estimated" if source == wave_vtt else "caption",
             "cues": [
                 {"start": round(cue.start, 3), "end": round(cue.end, 3), "text": cue.text}
                 for cue in cues

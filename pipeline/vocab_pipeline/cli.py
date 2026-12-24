@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import sys
 from collections import Counter
+from pathlib import Path
 
 from . import config
 from .clean import clean_videos
@@ -36,6 +37,15 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--limit", type=int, default=None)
     p.add_argument("--video", default=None)
     p.add_argument("--force", action="store_true")
+
+    p = sub.add_parser("transcribe", help="transcribe downloaded audio with faster-whisper")
+    p.add_argument("--limit", type=int, default=None)
+    p.add_argument("--video", default=None)
+    p.add_argument("--force", action="store_true")
+
+    p = sub.add_parser("align", help="align a third-party VTT text with the Whisper timings")
+    p.add_argument("--video", required=True)
+    p.add_argument("--vtt", required=True)
 
     p = sub.add_parser("extract", help="prepare LLM extraction prompts per chunk")
     p.add_argument("--limit", type=int, default=None)
@@ -77,6 +87,19 @@ def _dispatch(args: argparse.Namespace) -> int:
 
     if args.command == "clean":
         _print_status(clean_videos(select_videos(limit=args.limit, video_id=args.video), force=args.force))
+        return 0
+
+    if args.command == "transcribe":
+        from .transcribe import transcribe_videos
+
+        _print_status(transcribe_videos(limit=args.limit, video_id=args.video, force=args.force))
+        return 0
+
+    if args.command == "align":
+        from .align import align_transcript
+
+        summary = align_transcript(args.video, Path(args.vtt))
+        print(f"aligned {summary['video_id']}: cues={summary['cues']} words={summary['words']}")
         return 0
 
     if args.command == "extract":

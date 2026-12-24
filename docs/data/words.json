@@ -2,11 +2,11 @@
   "meta": {
     "playlist_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف - المستوى الاول",
     "playlist_url": "https://www.youtube.com/playlist?list=PLp22-4PivYmIFAnru_L7fnMhSV5YffLTZ",
-    "generated_at": "2026-12-19T12:33:55Z",
+    "generated_at": "2026-12-24T14:10:28Z",
     "videos": 25,
-    "extraction_files": 32,
-    "words": 199,
-    "examples": 210
+    "extraction_files": 33,
+    "words": 241,
+    "examples": 257
   },
   "words": [
     {
@@ -31,6 +31,33 @@
       ],
       "videos": [
         "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "above",
+      "forms": [
+        "above"
+      ],
+      "pos": [
+        "preposition"
+      ],
+      "meaning_en": "higher than something, without touching it",
+      "meaning_ar": "فوق (بدون تلامس)",
+      "examples": [
+        {
+          "text_en": "but \"above\" means not touching the thing it's above.",
+          "text_ar": "لكن «above» تعني فوق الشيء دون أن تلمسه",
+          "timestamp": 292,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
       ],
       "frequency": 1,
       "status": "ok",
@@ -118,6 +145,87 @@
       "review_notes": []
     },
     {
+      "lemma": "ad",
+      "forms": [
+        "ad"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "short form of advertisement",
+      "meaning_ar": "إعلان (اختصار)",
+      "examples": [
+        {
+          "text_en": "TV is full of ads",
+          "text_ar": "التلفاز مليء بالإعلانات",
+          "timestamp": 118,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "advertise",
+      "forms": [
+        "advertise"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to tell people about a product or service",
+      "meaning_ar": "يُعلن / يعلن عن منتج",
+      "examples": [
+        {
+          "text_en": "Many companies advertise on Facebook",
+          "text_ar": "كثير من الشركات تعلن على فيسبوك",
+          "timestamp": 53,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "advertisement",
+      "forms": [
+        "advertisement"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a notice or short film that announces something for sale",
+      "meaning_ar": "إعلان",
+      "examples": [
+        {
+          "text_en": "TV is full of advertisements",
+          "text_ar": "التلفاز مليء بالإعلانات",
+          "timestamp": 102,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "afternoon",
       "forms": [
         "afternoon"
@@ -158,7 +266,7 @@
         {
           "text_en": "People can't agree on the number of continents in the world.",
           "text_ar": "لا يتفق الناس على عدد القارات في العالم",
-          "timestamp": 518,
+          "timestamp": 504,
           "video_id": "80tPPnffuMM",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
           "video_index": 19
@@ -274,6 +382,33 @@
       ],
       "videos": [
         "LBdAxKWOz1c"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "armchair",
+      "forms": [
+        "armchair"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a comfortable chair with sides to rest your arms on",
+      "meaning_ar": "كرسي مريح بمساند",
+      "examples": [
+        {
+          "text_en": "For example, this one has arms, so [music] means \"arm.\"",
+          "text_ar": "مثلًا، هذا الكرسي له مسندان، فـ [موسيقى] تعني «ذراع»",
+          "timestamp": 172,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
       ],
       "frequency": 1,
       "status": "ok",
@@ -577,6 +712,33 @@
       "review_notes": []
     },
     {
+      "lemma": "behind",
+      "forms": [
+        "behind"
+      ],
+      "pos": [
+        "preposition"
+      ],
+      "meaning_en": "at the back of something",
+      "meaning_ar": "خلف",
+      "examples": [
+        {
+          "text_en": "Behind the whiteboard is behind the whiteboard.",
+          "text_ar": "«خلف السبورة البيضاء» تعني وراء السبورة البيضاء",
+          "timestamp": 472,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "big",
       "forms": [
         "big"
@@ -627,6 +789,176 @@
         "HIz-rb0lMAY"
       ],
       "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "blackboard",
+      "forms": [
+        "blackboard"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a dark board for writing on with chalk",
+      "meaning_ar": "السبورة",
+      "examples": [
+        {
+          "text_en": "\" Blackboard\" comes from \"black,\" meaning dark, and \"board,\" meaning a board.",
+          "text_ar": "كلمة «blackboard» مكونة من «black» أي داكن، و«board» أي لوح",
+          "timestamp": 120,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "board",
+      "forms": [
+        "board"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a flat piece of wood or similar material",
+      "meaning_ar": "لوح",
+      "examples": [
+        {
+          "text_en": "\" Blackboard\" comes from \"black,\" meaning dark, and \"board,\" meaning a board.",
+          "text_ar": "كلمة «blackboard» مكونة من «black» أي داكن، و«board» أي لوح",
+          "timestamp": 120,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "book",
+      "forms": [
+        "book"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a set of written pages bound together",
+      "meaning_ar": "كتاب",
+      "examples": [
+        {
+          "text_en": "A book means a book and it means a bookshelf.",
+          "text_ar": "كلمة «book» تعني كتابًا وتعني أيضًا رف الكتب",
+          "timestamp": 219,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "bookcase",
+      "forms": [
+        "bookcase"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a piece of furniture with shelves for books",
+      "meaning_ar": "مكتبة (خزانة كتب)",
+      "examples": [
+        {
+          "text_en": "from which this word is derived is a box or a cabinet, so the meaning of the word is a bookcase.",
+          "text_ar": "الكلمة مشتقة من صندوق أو خزانة، لذلك معنى الكلمة مكتبة (خزانة كتب)",
+          "timestamp": 200,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "bookshelf",
+      "forms": [
+        "bookshelf"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a shelf for holding books",
+      "meaning_ar": "رف كتب",
+      "examples": [
+        {
+          "text_en": "This is what you see in the picture; this is a bookshelf.",
+          "text_ar": "هذا ما تراه في الصورة؛ هذه رفوف كتب",
+          "timestamp": 216,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "boycott",
+      "forms": [
+        "boycott"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to refuse to buy from or deal with someone",
+      "meaning_ar": "يقاطع",
+      "examples": [
+        {
+          "text_en": "Boycott",
+          "text_ar": "المقاطعة",
+          "timestamp": 169,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        },
+        {
+          "text_en": "Captain Charles Boycott",
+          "text_ar": "الكابتن تشارلز بويكوت",
+          "timestamp": 184,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 2,
       "status": "ok",
       "review_notes": []
     },
@@ -928,6 +1260,33 @@
       "review_notes": []
     },
     {
+      "lemma": "chair",
+      "forms": [
+        "chair"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a seat for one person, with a back",
+      "meaning_ar": "كرسي",
+      "examples": [
+        {
+          "text_en": "keep in mind that not every chair we sit on is called a chair",
+          "text_ar": "انتبه: ليس كل ما نجلس عليه يُسمى كرسيًّا",
+          "timestamp": 168,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "cheap",
       "forms": [
         "cheap"
@@ -1144,6 +1503,41 @@
       "review_notes": []
     },
     {
+      "lemma": "client",
+      "forms": [
+        "client"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who uses a professional service",
+      "meaning_ar": "عميل",
+      "examples": [
+        {
+          "text_en": "client customer consumer",
+          "text_ar": "عميل، زبون، مستهلك",
+          "timestamp": 430,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        },
+        {
+          "text_en": "we have good relationships with our clients",
+          "text_ar": "لدينا علاقات جيدة مع عملائنا",
+          "timestamp": 470,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "clock",
       "forms": [
         "clock"
@@ -1323,6 +1717,33 @@
       "review_notes": []
     },
     {
+      "lemma": "consumer",
+      "forms": [
+        "consumer"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who buys and uses goods",
+      "meaning_ar": "مستهلك",
+      "examples": [
+        {
+          "text_en": "client customer consumer",
+          "text_ar": "عميل، زبون، مستهلك",
+          "timestamp": 430,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "continent",
       "forms": [
         "continent"
@@ -1336,7 +1757,7 @@
         {
           "text_en": "People can't agree on the number of continents in the world.",
           "text_ar": "لا يتفق الناس على عدد القارات في العالم",
-          "timestamp": 518,
+          "timestamp": 504,
           "video_id": "80tPPnffuMM",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
           "video_index": 19
@@ -1371,6 +1792,33 @@
       ],
       "videos": [
         "HIz-rb0lMAY"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "couch",
+      "forms": [
+        "couch"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a long soft seat for two or more people (same as sofa)",
+      "meaning_ar": "أريكة",
+      "examples": [
+        {
+          "text_en": "Both are correct and commonly used, and there's no difference between them.",
+          "text_ar": "كلاهما صحيح وشائع الاستخدام، ولا فرق بينهما",
+          "timestamp": 96,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
       ],
       "frequency": 1,
       "status": "ok",
@@ -1479,6 +1927,60 @@
       ],
       "videos": [
         "Th9S81mblxo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "currency",
+      "forms": [
+        "currency"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the money used in a country",
+      "meaning_ar": "عملة",
+      "examples": [
+        {
+          "text_en": "Do you think the US dollar is a strong currency?",
+          "text_ar": "هل تعتقد أن الدولار الأمريكي عملة قوية؟",
+          "timestamp": 277,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "customer",
+      "forms": [
+        "customer"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a person who buys goods or services",
+      "meaning_ar": "زبون",
+      "examples": [
+        {
+          "text_en": "client customer consumer",
+          "text_ar": "عميل، زبون، مستهلك",
+          "timestamp": 430,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
       ],
       "frequency": 1,
       "status": "ok",
@@ -1728,6 +2230,41 @@
       "review_notes": []
     },
     {
+      "lemma": "dissatisfied",
+      "forms": [
+        "dissatisfied"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "not satisfied; unhappy with something",
+      "meaning_ar": "غير راضٍ",
+      "examples": [
+        {
+          "text_en": "he looks dissatisfied",
+          "text_ar": "يبدو غير راضٍ",
+          "timestamp": 679,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        },
+        {
+          "text_en": "he looks dissatisfied with how they play",
+          "text_ar": "يبدو غير راضٍ عن طريقة لعبهم",
+          "timestamp": 710,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 2,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "divorced",
       "forms": [
         "divorced"
@@ -1849,7 +2386,7 @@
         {
           "text_en": "Buildings in Japan swing during earthquake.",
           "text_ar": "تتأرجح المباني في اليابان أثناء الزلزال",
-          "timestamp": 501,
+          "timestamp": 471,
           "video_id": "80tPPnffuMM",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
           "video_index": 19
@@ -2019,6 +2556,33 @@
       ],
       "videos": [
         "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "export",
+      "forms": [
+        "export"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to send goods out of a country",
+      "meaning_ar": "يصدّر",
+      "examples": [
+        {
+          "text_en": "Egypt has more imports than exports",
+          "text_ar": "واردات مصر أكثر من صادراتها",
+          "timestamp": 306,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
       ],
       "frequency": 1,
       "status": "ok",
@@ -2949,6 +3513,114 @@
       "review_notes": []
     },
     {
+      "lemma": "import",
+      "forms": [
+        "import"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to bring goods into a country",
+      "meaning_ar": "يستورد",
+      "examples": [
+        {
+          "text_en": "Egypt has more imports than exports",
+          "text_ar": "واردات مصر أكثر من صادراتها",
+          "timestamp": 306,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "imported",
+      "forms": [
+        "imported"
+      ],
+      "pos": [
+        "adjective"
+      ],
+      "meaning_en": "brought from another country",
+      "meaning_ar": "مستورد",
+      "examples": [
+        {
+          "text_en": "imported products are usually expensive",
+          "text_ar": "المنتجات المستوردة عادةً غالية",
+          "timestamp": 400,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "in front of",
+      "forms": [
+        "in front of"
+      ],
+      "pos": [
+        "preposition"
+      ],
+      "meaning_en": "at the front side of something",
+      "meaning_ar": "أمام",
+      "examples": [
+        {
+          "text_en": "\"In front of\" means \"at the front of,\" not just \"at the front\" or \"at the front.\"",
+          "text_ar": "«in front of» تعني أمام الشيء، وليس مجرد «في المقدمة»",
+          "timestamp": 140,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "ink",
+      "forms": [
+        "ink"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the coloured liquid used for writing and printing",
+      "meaning_ar": "حبر",
+      "examples": [
+        {
+          "text_en": "Ink means ink pen.",
+          "text_ar": "كلمة «ink» تعني حبر القلم",
+          "timestamp": 521,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "kangaroo",
       "forms": [
         "kangaroos"
@@ -3030,6 +3702,33 @@
       "review_notes": []
     },
     {
+      "lemma": "leave",
+      "forms": [
+        "leave"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "to go away from a place",
+      "meaning_ar": "يغادر",
+      "examples": [
+        {
+          "text_en": "sick leave",
+          "text_ar": "إجازة مرضية",
+          "timestamp": 358,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "lemon",
       "forms": [
         "lemon"
@@ -3051,6 +3750,33 @@
       ],
       "videos": [
         "S_deJPyvtfo"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "less",
+      "forms": [
+        "less"
+      ],
+      "pos": [
+        "adverb"
+      ],
+      "meaning_en": "a smaller amount; the opposite of more",
+      "meaning_ar": "أقل",
+      "examples": [
+        {
+          "text_en": "don't take many sick leaves you will get less salary",
+          "text_ar": "لا تأخذ إجازات مرضية كثيرة وإلا سيقل راتبك",
+          "timestamp": 374,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
       ],
       "frequency": 1,
       "status": "ok",
@@ -3203,6 +3929,33 @@
       "review_notes": []
     },
     {
+      "lemma": "look like",
+      "forms": [
+        "look like"
+      ],
+      "pos": [
+        "phrasal verb"
+      ],
+      "meaning_en": "to seem similar to something",
+      "meaning_ar": "يبدو مثل",
+      "examples": [
+        {
+          "text_en": "look like",
+          "text_ar": "يبدو مثل",
+          "timestamp": 665,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "lucky",
       "forms": [
         "lucky"
@@ -3284,6 +4037,33 @@
       "review_notes": []
     },
     {
+      "lemma": "might",
+      "forms": [
+        "might"
+      ],
+      "pos": [
+        "verb"
+      ],
+      "meaning_en": "used to say something is possible but not certain",
+      "meaning_ar": "قد / ربما",
+      "examples": [
+        {
+          "text_en": "be smart and save your receipts you might need them later",
+          "text_ar": "كن ذكيًا واحتفظ بإيصالاتك، فقد تحتاجها لاحقًا",
+          "timestamp": 488,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "minute",
       "forms": [
         "minute"
@@ -3332,6 +4112,33 @@
       ],
       "videos": [
         "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "monopoly",
+      "forms": [
+        "monopoly"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "complete control of a market by one company; also a board game",
+      "meaning_ar": "احتكار",
+      "examples": [
+        {
+          "text_en": "No one has the monopoly on truth",
+          "text_ar": "لا أحد يحتكر الحقيقة",
+          "timestamp": 590,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
       ],
       "frequency": 1,
       "status": "ok",
@@ -3581,6 +4388,33 @@
       "review_notes": []
     },
     {
+      "lemma": "notebook",
+      "forms": [
+        "notebook"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a book for writing notes",
+      "meaning_ar": "كشكول / دفتر",
+      "examples": [
+        {
+          "text_en": "Book is the book in which we write notes.",
+          "text_ar": "الكشكول هو الكتاب الذي نكتب فيه الملاحظات",
+          "timestamp": 497,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "o'clock",
       "forms": [
         "o'clock"
@@ -3683,6 +4517,33 @@
       ],
       "videos": [
         "77IK9T45kiU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "on",
+      "forms": [
+        "on"
+      ],
+      "pos": [
+        "preposition"
+      ],
+      "meaning_en": "touching and covering something",
+      "meaning_ar": "على",
+      "examples": [
+        {
+          "text_en": "\"And\" means \"on\" and it's touching the thing it's on,",
+          "text_ar": "«on» تعني على وتلامس الشيء الذي عليه",
+          "timestamp": 281,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
       ],
       "frequency": 1,
       "status": "ok",
@@ -3878,6 +4739,33 @@
       "review_notes": []
     },
     {
+      "lemma": "pen",
+      "forms": [
+        "pen"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a tool for writing with ink",
+      "meaning_ar": "قلم",
+      "examples": [
+        {
+          "text_en": "Ink means ink pen.",
+          "text_ar": "كلمة «ink» تعني حبر القلم",
+          "timestamp": 521,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "period",
       "forms": [
         "period"
@@ -4067,6 +4955,33 @@
       "review_notes": []
     },
     {
+      "lemma": "product",
+      "forms": [
+        "product"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "something made or grown to be sold",
+      "meaning_ar": "منتج",
+      "examples": [
+        {
+          "text_en": "imported products are usually expensive",
+          "text_ar": "المنتجات المستوردة عادةً غالية",
+          "timestamp": 400,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "quarter past",
       "forms": [
         "quarter past"
@@ -4183,6 +5098,60 @@
       "review_notes": []
     },
     {
+      "lemma": "receipt",
+      "forms": [
+        "receipt"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a paper proving you paid for something",
+      "meaning_ar": "إيصال",
+      "examples": [
+        {
+          "text_en": "be smart and save your receipts you might need them later",
+          "text_ar": "كن ذكيًا واحتفظ بإيصالاتك، فقد تحتاجها لاحقًا",
+          "timestamp": 488,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "relationship",
+      "forms": [
+        "relationship"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the way two people or groups relate to each other",
+      "meaning_ar": "علاقة",
+      "examples": [
+        {
+          "text_en": "we have good relationships with our clients",
+          "text_ar": "لدينا علاقات جيدة مع عملائنا",
+          "timestamp": 470,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "rich",
       "forms": [
         "rich"
@@ -4204,6 +5173,60 @@
       ],
       "videos": [
         "gZBAXCRrl_U"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "roof",
+      "forms": [
+        "roof"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the top covering of a building",
+      "meaning_ar": "سقف",
+      "examples": [
+        {
+          "text_en": "The roof is the roof.",
+          "text_ar": "«roof» تعني السقف",
+          "timestamp": 472,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "salary",
+      "forms": [
+        "salary"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "the money you get every month for your job",
+      "meaning_ar": "راتب",
+      "examples": [
+        {
+          "text_en": "don't take many sick leaves you will get less salary",
+          "text_ar": "لا تأخذ إجازات مرضية كثيرة وإلا سيقل راتبك",
+          "timestamp": 374,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
       ],
       "frequency": 1,
       "status": "ok",
@@ -4287,6 +5310,41 @@
         "gZBAXCRrl_U"
       ],
       "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "sick leave",
+      "forms": [
+        "sick leave"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "time off work because you are ill",
+      "meaning_ar": "إجازة مرضية",
+      "examples": [
+        {
+          "text_en": "sick leave",
+          "text_ar": "إجازة مرضية",
+          "timestamp": 358,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        },
+        {
+          "text_en": "don't take many sick leaves you will get less salary",
+          "text_ar": "لا تأخذ إجازات مرضية كثيرة وإلا سيقل راتبك",
+          "timestamp": 374,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 2,
       "status": "ok",
       "review_notes": []
     },
@@ -4447,6 +5505,33 @@
       ],
       "videos": [
         "NDuK8lpN-mI"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "sofa",
+      "forms": [
+        "sofa"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a long soft seat for two or more people (same as couch)",
+      "meaning_ar": "أريكة",
+      "examples": [
+        {
+          "text_en": "If you say \"coach,\" fine, if you say \"sofa,\" fine.",
+          "text_ar": "إن قلت «coach» فلا بأس، وإن قلت «sofa» فلا بأس",
+          "timestamp": 93,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
       ],
       "frequency": 1,
       "status": "ok",
@@ -4709,7 +5794,7 @@
         {
           "text_en": "Buildings in Japan swing during earthquake.",
           "text_ar": "تتأرجح المباني في اليابان أثناء الزلزال",
-          "timestamp": 501,
+          "timestamp": 471,
           "video_id": "80tPPnffuMM",
           "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 19",
           "video_index": 19
@@ -4827,6 +5912,41 @@
         "HIz-rb0lMAY"
       ],
       "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "the way",
+      "forms": [
+        "the way"
+      ],
+      "pos": [
+        "phrase"
+      ],
+      "meaning_en": "the manner in which something is done",
+      "meaning_ar": "الطريقة التي",
+      "examples": [
+        {
+          "text_en": "he looks dissatisfied with the way they play",
+          "text_ar": "يبدو غير راضٍ عن الطريقة التي يلعبون بها",
+          "timestamp": 719,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        },
+        {
+          "text_en": "he looks dissatisfied with the way they are playing",
+          "text_ar": "يبدو غير راضٍ عن الطريقة التي يلعبون بها الآن",
+          "timestamp": 738,
+          "video_id": "v4QDGr_18v4",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21",
+          "video_index": 21
+        }
+      ],
+      "videos": [
+        "v4QDGr_18v4"
+      ],
+      "frequency": 2,
       "status": "ok",
       "review_notes": []
     },
@@ -5092,6 +6212,33 @@
       "review_notes": []
     },
     {
+      "lemma": "under",
+      "forms": [
+        "under"
+      ],
+      "pos": [
+        "preposition"
+      ],
+      "meaning_en": "below something",
+      "meaning_ar": "تحت",
+      "examples": [
+        {
+          "text_en": "Under, under, under diction.",
+          "text_ar": "«under» تعني تحت",
+          "timestamp": 452,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
       "lemma": "unlucky",
       "forms": [
         "unlucky"
@@ -5337,6 +6484,33 @@
       ],
       "videos": [
         "q_bAo_n0pDU"
+      ],
+      "frequency": 1,
+      "status": "ok",
+      "review_notes": []
+    },
+    {
+      "lemma": "whiteboard",
+      "forms": [
+        "whiteboard"
+      ],
+      "pos": [
+        "noun"
+      ],
+      "meaning_en": "a white board for writing on with markers",
+      "meaning_ar": "سبورة بيضاء",
+      "examples": [
+        {
+          "text_en": "Whiteboard is the whiteboard.",
+          "text_ar": "«whiteboard» تعني السبورة البيضاء",
+          "timestamp": 456,
+          "video_id": "m8VUaW1b_z8",
+          "video_title": "كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين: كلمات المنزل والفصل : الحلقة 4",
+          "video_index": 4
+        }
+      ],
+      "videos": [
+        "m8VUaW1b_z8"
       ],
       "frequency": 1,
       "status": "ok",

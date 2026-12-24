@@ -1,0 +1,53 @@
+{
+  "video_id": "HwKM7TBWHe0",
+  "entries": [
+    {
+      "word": "afford",
+      "lemma": "afford",
+      "pos": "verb",
+      "meaning_en": "to have enough money to pay for something",
+      "meaning_ar": "يستطيع تحمل تكلفة شيء",
+      "examples": [{ "quote": "I can't afford a new house now", "timestamp_hint": "00:01:20" }]
+    },
+    {
+      "word": "borrow",
+      "lemma": "borrow",
+      "pos": "verb",
+      "meaning_en": "to take something from someone and return it later",
+      "meaning_ar": "يستعير",
+      "examples": [{ "quote": "may I borrow this cigarette", "timestamp_hint": "00:03:29" }]
+    },
+    {
+      "word": "lend",
+      "lemma": "lend",
+      "pos": "verb",
+      "meaning_en": "to give something to someone for a time",
+      "meaning_ar": "يُقرض",
+      "examples": [{ "quote": "let me lend you some money", "timestamp_hint": "00:04:00" }]
+    },
+    {
+      "word": "debt",
+      "lemma": "debt",
+      "pos": "noun",
+      "meaning_en": "money that you owe someone",
+      "meaning_ar": "دَين",
+      "examples": [{ "quote": "how will you pay back your debt", "timestamp_hint": "00:04:14" }]
+    },
+    {
+      "word": "pay back",
+      "lemma": "pay back",
+      "pos": "phrasal verb",
+      "meaning_en": "to return borrowed money",
+      "meaning_ar": "يسدد / يرد",
+      "examples": [{ "quote": "how will you pay back your debt", "timestamp_hint": "00:04:14" }]
+    },
+    {
+      "word": "bankrupt",
+      "lemma": "bankrupt",
+      "pos": "adjective",
+      "meaning_en": "not able to pay your debts",
+      "meaning_ar": "مفلس",
+      "examples": [{ "quote": "the government is bankrupt", "timestamp_hint": "00:04:41" }]
+    }
+  ]
+}

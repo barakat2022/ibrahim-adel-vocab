@@ -1,0 +1,85 @@
+{
+  "video_id": "HwKM7TBWHe0",
+  "entries": [
+    {
+      "word": "go bankrupt",
+      "lemma": "go bankrupt",
+      "pos": "phrase",
+      "meaning_en": "to become unable to pay your debts",
+      "meaning_ar": "يُفلس",
+      "examples": [{ "quote": "the country will go bankrupt", "timestamp_hint": "00:05:19" }]
+    },
+    {
+      "word": "broke",
+      "lemma": "broke",
+      "pos": "adjective",
+      "meaning_en": "having no money (informal)",
+      "meaning_ar": "مفلس",
+      "examples": [{ "quote": "my friend is broke", "timestamp_hint": "00:06:28" }]
+    },
+    {
+      "word": "wallet",
+      "lemma": "wallet",
+      "pos": "noun",
+      "meaning_en": "a small case for money and cards",
+      "meaning_ar": "محفظة",
+      "examples": [{ "quote": "now you can put coins in your wallet", "timestamp_hint": "00:06:52" }]
+    },
+    {
+      "word": "spend",
+      "lemma": "spend",
+      "pos": "verb",
+      "meaning_en": "to use money, or to pass time",
+      "meaning_ar": "ينفق / يمضي وقت",
+      "examples": [{ "quote": "how much did you spend on this watch", "timestamp_hint": "00:07:10" }]
+    },
+    {
+      "word": "encourage",
+      "lemma": "encourage",
+      "pos": "verb",
+      "meaning_en": "to give someone support to do something",
+      "meaning_ar": "يشجع",
+      "examples": [{ "quote": "always encourage your child to spend money on useful things", "timestamp_hint": "00:07:42" }]
+    },
+    {
+      "word": "useful",
+      "lemma": "useful",
+      "pos": "adjective",
+      "meaning_en": "helpful for a purpose",
+      "meaning_ar": "مفيد",
+      "examples": [{ "quote": "always encourage your child to spend money on useful things", "timestamp_hint": "00:07:42" }]
+    },
+    {
+      "word": "discourage",
+      "lemma": "discourage",
+      "pos": "verb",
+      "meaning_en": "to make someone less willing to do something",
+      "meaning_ar": "يثني / يحبط",
+      "examples": [{ "quote": "we discourage our children from playing useless games", "timestamp_hint": "00:07:57" }]
+    },
+    {
+      "word": "useless",
+      "lemma": "useless",
+      "pos": "adjective",
+      "meaning_en": "not helpful at all",
+      "meaning_ar": "بلا فائدة",
+      "examples": [{ "quote": "we discourage our children from playing useless games", "timestamp_hint": "00:07:57" }]
+    },
+    {
+      "word": "encourage to",
+      "lemma": "encourage to",
+      "pos": "phrase",
+      "meaning_en": "to support someone in doing something (encourage + to)",
+      "meaning_ar": "يشجع على",
+      "examples": [{ "quote": "I encourage you to do such and such", "timestamp_hint": "00:08:19" }]
+    },
+    {
+      "word": "discourage from",
+      "lemma": "discourage from",
+      "pos": "phrase",
+      "meaning_en": "to try to stop someone doing something (discourage + from)",
+      "meaning_ar": "يثني عن",
+      "examples": [{ "quote": "I discourage you from doing such and such", "timestamp_hint": "00:08:23" }]
+    }
+  ]
+}

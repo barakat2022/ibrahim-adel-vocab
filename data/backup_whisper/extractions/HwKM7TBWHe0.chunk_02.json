@@ -1,0 +1,48 @@
+{
+  "video_id": "HwKM7TBWHe0",
+  "entries": [
+    {
+      "word": "enjoy",
+      "lemma": "enjoy",
+      "pos": "verb",
+      "meaning_en": "to get pleasure from something",
+      "meaning_ar": "يستمتع",
+      "examples": [
+        { "quote": "The man is enjoying himself", "timestamp_hint": "00:11:29" },
+        { "quote": "I am enjoying myself", "timestamp_hint": "00:11:50" }
+      ]
+    },
+    {
+      "word": "luck",
+      "lemma": "luck",
+      "pos": "noun",
+      "meaning_en": "good or bad fortune",
+      "meaning_ar": "حظ",
+      "examples": [{ "quote": "luck is on his side", "timestamp_hint": "00:12:04" }]
+    },
+    {
+      "word": "depend on",
+      "lemma": "depend on",
+      "pos": "phrasal verb",
+      "meaning_en": "to need something in order to happen",
+      "meaning_ar": "يعتمد على",
+      "examples": [{ "quote": "monopoly depends on luck", "timestamp_hint": "00:12:29" }]
+    },
+    {
+      "word": "monopoly",
+      "lemma": "monopoly",
+      "pos": "noun",
+      "meaning_en": "a famous board game about buying property",
+      "meaning_ar": "لعبة المونوبولي (بنك الحظ)",
+      "examples": [{ "quote": "monopoly depends on luck", "timestamp_hint": "00:12:29" }]
+    },
+    {
+      "word": "unhappy",
+      "lemma": "unhappy",
+      "pos": "adjective",
+      "meaning_en": "not happy; sad",
+      "meaning_ar": "غير سعيد",
+      "examples": [{ "quote": "his friend is unhappy", "timestamp_hint": "00:12:25" }]
+    }
+  ]
+}
